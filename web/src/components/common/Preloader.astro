@@ -13,26 +13,40 @@ import { SITE } from '@config/site';
   </div>
 </div>
 
-<script is:inline>
+<script is:inline data-astro-rerun>
   (function () {
+    if (!window.__wfPreloaderHooked) {
+      window.__wfPreloaderHooked = true;
+      document.addEventListener('astro:before-swap', function (e) {
+        try {
+          if (sessionStorage.getItem('wf-loaded') && e && e.newDocument) {
+            var incoming = e.newDocument.getElementById('preloader');
+            if (incoming && incoming.parentNode) incoming.parentNode.removeChild(incoming);
+          }
+        } catch (err) {}
+      });
+    }
+
     var el = document.getElementById('preloader');
     if (!el) return;
+
+    var alreadyLoaded = false;
     try {
-      if (sessionStorage.getItem('wf-loaded')) {
-        el.remove();
-        return;
-      }
-      sessionStorage.setItem('wf-loaded', '1');
+      alreadyLoaded = Boolean(sessionStorage.getItem('wf-loaded'));
+      if (!alreadyLoaded) sessionStorage.setItem('wf-loaded', '1');
     } catch (e) {}
 
-    var hide = function () {
+    if (alreadyLoaded) {
+      if (el.parentNode) el.parentNode.removeChild(el);
+      return;
+    }
+
+    window.setTimeout(function () {
       el.classList.add('is-done');
       window.setTimeout(function () {
         if (el && el.parentNode) el.parentNode.removeChild(el);
       }, 420);
-    };
-
-    window.setTimeout(hide, 480);
+    }, 450);
   })();
 </script>
 
