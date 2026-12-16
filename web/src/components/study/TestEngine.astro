@@ -201,8 +201,8 @@ const totalQuestions = subject.trimesters.reduce((a, t) => a + t.questions.lengt
         <span class="mono download-label">Descargar banco completo ({SITE.watermark}):</span>
         <div class="download-actions">
           <button type="button" id="bank-pdf-btn" class="wf-btn wf-btn--primary btn-sm">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect width="12" height="8" x="6" y="14"/></svg>
-            Imprimir / PDF
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Descargar PDF
           </button>
           <button type="button" id="bank-txt-btn" class="wf-btn wf-btn--secondary btn-sm">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
@@ -297,8 +297,8 @@ const totalQuestions = subject.trimesters.reduce((a, t) => a + t.questions.lengt
         <span class="mono download-label">Descargar resultados ({SITE.watermark}):</span>
         <div class="download-actions">
           <button type="button" id="dl-pdf-btn" class="wf-btn wf-btn--primary btn-sm">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect width="12" height="8" x="6" y="14"/></svg>
-            Imprimir / PDF
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Descargar PDF
           </button>
           <button type="button" id="dl-txt-btn" class="wf-btn wf-btn--secondary btn-sm">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
@@ -337,6 +337,8 @@ const totalQuestions = subject.trimesters.reduce((a, t) => a + t.questions.lengt
 </section>
 
 <script>
+  import { downloadTestBankPdf, downloadTestResultsPdf } from '@lib/pdf-export';
+
   interface RawQuestion {
     id: string;
     unit: string;
@@ -1190,7 +1192,17 @@ const totalQuestions = subject.trimesters.reduce((a, t) => a + t.questions.lengt
     });
     $('bank-back-btn').addEventListener('click', () => showView('setup'));
     $('bank-show-solutions').addEventListener('change', renderBankView);
-    $('bank-pdf-btn').addEventListener('click', () => window.print());
+    $('bank-pdf-btn').addEventListener('click', () => {
+      if (!bankPool.length) return;
+      downloadTestBankPdf({
+        subjectName: payload.name,
+        subjectCode: payload.code,
+        slug: payload.slug,
+        watermark: payload.watermark,
+        questions: bankPool,
+        showSolutions: $<HTMLInputElement>('bank-show-solutions').checked,
+      });
+    });
     $('bank-txt-btn').addEventListener('click', () => {
       const showSol = $<HTMLInputElement>('bank-show-solutions').checked;
       const lines: string[] = [
@@ -1304,7 +1316,27 @@ const totalQuestions = subject.trimesters.reduce((a, t) => a + t.questions.lengt
       });
     });
 
-    $('dl-pdf-btn').addEventListener('click', () => window.print());
+    $('dl-pdf-btn').addEventListener('click', () => {
+      const stats = computeStats();
+      if (!stats || !session) return;
+      downloadTestResultsPdf({
+        subjectName: payload.name,
+        subjectCode: payload.code,
+        slug: payload.slug,
+        watermark: payload.watermark,
+        studentName: session.studentName,
+        studentGroup: session.studentGroup,
+        score: stats.score,
+        correct: stats.correct,
+        wrong: stats.wrong,
+        blank: stats.blank,
+        net: stats.net,
+        elapsed: fmtTime(session.elapsedSec),
+        byUnit: Array.from(stats.byUnit.entries()).map(([unitId, info]) => ({ unitId, ...info })),
+        questions: stats.qs,
+        answers: session.answers,
+      });
+    });
 
     $('dl-txt-btn').addEventListener('click', () => {
       const stats = computeStats();

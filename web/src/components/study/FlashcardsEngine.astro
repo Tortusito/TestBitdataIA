@@ -41,8 +41,8 @@ const totalCards = subject.trimesters.reduce((a, t) => a + t.flashcards.length, 
       </div>
       <div class="fc-head-actions">
         <button type="button" id="fc-export-pdf" class="wf-btn wf-btn--primary btn-sm">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect width="12" height="8" x="6" y="14"/></svg>
-          Imprimir / PDF
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          Descargar PDF
         </button>
         <button type="button" id="fc-export-txt" class="wf-btn wf-btn--secondary btn-sm">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
@@ -174,6 +174,8 @@ const totalCards = subject.trimesters.reduce((a, t) => a + t.flashcards.length, 
 </section>
 
 <script>
+  import { downloadFlashcardsPdf } from '@lib/pdf-export';
+
   interface RawFC {
     id: string;
     unit: string;
@@ -402,15 +404,14 @@ const totalCards = subject.trimesters.reduce((a, t) => a + t.flashcards.length, 
     });
 
     $('fc-export-pdf').addEventListener('click', () => {
-      const sheet = $('fc-print-sheet');
-      sheet.replaceChildren();
-      deck.forEach((c, i) => {
-        const box = document.createElement('div');
-        box.className = 'fc-print-item';
-        box.innerHTML = `<strong>${i + 1}. [${c.unit}] ${c.q}</strong><p>${c.a}</p>`;
-        sheet.appendChild(box);
+      if (!deck.length) return;
+      downloadFlashcardsPdf({
+        subjectName: payload.name,
+        subjectCode: payload.code,
+        slug: payload.slug,
+        watermark: payload.watermark,
+        cards: deck,
       });
-      window.print();
     });
 
     $('fc-export-json').addEventListener('click', () => {
