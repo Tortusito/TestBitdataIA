@@ -12,6 +12,8 @@ export const SITE = {
     'Plataforma de estudio para el alumnado de Victoria FP (Sanlúcar de Barrameda): exámenes tipo test y flashcards 3D de PIA, SAA, MIA y Big Data Aplicado.',
   url: 'https://testbitdataia.vercel.app',
   repoUrl: 'https://github.com/Tortusito/TestBitdataIA',
+  moodleUrl: 'https://campus.heuristic-proskuriakova.84-246-212-63.plesk.page/my/',
+  victoriaUrl: 'https://victoriafp.com/',
   logo: '/victoria-logo.svg',
   ogImage: '/icon-512.png',
   ogImageAlt: 'Victoria FP · Plataforma de Tipo Test y Flashcards IA & Big Data',
@@ -47,6 +49,7 @@ export const FOOTER_LINKS = [
       { href: '/#progreso', label: 'Progreso guardado' },
       { href: '/asignatura/pia/flashcards/', label: 'Flashcards PIA' },
       { href: '/asignatura/big-data-aplicado/flashcards/', label: 'Flashcards Big Data' },
+      { href: 'https://campus.heuristic-proskuriakova.84-246-212-63.plesk.page/my/', label: 'Campus Moodle', external: true },
     ],
   },
   {

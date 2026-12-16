@@ -24,7 +24,13 @@ const year = new Date().getFullYear();
         <h3>{group.heading}</h3>
         <ul>
           {group.links.map((l) => (
-            <li><a href={l.href}>{l.label}</a></li>
+            <li>
+              {'external' in l && l.external ? (
+                <a href={l.href} target="_blank" rel="noopener noreferrer">{l.label}</a>
+              ) : (
+                <a href={l.href}>{l.label}</a>
+              )}
+            </li>
           ))}
         </ul>
       </div>

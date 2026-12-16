@@ -32,8 +32,11 @@ const currentPath = Astro.url.pathname.replace(/\/+$/, '') || '/';
     </nav>
 
     <div class="header-actions">
-      <a href="https://victoriafp.com/" target="_blank" rel="noopener noreferrer" class="wf-btn wf-btn--ghost btn-insti">
+      <a href={SITE.victoriaUrl} target="_blank" rel="noopener noreferrer" class="wf-btn wf-btn--ghost btn-insti">
         Web Oficial
+      </a>
+      <a href={SITE.moodleUrl} target="_blank" rel="noopener noreferrer" class="wf-btn wf-btn--secondary btn-moodle">
+        Campus Moodle
       </a>
       <ThemeToggle />
       <button
@@ -71,6 +74,12 @@ const currentPath = Astro.url.pathname.replace(/\/+$/, '') || '/';
           {item.label}
         </a>
       ))}
+      <a href={SITE.moodleUrl} target="_blank" rel="noopener noreferrer" class="drawer-link is-moodle" data-close-drawer>
+        Campus Moodle
+      </a>
+      <a href={SITE.victoriaUrl} target="_blank" rel="noopener noreferrer" class="drawer-link" data-close-drawer>
+        Web Oficial Victoria FP
+      </a>
     </nav>
     <p class="drawer-wm">{SITE.watermark}</p>
   </div>
@@ -168,10 +177,14 @@ const currentPath = Astro.url.pathname.replace(/\/+$/, '') || '/';
     gap: 0.55rem;
   }
   .btn-insti {
-    padding: 0.42rem 0.95rem;
-    font-size: 0.82rem;
+    padding: 0.42rem 0.9rem;
+    font-size: 0.8rem;
     border-color: var(--color-primary);
     color: var(--color-cyan-fg);
+  }
+  .btn-moodle {
+    padding: 0.42rem 0.95rem;
+    font-size: 0.8rem;
   }
   .menu-toggle {
     display: none;
@@ -237,6 +250,11 @@ const currentPath = Astro.url.pathname.replace(/\/+$/, '') || '/';
     background: var(--color-surface-alt);
     border: 1px solid var(--color-border);
   }
+  .drawer-link.is-moodle {
+    background: linear-gradient(135deg, #36ae6e 0%, #16a34a 100%);
+    color: #ffffff;
+    border-color: transparent;
+  }
   .drawer-wm {
     margin-top: auto;
     font-family: var(--font-mono);
@@ -245,8 +263,8 @@ const currentPath = Astro.url.pathname.replace(/\/+$/, '') || '/';
     text-align: center;
   }
 
-  @media (max-width: 820px) {
-    .nav-desktop, .btn-insti { display: none; }
+  @media (max-width: 960px) {
+    .nav-desktop, .btn-insti, .btn-moodle { display: none; }
     .menu-toggle { display: inline-flex; }
   }
 </style>
