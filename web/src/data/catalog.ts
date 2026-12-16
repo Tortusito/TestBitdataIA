@@ -55,6 +55,15 @@ const SUBJECT_METAS: SubjectMeta[] = [
     accentHex: '#0284C7',
     icon: 'database',
   },
+  {
+    slug: 'sistemas-big-data',
+    code: 'SBD',
+    name: 'Sistemas de Big Data',
+    shortName: 'Sistemas de Big Data',
+    description: 'Arquitecturas distribuidas, ingestión de datos, almacenamiento NoSQL, streaming y gestión de clústeres.',
+    accentHex: '#16A34A',
+    icon: 'server',
+  },
 ];
 
 function loadTrimesters(slug: string): TrimesterBank[] {

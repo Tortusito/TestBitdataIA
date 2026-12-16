@@ -1,6 +1,6 @@
 ---
 interface Props {
-  name: 'cpu' | 'brain' | 'sparkles' | 'database';
+  name: 'cpu' | 'brain' | 'sparkles' | 'database' | 'server';
   size?: number;
   class?: string;
 }
@@ -34,5 +34,13 @@ const { name, size = 22, class: className } = Astro.props;
     <ellipse cx="12" cy="5" rx="9" ry="3" />
     <path d="M3 5v14a9 3 0 0 0 18 0V5" />
     <path d="M3 12a9 3 0 0 0 18 0" />
+  </svg>
+)}
+{name === 'server' && (
+  <svg class={className} width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <rect x="2" y="2" width="20" height="8" rx="2" ry="2" />
+    <rect x="2" y="14" width="20" height="8" rx="2" ry="2" />
+    <line x1="6" y1="6" x2="6.01" y2="6" />
+    <line x1="6" y1="18" x2="6.01" y2="18" />
   </svg>
 )}

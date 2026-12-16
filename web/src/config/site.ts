@@ -26,7 +26,8 @@ export const NAV_LINKS = [
   { href: '/asignatura/pia/test/', label: 'PIA' },
   { href: '/asignatura/saa/test/', label: 'SAA' },
   { href: '/asignatura/mia/test/', label: 'MIA' },
-  { href: '/asignatura/big-data-aplicado/test/', label: 'Big Data' },
+  { href: '/asignatura/big-data-aplicado/test/', label: 'BDA' },
+  { href: '/asignatura/sistemas-big-data/test/', label: 'SBD' },
 ] as const;
 
 export const FOOTER_LINKS = [
@@ -36,7 +37,8 @@ export const FOOTER_LINKS = [
       { href: '/asignatura/pia/', label: 'Programación de IA (PIA)' },
       { href: '/asignatura/saa/', label: 'Aprendizaje Automático (SAA)' },
       { href: '/asignatura/mia/', label: 'Modelos de IA (MIA)' },
-      { href: '/asignatura/big-data-aplicado/', label: 'Big Data Aplicado' },
+      { href: '/asignatura/big-data-aplicado/', label: 'Big Data Aplicado (BDA)' },
+      { href: '/asignatura/sistemas-big-data/', label: 'Sistemas de Big Data (SBD)' },
     ],
   },
   {

@@ -86,9 +86,15 @@ const totals = getCourseTotals();
               <p class="subject-desc">{subj.description}</p>
 
               <div class="subject-counts mono">
-                <span>{qCount} preguntas test</span>
-                <span>{fcCount} flashcards</span>
-                <span>{unitCount} unidades</span>
+                {qCount + fcCount > 0 ? (
+                  <>
+                    <span>{qCount} preguntas test</span>
+                    <span>{fcCount} flashcards</span>
+                    <span>{unitCount} unidades</span>
+                  </>
+                ) : (
+                  <span>Pendiente de importar · Lista para T1/T2/T3</span>
+                )}
               </div>
 
               <div class="subject-progress" id={`prog-${subj.slug}`}>
@@ -299,7 +305,7 @@ const totals = getCourseTotals();
 
   .subjects-grid {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(21.5rem, 1fr));
     gap: 1.35rem;
   }
   .subject-gb { height: 100%; }

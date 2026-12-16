@@ -32,7 +32,7 @@ export const FlashcardSchema = z.object({
 export const TrimesterBankSchema = z.object({
   trimesterId: z.string().min(1),
   trimesterLabel: z.string().min(1),
-  units: z.array(UnitMetaSchema).min(1),
+  units: z.array(UnitMetaSchema),
   questions: z.array(QuestionSchema),
   flashcards: z.array(FlashcardSchema),
 });
@@ -49,6 +49,6 @@ export interface SubjectDefinition {
   shortName: string;
   description: string;
   accentHex: string;
-  icon: 'cpu' | 'brain' | 'sparkles' | 'database';
+  icon: 'cpu' | 'brain' | 'sparkles' | 'database' | 'server';
   trimesters: TrimesterBank[];
 }

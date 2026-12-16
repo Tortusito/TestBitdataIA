@@ -82,19 +82,26 @@ const totalFC = subject.trimesters.reduce((a, t) => a + t.flashcards.length, 0);
           </div>
         </div>
 
-        <div class="units-grid" data-reveal-grid>
-          {trim.units.map((u) => {
-            const uq = trim.questions.filter((q) => q.unit === u.id).length;
-            const ufc = trim.flashcards.filter((f) => f.unit === u.id).length;
-            return (
-              <a href={`/asignatura/${subject.slug}/test/?trim=${trim.trimesterId}&unit=${u.id}`} class="unit-card">
-                <span class="unit-id mono">{u.id}</span>
-                <h3>{u.title}</h3>
-                <p class="mono">{uq} test · {ufc} flashcards</p>
-              </a>
-            );
-          })}
-        </div>
+        {trim.units.length > 0 ? (
+          <div class="units-grid" data-reveal-grid>
+            {trim.units.map((u) => {
+              const uq = trim.questions.filter((q) => q.unit === u.id).length;
+              const ufc = trim.flashcards.filter((f) => f.unit === u.id).length;
+              return (
+                <a href={`/asignatura/${subject.slug}/test/?trim=${trim.trimesterId}&unit=${u.id}`} class="unit-card">
+                  <span class="unit-id mono">{u.id}</span>
+                  <h3>{u.title}</h3>
+                  <p class="mono">{uq} test · {ufc} flashcards</p>
+                </a>
+              );
+            })}
+          </div>
+        ) : (
+          <div class="empty-trim mono">
+            Sin preguntas cargadas todavía. Añádelas ejecutando:
+            <code>npm run import -- "ruta.html" --subject {subject.slug} --trimester {trim.trimesterId} --kind test</code>
+          </div>
+        )}
       </div>
     ))}
   </section>
@@ -192,6 +199,21 @@ const totalFC = subject.trimesters.reduce((a, t) => a + t.flashcards.length, 0);
   }
   .unit-card h3 { font-size: 1.05rem; }
   .unit-card p { font-size: 0.8rem; color: var(--color-text-muted); margin-top: auto; }
+  .empty-trim {
+    padding: 1.15rem;
+    border-radius: var(--radius-xl);
+    border: 1px dashed var(--color-border);
+    background: var(--color-surface-card);
+    color: var(--color-text-muted);
+    font-size: 0.84rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+  }
+  .empty-trim code {
+    color: var(--color-cyan-fg);
+    word-break: break-all;
+  }
 
   @media (max-width: 820px) {
     .units-grid { grid-template-columns: 1fr; }
