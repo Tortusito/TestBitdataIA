@@ -1,24 +1,24 @@
 /**
- * Configuración central del sitio — TestBitdataIA · WyForce Study
+ * Configuración central del sitio — TestBitdataIA · Victoria FP
  */
 
 export const SITE = {
-  name: 'TestBitdataIA',
-  shortName: 'TestBitdataIA',
-  brandMark: 'WyForce',
+  name: 'Victoria FP · IA & Big Data',
+  shortName: 'Victoria FP Study',
+  brandMark: 'Victoria Institute of Technology',
   watermark: 'Denada chicos · Power By Wyforce',
-  tagline: 'Banco unificado de Tipo Test y Flashcards del Curso de Especialización en IA y Big Data.',
+  tagline: 'Banco oficial de Tipo Test y Flashcards del Curso de Especialización en Inteligencia Artificial y Big Data.',
   description:
-    'Plataforma de estudio interactiva con todos los exámenes tipo test y flashcards por asignatura y trimestre del curso de Especialización en Inteligencia Artificial y Big Data.',
+    'Plataforma de estudio para el alumnado de Victoria FP (Sanlúcar de Barrameda): exámenes tipo test y flashcards 3D de PIA, SAA, MIA y Big Data Aplicado.',
   url: 'https://testbitdataia.vercel.app',
   repoUrl: 'https://github.com/Tortusito/TestBitdataIA',
-  logo: '/wf.png',
+  logo: '/victoria-logo.svg',
   ogImage: '/icon-512.png',
-  ogImageAlt: 'TestBitdataIA — Plataforma de estudio Power By WyForce',
+  ogImageAlt: 'Victoria FP · Plataforma de Tipo Test y Flashcards IA & Big Data',
   locale: 'es_ES',
   inLanguage: 'es-ES',
   lang: 'es',
-  themeColor: '#943ADE',
+  themeColor: '#2CBCE9',
 } as const;
 
 export const NAV_LINKS = [
@@ -40,9 +40,9 @@ export const FOOTER_LINKS = [
     ],
   },
   {
-    heading: 'Herramientas',
+    heading: 'Estudio rápido',
     links: [
-      { href: '/#progreso', label: 'Progreso local' },
+      { href: '/#progreso', label: 'Progreso guardado' },
       { href: '/asignatura/pia/flashcards/', label: 'Flashcards PIA' },
       { href: '/asignatura/big-data-aplicado/flashcards/', label: 'Flashcards Big Data' },
     ],

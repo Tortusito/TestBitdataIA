@@ -446,8 +446,8 @@ const totalCards = subject.trimesters.reduce((a, t) => a + t.flashcards.length, 
     color: var(--color-cyan-fg);
     padding: 0.3rem 0.75rem;
     border-radius: var(--radius-full);
-    background: rgba(0, 229, 255, 0.08);
-    border: 1px solid rgba(0, 229, 255, 0.3);
+    background: rgba(44, 188, 233, 0.1);
+    border: 1px solid rgba(44, 188, 233, 0.35);
     margin-bottom: 0.65rem;
   }
 
@@ -511,7 +511,7 @@ const totalCards = subject.trimesters.reduce((a, t) => a + t.flashcards.length, 
   .fc-stat span { font-size: 0.75rem; color: var(--color-text-muted); }
 
   .prog-bar-bg { height: 8px; border-radius: 9999px; background: var(--color-surface-alt); overflow: hidden; }
-  .prog-bar-fill { height: 100%; border-radius: 9999px; background: linear-gradient(90deg, #943ade, #00e5ff); transition: width 0.25s ease; }
+  .prog-bar-fill { height: 100%; border-radius: 9999px; background: linear-gradient(90deg, #36ae6e, #2cbce9); transition: width 0.25s ease; }
 
   .fc-stage { display: flex; flex-direction: column; align-items: center; }
   .fc-empty { text-align: center; max-width: 34rem; width: 100%; display: flex; flex-direction: column; align-items: center; gap: 0.85rem; }
@@ -553,8 +553,8 @@ const totalCards = subject.trimesters.reduce((a, t) => a + t.flashcards.length, 
   }
   .fc-back {
     transform: rotateY(180deg);
-    background: linear-gradient(145deg, var(--color-surface-alt), rgba(148, 58, 222, 0.14));
-    border-color: rgba(148, 58, 222, 0.45);
+    background: linear-gradient(145deg, var(--color-surface-alt), rgba(44, 188, 233, 0.12));
+    border-color: rgba(44, 188, 233, 0.45);
   }
   .fc-badge {
     position: absolute;
@@ -564,8 +564,8 @@ const totalCards = subject.trimesters.reduce((a, t) => a + t.flashcards.length, 
     font-weight: 700;
     padding: 0.28rem 0.75rem;
     border-radius: var(--radius-full);
-    background: rgba(148, 58, 222, 0.15);
-    color: var(--color-primary);
+    background: rgba(44, 188, 233, 0.14);
+    color: var(--color-cyan-fg);
   }
   .fc-counter {
     position: absolute;

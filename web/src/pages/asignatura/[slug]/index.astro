@@ -135,8 +135,8 @@ const totalFC = subject.trimesters.reduce((a, t) => a + t.flashcards.length, 0);
     display: grid;
     place-items: center;
     color: var(--subj-accent);
-    background: rgba(148, 58, 222, 0.14);
-    border: 1px solid rgba(148, 58, 222, 0.35);
+    background: color-mix(in srgb, var(--subj-accent) 14%, transparent);
+    border: 1px solid color-mix(in srgb, var(--subj-accent) 34%, transparent);
   }
   .hub-code {
     font-size: 0.78rem;

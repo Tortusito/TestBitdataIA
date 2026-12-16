@@ -1,11 +1,12 @@
 ---
 import { SITE } from '@config/site';
+import VictoriaMark from './VictoriaMark.astro';
 ---
 
 <div id="preloader" class="preloader" aria-hidden="true">
   <div class="preloader-inner">
     <div class="preloader-ring">
-      <img src="/wf.png" alt="" width="44" height="44" class="preloader-logo" />
+      <VictoriaMark size={40} />
     </div>
     <p class="preloader-title">{SITE.name}</p>
     <div class="preloader-bar"><span></span></div>
@@ -19,7 +20,7 @@ import { SITE } from '@config/site';
       window.__wfPreloaderHooked = true;
       document.addEventListener('astro:before-swap', function (e) {
         try {
-          if (sessionStorage.getItem('wf-loaded') && e && e.newDocument) {
+          if (sessionStorage.getItem('vfp-loaded') && e && e.newDocument) {
             var incoming = e.newDocument.getElementById('preloader');
             if (incoming && incoming.parentNode) incoming.parentNode.removeChild(incoming);
           }
@@ -32,8 +33,8 @@ import { SITE } from '@config/site';
 
     var alreadyLoaded = false;
     try {
-      alreadyLoaded = Boolean(sessionStorage.getItem('wf-loaded'));
-      if (!alreadyLoaded) sessionStorage.setItem('wf-loaded', '1');
+      alreadyLoaded = Boolean(sessionStorage.getItem('vfp-loaded'));
+      if (!alreadyLoaded) sessionStorage.setItem('vfp-loaded', '1');
     } catch (e) {}
 
     if (alreadyLoaded) {
@@ -45,8 +46,8 @@ import { SITE } from '@config/site';
       el.classList.add('is-done');
       window.setTimeout(function () {
         if (el && el.parentNode) el.parentNode.removeChild(el);
-      }, 420);
-    }, 450);
+      }, 400);
+    }, 440);
   })();
 </script>
 
@@ -58,7 +59,7 @@ import { SITE } from '@config/site';
     display: grid;
     place-items: center;
     background: var(--color-bg);
-    transition: opacity 0.38s cubic-bezier(0.22, 1, 0.36, 1), visibility 0.38s ease;
+    transition: opacity 0.36s cubic-bezier(0.22, 1, 0.36, 1), visibility 0.36s ease;
   }
   .preloader.is-done {
     opacity: 0;
@@ -80,12 +81,8 @@ import { SITE } from '@config/site';
     display: grid;
     place-items: center;
     background: var(--color-surface);
-    border: 1.5px solid rgba(148, 58, 222, 0.45);
-    box-shadow: 0 0 34px rgba(148, 58, 222, 0.38);
-  }
-  .preloader-logo {
-    border-radius: 0.5rem;
-    object-fit: contain;
+    border: 2px solid var(--color-primary);
+    box-shadow: 0 8px 28px rgba(44, 188, 233, 0.28);
   }
   .preloader-title {
     font-weight: 800;
@@ -105,8 +102,8 @@ import { SITE } from '@config/site';
     height: 100%;
     width: 45%;
     border-radius: 9999px;
-    background: linear-gradient(90deg, #943ade, #00e5ff);
-    animation: preloader-slide 0.5s ease-out forwards;
+    background: linear-gradient(90deg, #36ae6e, #2cbce9, #ffd03b);
+    animation: preloader-slide 0.45s ease-out forwards;
   }
   .preloader-wm {
     font-family: var(--font-mono);

@@ -1,5 +1,6 @@
 /* ============================================================
-   Global Styles — TestBitdataIA · WyForce Study System
+   Global Styles — Victoria FP · IA & Big Data
+   Paleta oficial: Cyan #2CBCE9 · Emerald #36AE6E · Gold #FBC638
    ============================================================ */
 
 @property --gb-angle {
@@ -14,113 +15,33 @@
   }
 }
 
-@keyframes living-shine {
-  0% { background-position: 0% 50%; }
-  50% { background-position: 100% 50%; }
-  100% { background-position: 0% 50%; }
-}
-
-@keyframes pulse-glow {
-  0%, 100% { filter: drop-shadow(var(--title-glow-rest)); }
-  50% { filter: drop-shadow(var(--title-glow-pulse)); }
-}
-
-@keyframes float-ambient {
-  0%, 100% { transform: translate3d(0, 0, 0); }
-  50% { transform: translate3d(0, -6px, 0); }
-}
-
-/* ── Raw Palette (WyForce) ───────────────────────────────── */
-:root {
-  --color-1:  #ffffff;
-  --color-2:  #000000;
-  --color-3:  #421063;
-  --color-4:  #191919;
-  --color-5:  #943ade;
-  --color-6:  #b5b5b5;
-  --color-7:  #7b7b7b;
-  --color-8:  #efefef;
-  --color-9:  #d6d6d6;
-  --color-10: #c5c5c5;
-  --color-11: #42106b;
-  --color-12: #f7f7f7;
-  --color-cyan: #00e5ff;
-  --color-purple-light: #c084fc;
-}
-
-/* ── Dark Mode (Default Primario WyForce) ────────────────── */
+/* ── Light Mode (Default Victoria FP Oficial) ────────────── */
 :root,
-[data-theme="dark"] {
-  color-scheme: dark;
-
-  --color-bg:           #09090d;
-  --color-surface:      #12121c;
-  --color-surface-alt:  #181826;
-  --color-surface-card: #12121c;
-  --color-border:       rgba(255, 255, 255, 0.09);
-  --color-border-muted: rgba(255, 255, 255, 0.05);
-
-  --color-text:         #ffffff;
-  --color-text-muted:   #b5b5b5;
-  --color-text-subtle:  #7b7b7b;
-
-  --color-primary:        #943ade;
-  --color-primary-dark:   #42106b;
-  --color-primary-darker: #421063;
-  --color-cyan-fg:        #00e5ff;
-
-  --color-success:      #34d399;
-  --color-success-bg:   rgba(16, 185, 129, 0.14);
-  --color-success-bd:   rgba(52, 211, 153, 0.5);
-  --color-danger:       #fb7185;
-  --color-danger-bg:    rgba(244, 63, 94, 0.14);
-  --color-danger-bd:    rgba(251, 113, 133, 0.5);
-  --color-warning:      #fbbf24;
-  --color-warning-bg:   rgba(245, 158, 11, 0.14);
-  --color-warning-bd:   rgba(251, 191, 36, 0.45);
-
-  --header-bg: rgba(9, 9, 13, 0.82);
-  --grid-line: rgba(255, 255, 255, 0.03);
-
-  --title-shine-grad: linear-gradient(
-    115deg,
-    #943ade 0%,
-    #a855f7 14%,
-    #ffffff 24%,
-    #c084fc 34%,
-    #00e5ff 48%,
-    #943ade 62%,
-    #ffffff 74%,
-    #c084fc 86%,
-    #943ade 100%
-  );
-  --title-glow-rest: 0 0 16px rgba(148, 58, 222, 0.42);
-  --title-glow-pulse: 0 0 30px rgba(168, 85, 247, 0.78), 0 0 12px rgba(0, 229, 255, 0.4);
-}
-
-/* ── Light Mode (Override explícito tras :root) ──────────── */
 [data-theme="light"] {
   color-scheme: light;
 
-  --color-bg:           #ffffff;
-  --color-surface:      #f7f7f7;
-  --color-surface-alt:  #efefef;
+  --color-bg:           #f7fafc;
+  --color-surface:      #ffffff;
+  --color-surface-alt:  #eef5f9;
   --color-surface-card: #ffffff;
-  --color-border:       #d6d6d6;
-  --color-border-muted: #e5e5e5;
+  --color-border:       #d9e4ee;
+  --color-border-muted: #e9f0f6;
 
-  --color-text:         #191919;
-  --color-text-muted:   #555562;
-  --color-text-subtle:  #7b7b7b;
+  --color-text:         #0f172a;
+  --color-text-muted:   #475569;
+  --color-text-subtle:  #64748b;
 
-  --color-primary:        #943ade;
-  --color-primary-dark:   #42106b;
-  --color-primary-darker: #421063;
+  --color-primary:        #2cbce9;
+  --color-primary-dark:   #0284c7;
+  --color-secondary:      #36ae6e;
+  --color-secondary-dark: #15803d;
+  --color-gold:           #fbc638;
+  --color-gold-ink:       #0f172a;
   --color-cyan-fg:        #0284c7;
 
   --color-success:      #15803d;
   --color-success-bg:   #ecfdf3;
-  --color-success-bd:   #86efac;
+  --color-success-bd:   #6ee7b7;
   --color-danger:       #b91c1c;
   --color-danger-bg:    #fef2f2;
   --color-danger-bd:    #fca5a5;
@@ -128,21 +49,55 @@
   --color-warning-bg:   #fffbeb;
   --color-warning-bd:   #fcd34d;
 
-  --header-bg: rgba(255, 255, 255, 0.88);
-  --grid-line: rgba(148, 58, 222, 0.06);
+  --header-bg: rgba(255, 255, 255, 0.92);
+  --grid-line: rgba(44, 188, 233, 0.06);
 
-  --title-shine-grad: linear-gradient(
-    115deg,
-    #7e22ce 0%,
-    #9333ea 14%,
-    #c084fc 26%,
-    #0284c7 42%,
-    #6b21a8 56%,
-    #9333ea 74%,
-    #7e22ce 100%
-  );
-  --title-glow-rest: 0 0 12px rgba(148, 58, 222, 0.18);
-  --title-glow-pulse: 0 0 22px rgba(148, 58, 222, 0.32);
+  --shadow-sm:      0 1px 3px 0 rgb(15 23 42 / 0.06);
+  --shadow-md:      0 6px 20px -4px rgb(15 23 42 / 0.08);
+  --shadow-lg:      0 16px 38px -8px rgb(15 23 42 / 0.12);
+  --shadow-primary: 0 6px 20px 0 rgb(44 188 233 / 0.34);
+}
+
+/* ── Dark Mode (Modo Estudio Nocturno Victoria FP) ───────── */
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --color-bg:           #07111d;
+  --color-surface:      #0d1b2a;
+  --color-surface-alt:  #14273c;
+  --color-surface-card: #102133;
+  --color-border:       rgba(44, 188, 233, 0.18);
+  --color-border-muted: rgba(255, 255, 255, 0.06);
+
+  --color-text:         #f8fafc;
+  --color-text-muted:   #9fb6cc;
+  --color-text-subtle:  #708aa3;
+
+  --color-primary:        #2cbce9;
+  --color-primary-dark:   #00caf7;
+  --color-secondary:      #36ae6e;
+  --color-secondary-dark: #4ade80;
+  --color-gold:           #ffd03b;
+  --color-gold-ink:       #07111d;
+  --color-cyan-fg:        #38bdf8;
+
+  --color-success:      #34d399;
+  --color-success-bg:   rgba(16, 185, 129, 0.16);
+  --color-success-bd:   rgba(52, 211, 153, 0.5);
+  --color-danger:       #fb7185;
+  --color-danger-bg:    rgba(244, 63, 94, 0.16);
+  --color-danger-bd:    rgba(251, 113, 133, 0.5);
+  --color-warning:      #fbbf24;
+  --color-warning-bg:   rgba(251, 191, 36, 0.16);
+  --color-warning-bd:   rgba(251, 191, 36, 0.45);
+
+  --header-bg: rgba(7, 17, 29, 0.88);
+  --grid-line: rgba(44, 188, 233, 0.045);
+
+  --shadow-sm:      0 1px 3px 0 rgb(0 0 0 / 0.25);
+  --shadow-md:      0 8px 24px -4px rgb(0 0 0 / 0.35);
+  --shadow-lg:      0 18px 42px -8px rgb(0 0 0 / 0.48);
+  --shadow-primary: 0 6px 24px 0 rgb(44 188 233 / 0.36);
 }
 
 /* ── Spacing, Radius, Typography ─────────────────────────── */
@@ -166,17 +121,11 @@
   --font-sans: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
 
-  --shadow-sm:      0 1px 3px 0 rgb(0 0 0 / 0.1);
-  --shadow-md:      0 4px 12px -2px rgb(0 0 0 / 0.18);
-  --shadow-lg:      0 14px 32px -6px rgb(0 0 0 / 0.3);
-  --shadow-primary: 0 4px 24px 0 rgb(148 58 222 / 0.42);
-
   --transition-fast: 0.15s ease;
   --transition-base: 0.22s cubic-bezier(0.22, 1, 0.36, 1);
   --transition-slow: 0.38s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-/* ── Scrollbar ───────────────────────────────────────────── */
 ::-webkit-scrollbar { width: 8px; height: 8px; }
 ::-webkit-scrollbar-track { background: var(--color-bg); }
 ::-webkit-scrollbar-thumb {
@@ -184,7 +133,7 @@
   border-radius: 9999px;
   border: 2px solid var(--color-bg);
 }
-::-webkit-scrollbar-thumb:hover { background: var(--color-text-subtle); }
+::-webkit-scrollbar-thumb:hover { background: var(--color-primary); }
 :root {
   scrollbar-width: thin;
   scrollbar-color: var(--color-border) var(--color-bg);
@@ -227,17 +176,17 @@ body {
   line-height: 1.6;
   overflow-x: clip;
   background-image:
-    radial-gradient(circle at 12% 0%, rgba(148, 58, 222, 0.14) 0%, transparent 38%),
-    radial-gradient(circle at 88% 8%, rgba(0, 229, 255, 0.10) 0%, transparent 34%),
+    radial-gradient(circle at 8% 0%, rgba(44, 188, 233, 0.11) 0%, transparent 38%),
+    radial-gradient(circle at 92% 6%, rgba(54, 174, 110, 0.09) 0%, transparent 34%),
     linear-gradient(var(--grid-line) 1px, transparent 1px),
     linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
   background-size: 100% 100%, 100% 100%, 48px 48px, 48px 48px;
 }
 
-[data-theme="light"] body {
+[data-theme="dark"] body {
   background-image:
-    radial-gradient(circle at 12% 0%, rgba(148, 58, 222, 0.08) 0%, transparent 40%),
-    radial-gradient(circle at 88% 8%, rgba(2, 132, 199, 0.07) 0%, transparent 36%),
+    radial-gradient(circle at 10% 0%, rgba(44, 188, 233, 0.14) 0%, transparent 38%),
+    radial-gradient(circle at 90% 8%, rgba(54, 174, 110, 0.10) 0%, transparent 34%),
     linear-gradient(var(--grid-line) 1px, transparent 1px),
     linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
 }
@@ -298,18 +247,18 @@ code, pre, .mono { font-family: var(--font-mono); }
 }
 .skip-link:focus { transform: translateY(0); }
 
-/* ── Living Title Shine ──────────────────────────────────── */
-.living-title {
-  background: var(--title-shine-grad);
-  background-size: 240% 240%;
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
-  animation: living-shine 8s ease infinite;
-  filter: drop-shadow(var(--title-glow-rest));
+/* ── Victoria FP Gold Highlight ("FP OFICIAL" style) ─────── */
+.vfp-highlight {
+  display: inline-block;
+  background: var(--color-gold);
+  color: var(--color-gold-ink);
+  padding: 0.04em 0.28em;
+  border-radius: 0.35rem;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
 }
 
-/* ── WyForce Buttons (Pill Obligatorio) ──────────────────── */
+/* ── Victoria FP Pill Buttons ────────────────────────────── */
 .wf-btn {
   display: inline-flex;
   align-items: center;
@@ -335,31 +284,29 @@ code, pre, .mono { font-family: var(--font-mono); }
 .wf-btn:active:not(:disabled) { transform: translateY(0) scale(0.98); }
 .wf-btn:disabled { opacity: 0.45; cursor: not-allowed; }
 
+/* Primary: Victoria Sky Cyan (#2CBCE9) */
 .wf-btn--primary {
-  background: linear-gradient(135deg, #a855f7 0%, #943ade 60%, #7c3aed 100%);
+  background: linear-gradient(135deg, #2cbce9 0%, #0ea5e9 100%);
   color: #ffffff;
-  border-color: rgba(255, 255, 255, 0.25);
+  border-color: rgba(255, 255, 255, 0.2);
   box-shadow: var(--shadow-primary);
 }
 .wf-btn--primary:hover:not(:disabled) {
-  box-shadow: 0 8px 30px rgba(148, 58, 222, 0.65);
+  box-shadow: 0 8px 26px rgba(44, 188, 233, 0.5);
 }
 
+/* Secondary: Victoria Campus Emerald (#36AE6E) */
 .wf-btn--secondary {
-  background: rgba(148, 58, 222, 0.12);
-  color: var(--color-purple-light);
-  border-color: rgba(148, 58, 222, 0.38);
-}
-[data-theme="light"] .wf-btn--secondary {
-  color: var(--color-primary-dark);
-  background: rgba(148, 58, 222, 0.08);
+  background: linear-gradient(135deg, #36ae6e 0%, #16a34a 100%);
+  color: #ffffff;
+  border-color: rgba(255, 255, 255, 0.2);
+  box-shadow: 0 4px 16px rgba(54, 174, 110, 0.28);
 }
 .wf-btn--secondary:hover:not(:disabled) {
-  background: var(--color-primary);
-  color: #ffffff;
-  border-color: var(--color-primary);
+  box-shadow: 0 8px 24px rgba(54, 174, 110, 0.44);
 }
 
+/* Ghost: Victoria Outline Pill (like "Contactar" button) */
 .wf-btn--ghost {
   background: var(--color-surface);
   color: var(--color-text);
@@ -367,7 +314,7 @@ code, pre, .mono { font-family: var(--font-mono); }
 }
 .wf-btn--ghost:hover:not(:disabled) {
   border-color: var(--color-primary);
-  color: var(--color-primary);
+  color: var(--color-cyan-fg);
 }
 
 .wf-btn--danger {
@@ -395,21 +342,19 @@ code, pre, .mono { font-family: var(--font-mono); }
 /* ── CSS-First Scroll Reveals ────────────────────────────── */
 [data-reveal] {
   opacity: 0;
-  transform: translate3d(0, 22px, 0);
+  transform: translate3d(0, 20px, 0);
   transition:
-    opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1),
-    transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+    opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
 }
 [data-reveal].is-visible {
   opacity: 1;
   transform: translate3d(0, 0, 0);
 }
 [data-reveal-grid] > *:nth-child(1) { transition-delay: 0.02s; }
-[data-reveal-grid] > *:nth-child(2) { transition-delay: 0.08s; }
-[data-reveal-grid] > *:nth-child(3) { transition-delay: 0.14s; }
-[data-reveal-grid] > *:nth-child(4) { transition-delay: 0.20s; }
-[data-reveal-grid] > *:nth-child(5) { transition-delay: 0.26s; }
-[data-reveal-grid] > *:nth-child(6) { transition-delay: 0.32s; }
+[data-reveal-grid] > *:nth-child(2) { transition-delay: 0.07s; }
+[data-reveal-grid] > *:nth-child(3) { transition-delay: 0.12s; }
+[data-reveal-grid] > *:nth-child(4) { transition-delay: 0.17s; }
 
 /* ── Watermark ("Denada chicos · Power By Wyforce") ──────── */
 .wf-watermark-corner {
@@ -423,28 +368,22 @@ code, pre, .mono { font-family: var(--font-mono); }
   font-weight: 600;
   letter-spacing: 0.04em;
   color: var(--color-text-subtle);
-  opacity: 0.65;
+  opacity: 0.75;
   padding: 0.25rem 0.7rem;
   border-radius: var(--radius-full);
   background: var(--header-bg);
-  border: 1px solid var(--color-border-muted);
+  border: 1px solid var(--color-border);
   backdrop-filter: blur(8px);
 }
 
-.print-only-watermark {
-  display: none;
-}
+.print-only-watermark { display: none; }
 
 @media (max-width: 640px) {
   .wf-watermark-corner { display: none; }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .living-title,
-  .gb::before,
-  .gb::after {
-    animation: none !important;
-  }
+  .gb::before { animation: none !important; }
   [data-reveal] {
     opacity: 1 !important;
     transform: none !important;
@@ -459,7 +398,7 @@ code, pre, .mono { font-family: var(--font-mono); }
   body {
     background: #ffffff !important;
     background-image: none !important;
-    color: #111827 !important;
+    color: #0f172a !important;
     font-size: 10pt;
   }
   header, footer, nav, .no-print, .wf-watermark-corner, #preloader {
@@ -469,17 +408,17 @@ code, pre, .mono { font-family: var(--font-mono); }
     display: flex !important;
     justify-content: space-between;
     align-items: center;
-    border-bottom: 1.5px solid #d1d5db;
+    border-bottom: 1.5px solid #cbd5e1;
     padding-bottom: 6px;
     margin-bottom: 12px;
     font-family: var(--font-mono);
     font-size: 9pt;
-    color: #4b5563;
+    color: #475569;
   }
   .container { max-width: 100% !important; padding: 0 !important; }
   .panel, .qcard, .results-card {
     background: #ffffff !important;
-    color: #111827 !important;
+    color: #0f172a !important;
     border: 1px solid #cbd5e1 !important;
     box-shadow: none !important;
     break-inside: avoid;

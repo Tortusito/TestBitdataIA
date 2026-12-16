@@ -5,8 +5,8 @@
   id="theme-toggle"
   type="button"
   class="theme-toggle"
-  aria-label="Cambiar a modo claro"
-  title="Cambiar tema claro / oscuro"
+  aria-label="Cambiar a modo oscuro"
+  title="Cambiar modo claro / oscuro"
 >
   <svg
     class="icon-sun"
@@ -53,16 +53,16 @@
       );
     };
 
-    const current = document.documentElement.getAttribute('data-theme') || 'dark';
+    const current = document.documentElement.getAttribute('data-theme') || 'light';
     syncLabel(current);
 
     btn.addEventListener('click', () => {
       const html = document.documentElement;
-      const now = html.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+      const now = html.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
       html.classList.add('no-theme-transition');
       html.setAttribute('data-theme', now);
       try {
-        localStorage.setItem('wyforce-theme', now);
+        localStorage.setItem('victoria-theme', now);
       } catch {}
       void html.offsetHeight;
       html.classList.remove('no-theme-transition');
@@ -96,7 +96,7 @@
   }
 
   .theme-toggle:hover {
-    color: var(--color-primary);
+    color: var(--color-cyan-fg);
     border-color: var(--color-primary);
     transform: translateY(-1px);
   }

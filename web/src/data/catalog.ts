@@ -25,7 +25,7 @@ const SUBJECT_METAS: SubjectMeta[] = [
     name: 'Programación de Inteligencia Artificial',
     shortName: 'Programación de IA',
     description: 'Python aplicado a IA, formatos CSV/JSON/XML, NumPy, Pandas, FastAPI, Pydantic y despliegue.',
-    accentHex: '#00E5FF',
+    accentHex: '#2CBCE9',
     icon: 'cpu',
   },
   {
@@ -34,7 +34,7 @@ const SUBJECT_METAS: SubjectMeta[] = [
     name: 'Sistemas de Aprendizaje Automático',
     shortName: 'Aprendizaje Automático',
     description: 'Mapa del Machine Learning, pipelines, validación cruzada, métricas, k-NN, Random Forest y desbalanceo.',
-    accentHex: '#943ADE',
+    accentHex: '#36AE6E',
     icon: 'brain',
   },
   {
@@ -43,7 +43,7 @@ const SUBJECT_METAS: SubjectMeta[] = [
     name: 'Modelos de Inteligencia Artificial',
     shortName: 'Modelos de IA',
     description: 'Fundamentos, agentes inteligentes, sistemas basados en reglas, lógica difusa y PLN/LLMs/RAG.',
-    accentHex: '#C084FC',
+    accentHex: '#E5A910',
     icon: 'sparkles',
   },
   {
@@ -52,7 +52,7 @@ const SUBJECT_METAS: SubjectMeta[] = [
     name: 'Big Data Aplicado',
     shortName: 'Big Data Aplicado',
     description: 'Del dato al Data Lake, ecosistema Hadoop, HDFS, MapReduce, YARN, Hive y automatización.',
-    accentHex: '#38BDF8',
+    accentHex: '#0284C7',
     icon: 'database',
   },
 ];

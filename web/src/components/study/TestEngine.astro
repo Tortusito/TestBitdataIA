@@ -199,7 +199,7 @@ const totalQuestions = subject.trimesters.reduce((a, t) => a + t.questions.lengt
           <p class="muted" id="res-meta-line"></p>
         </div>
         <div class="score-badge">
-          <strong class="living-title mono" id="res-score">0.00</strong>
+          <strong class="vfp-score mono" id="res-score">0.00</strong>
           <span class="mono">NOTA / 10</span>
         </div>
       </div>
@@ -1211,8 +1211,8 @@ const totalQuestions = subject.trimesters.reduce((a, t) => a + t.questions.lengt
     color: var(--color-cyan-fg);
     padding: 0.3rem 0.75rem;
     border-radius: var(--radius-full);
-    background: rgba(0, 229, 255, 0.08);
-    border: 1px solid rgba(0, 229, 255, 0.3);
+    background: rgba(44, 188, 233, 0.1);
+    border: 1px solid rgba(44, 188, 233, 0.35);
     margin-bottom: 0.65rem;
   }
   .setup-header {
@@ -1257,7 +1257,7 @@ const totalQuestions = subject.trimesters.reduce((a, t) => a + t.questions.lengt
   .field input:focus, .field select:focus {
     outline: none;
     border-color: var(--color-primary);
-    box-shadow: 0 0 0 3px rgba(148, 58, 222, 0.22);
+    box-shadow: 0 0 0 3px rgba(44, 188, 233, 0.22);
   }
 
   .config-block { margin-top: 1.25rem; }
@@ -1323,8 +1323,8 @@ const totalQuestions = subject.trimesters.reduce((a, t) => a + t.questions.lengt
   .mode-card input { position: absolute; opacity: 0; }
   .mode-card:has(input:checked) {
     border-color: var(--color-primary);
-    background: rgba(148, 58, 222, 0.12);
-    box-shadow: 0 0 0 2px rgba(148, 58, 222, 0.22);
+    background: rgba(44, 188, 233, 0.1);
+    box-shadow: 0 0 0 2px rgba(44, 188, 233, 0.22);
   }
   .mode-card strong { font-size: 0.95rem; }
   .mode-card span { font-size: 0.82rem; color: var(--color-text-muted); }
@@ -1385,7 +1385,7 @@ const totalQuestions = subject.trimesters.reduce((a, t) => a + t.questions.lengt
     border: 1px solid var(--color-border);
   }
   .prog-bar-bg { flex: 1; height: 8px; border-radius: 9999px; background: var(--color-surface-alt); overflow: hidden; }
-  .prog-bar-fill { height: 100%; border-radius: 9999px; background: linear-gradient(90deg, #943ade, #00e5ff); transition: width 0.25s ease; }
+  .prog-bar-fill { height: 100%; border-radius: 9999px; background: linear-gradient(90deg, #36ae6e, #2cbce9); transition: width 0.25s ease; }
   .prog-actions { display: flex; gap: 0.4rem; flex-wrap: wrap; }
 
   .nav-shell { padding: 1rem 1.25rem; }
@@ -1410,11 +1410,11 @@ const totalQuestions = subject.trimesters.reduce((a, t) => a + t.questions.lengt
     font-weight: 700;
     cursor: pointer;
   }
-  :global(.nav-dot.is-answered) { background: rgba(148, 58, 222, 0.2); color: var(--color-text); border-color: rgba(148, 58, 222, 0.5); }
+  :global(.nav-dot.is-answered) { background: rgba(44, 188, 233, 0.16); color: var(--color-text); border-color: rgba(44, 188, 233, 0.45); }
   :global(.nav-dot.is-ok) { background: var(--color-success-bg); color: var(--color-success); border-color: var(--color-success-bd); }
   :global(.nav-dot.is-bad) { background: var(--color-danger-bg); color: var(--color-danger); border-color: var(--color-danger-bd); }
-  :global(.nav-dot.is-flagged) { box-shadow: inset 0 -3px 0 var(--color-warning); }
-  :global(.nav-dot.is-current) { outline: 2px solid var(--color-cyan); outline-offset: 1px; }
+  :global(.nav-dot.is-flagged) { box-shadow: inset 0 -3px 0 var(--color-gold); }
+  :global(.nav-dot.is-current) { outline: 2px solid var(--color-primary); outline-offset: 1px; }
 
   :global(.qtop) { display: flex; justify-content: space-between; align-items: center; gap: 0.75rem; flex-wrap: wrap; margin-bottom: 0.75rem; }
   :global(.qnum) { font-size: 0.78rem; font-weight: 700; color: var(--color-cyan-fg); }
@@ -1427,7 +1427,7 @@ const totalQuestions = subject.trimesters.reduce((a, t) => a + t.questions.lengt
     background: var(--color-surface-alt);
     border: 1px solid var(--color-border);
   }
-  :global(.qtag.is-unit) { color: var(--color-primary); border-color: rgba(148, 58, 222, 0.4); }
+  :global(.qtag.is-unit) { color: var(--color-cyan-fg); border-color: rgba(44, 188, 233, 0.4); }
   :global(.qtitle) { font-size: clamp(1.08rem, 2.2vw, 1.32rem); line-height: 1.4; margin-bottom: 1.15rem; }
 
   :global(.options-list) { display: grid; gap: 0.65rem; }
@@ -1448,7 +1448,7 @@ const totalQuestions = subject.trimesters.reduce((a, t) => a + t.questions.lengt
     transition: border-color var(--transition-fast), background-color var(--transition-fast), transform var(--transition-fast);
   }
   :global(.option-btn:hover:not(:disabled)) { border-color: var(--color-primary); transform: translateX(2px); }
-  :global(.option-btn.is-selected) { border-color: var(--color-primary); background: rgba(148, 58, 222, 0.14); }
+  :global(.option-btn.is-selected) { border-color: var(--color-primary); background: rgba(44, 188, 233, 0.12); }
   :global(.option-btn.is-correct) { border-color: var(--color-success-bd) !important; background: var(--color-success-bg) !important; color: var(--color-success) !important; font-weight: 700; }
   :global(.option-btn.is-wrong) { border-color: var(--color-danger-bd) !important; background: var(--color-danger-bg) !important; color: var(--color-danger) !important; }
   :global(.opt-letter) {
@@ -1530,7 +1530,7 @@ const totalQuestions = subject.trimesters.reduce((a, t) => a + t.questions.lengt
     background: var(--color-surface-card);
     border: 1px solid var(--color-border);
   }
-  .score-badge strong { display: block; font-size: 2.5rem; line-height: 1; }
+  .score-badge strong { display: block; font-size: 2.5rem; line-height: 1; color: var(--color-cyan-fg); }
   .score-badge span { font-size: 0.72rem; color: var(--color-text-muted); }
 
   .results-stats {
