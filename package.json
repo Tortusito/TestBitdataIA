@@ -1,0 +1,15 @@
+{
+  "name": "test-bitdata-ia",
+  "private": true,
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "dev": "npm run dev --prefix web",
+    "build": "npm run build --prefix web && rm -rf ./dist && cp -R web/dist ./dist",
+    "check": "npm run check --prefix web",
+    "preview": "npm run preview --prefix web",
+    "postinstall": "npm --prefix web install",
+    "import": "node web/scripts/import-html.mjs"
+  }
+}

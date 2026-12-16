@@ -1,0 +1,69 @@
+---
+import BaseLayout from '@layouts/BaseLayout.astro';
+import FlashcardsEngine from '@components/study/FlashcardsEngine.astro';
+import { SUBJECTS } from '@data/catalog';
+import { webPageSchema } from '@config/schemas';
+import { SITE } from '@config/site';
+
+export function getStaticPaths() {
+  return SUBJECTS.map((subject) => ({
+    params: { slug: subject.slug },
+    props: { subject },
+  }));
+}
+
+const { subject } = Astro.props;
+const siteBase = (Astro.site?.href || SITE.url).replace(/\/$/, '');
+const schema = webPageSchema({
+  name: `Flashcards · ${subject.name}`,
+  description: `Tarjetas de estudio 3D para ${subject.name} con filtro por unidad, atajos de teclado y guardado local.`,
+  url: `/asignatura/${subject.slug}/flashcards/`,
+  siteBase,
+  breadcrumbs: [
+    { name: 'Inicio', url: '/' },
+    { name: subject.shortName, url: `/asignatura/${subject.slug}/` },
+    { name: 'Flashcards', url: `/asignatura/${subject.slug}/flashcards/` },
+  ],
+});
+---
+
+<BaseLayout
+  title={`Flashcards · ${subject.shortName}`}
+  description={`Repasa ${subject.name} con tarjetas 3D interactivas por tema y guarda tu dominio en local.`}
+  schema={schema}
+>
+  <div class="container crumb-bar no-print">
+    <nav class="mono" aria-label="Migas de pan">
+      <a href="/">Asignaturas</a>
+      <span>/</span>
+      <a href={`/asignatura/${subject.slug}/`}>{subject.code}</a>
+      <span>/</span>
+      <span>Flashcards</span>
+    </nav>
+    <a href={`/asignatura/${subject.slug}/test/`} class="wf-btn wf-btn--ghost btn-switch">
+      Ir a Tipo Test
+    </a>
+  </div>
+
+  <FlashcardsEngine subject={subject} />
+</BaseLayout>
+
+<style>
+  .crumb-bar {
+    padding-top: 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+  }
+  .crumb-bar nav {
+    display: flex;
+    gap: 0.5rem;
+    font-size: 0.82rem;
+    color: var(--color-text-muted);
+  }
+  .crumb-bar a { text-decoration: none; }
+  .crumb-bar a:hover { color: var(--color-primary); }
+  .btn-switch { padding: 0.45rem 0.95rem; font-size: 0.82rem; }
+</style>

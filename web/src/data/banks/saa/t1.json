@@ -1,0 +1,2152 @@
+{
+  "trimesterId": "t1",
+  "trimesterLabel": "1.ª Evaluación",
+  "units": [
+    {
+      "id": "UD1",
+      "title": "El mapa del Machine Learning"
+    },
+    {
+      "id": "UD2",
+      "title": "Del dato al modelo"
+    },
+    {
+      "id": "UD3",
+      "title": "Clasificación supervisada y evaluación"
+    }
+  ],
+  "questions": [
+    {
+      "id": "saa-t1-q-ud1_1",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué describe mejor el Machine Learning?",
+      "options": [
+        "Un conjunto de reglas escritas manualmente para cada caso",
+        "Una rama de la IA que aprende patrones a partir de datos",
+        "Un tipo de base de datos distribuida",
+        "Una técnica exclusiva para crear imágenes"
+      ],
+      "answer": 1,
+      "explanation": "Machine Learning es una rama de la IA que permite aprender patrones a partir de datos sin programar explícitamente todas las reglas."
+    },
+    {
+      "id": "saa-t1-q-ud1_2",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué relación es correcta entre IA, Machine Learning y Deep Learning?",
+      "options": [
+        "Deep Learning contiene a la IA",
+        "Machine Learning es parte de la IA y Deep Learning es parte de Machine Learning",
+        "IA y Machine Learning son exactamente lo mismo",
+        "Deep Learning no pertenece a Machine Learning"
+      ],
+      "answer": 1,
+      "explanation": "La IA es el campo más amplio; Machine Learning es una de sus ramas y Deep Learning es una subrama de Machine Learning."
+    },
+    {
+      "id": "saa-t1-q-ud1_3",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué caracteriza principalmente a una IA débil o estrecha?",
+      "options": [
+        "Puede realizar cualquier tarea intelectual humana",
+        "Está diseñada para tareas concretas",
+        "Tiene conciencia propia",
+        "No utiliza datos"
+      ],
+      "answer": 1,
+      "explanation": "La IA débil está especializada en tareas concretas, como recomendación, reconocimiento de voz o clasificación."
+    },
+    {
+      "id": "saa-t1-q-ud1_4",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué NO es Machine Learning?",
+      "options": [
+        "Aprender patrones a partir de datos",
+        "Un sistema que siempre acierta",
+        "Un método que debe evaluarse",
+        "Una forma de hacer predicciones"
+      ],
+      "answer": 1,
+      "explanation": "Los modelos de ML pueden cometer errores; por eso deben evaluarse con métricas adecuadas."
+    },
+    {
+      "id": "saa-t1-q-ud1_5",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Cuál es el orden lógico del ciclo básico de Machine Learning?",
+      "options": [
+        "Modelo → datos → problema → uso → evaluación",
+        "Problema → datos → entrenamiento → evaluación → uso",
+        "Datos → uso → evaluación → entrenamiento → problema",
+        "Evaluación → problema → datos → uso → entrenamiento"
+      ],
+      "answer": 1,
+      "explanation": "Primero se define el problema, después se preparan los datos, se entrena el modelo, se evalúa y finalmente se utiliza."
+    },
+    {
+      "id": "saa-t1-q-ud1_6",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "Si queremos decidir si un correo es spam o no spam, ¿qué tipo de problema es?",
+      "options": [
+        "Regresión",
+        "Clasificación",
+        "Clustering",
+        "Reducción de dimensionalidad"
+      ],
+      "answer": 1,
+      "explanation": "La salida pertenece a una categoría discreta: spam o no spam."
+    },
+    {
+      "id": "saa-t1-q-ud1_7",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "Si queremos predecir el precio de una vivienda, ¿qué tipo de problema es?",
+      "options": [
+        "Clasificación",
+        "Regresión",
+        "Clustering",
+        "Aprendizaje por refuerzo"
+      ],
+      "answer": 1,
+      "explanation": "El precio es un valor numérico continuo, por lo que corresponde a regresión."
+    },
+    {
+      "id": "saa-t1-q-ud1_8",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es una característica o feature (X)?",
+      "options": [
+        "El resultado que queremos predecir",
+        "Una variable de entrada que describe el ejemplo",
+        "El nombre del algoritmo",
+        "La puntuación final del modelo"
+      ],
+      "answer": 1,
+      "explanation": "Las features son variables de entrada que ayudan al modelo a encontrar patrones."
+    },
+    {
+      "id": "saa-t1-q-ud1_9",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es una etiqueta (y) en aprendizaje supervisado?",
+      "options": [
+        "La respuesta conocida que queremos que el modelo aprenda a predecir",
+        "Una variable irrelevante",
+        "Un error del modelo",
+        "El nombre de una columna cualquiera"
+      ],
+      "answer": 0,
+      "explanation": "La etiqueta es la salida correcta asociada a cada ejemplo de entrenamiento."
+    },
+    {
+      "id": "saa-t1-q-ud1_10",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué caracteriza al aprendizaje supervisado?",
+      "options": [
+        "Trabaja con datos etiquetados",
+        "Nunca necesita datos",
+        "Solo se usa en videojuegos",
+        "No produce predicciones"
+      ],
+      "answer": 0,
+      "explanation": "El aprendizaje supervisado aprende a partir de ejemplos donde conocemos la respuesta correcta."
+    },
+    {
+      "id": "saa-t1-q-ud1_11",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué caracteriza al aprendizaje no supervisado?",
+      "options": [
+        "Necesita siempre una etiqueta",
+        "Busca patrones o agrupaciones en datos sin etiquetar",
+        "Solo sirve para regresión",
+        "Siempre usa recompensas"
+      ],
+      "answer": 1,
+      "explanation": "En no supervisado no hay una respuesta correcta conocida; el modelo busca estructura en los datos."
+    },
+    {
+      "id": "saa-t1-q-ud1_12",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué caracteriza al aprendizaje por refuerzo?",
+      "options": [
+        "Aprende mediante prueba, error y recompensas",
+        "Solo usa datos etiquetados",
+        "No interactúa con un entorno",
+        "Solo sirve para imágenes"
+      ],
+      "answer": 0,
+      "explanation": "Un agente interactúa con un entorno, recibe recompensas o castigos y aprende una estrategia."
+    },
+    {
+      "id": "saa-t1-q-ud1_13",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "En aprendizaje por refuerzo, ¿qué es el agente?",
+      "options": [
+        "El entorno donde ocurre todo",
+        "Quien toma decisiones",
+        "La métrica de evaluación",
+        "La etiqueta real"
+      ],
+      "answer": 1,
+      "explanation": "El agente es la entidad que observa, actúa y toma decisiones."
+    },
+    {
+      "id": "saa-t1-q-ud1_14",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "En aprendizaje por refuerzo, ¿qué es la recompensa?",
+      "options": [
+        "El conjunto de entrenamiento",
+        "El resultado de una acción, positivo o negativo",
+        "Un tipo de variable",
+        "Una técnica de clustering"
+      ],
+      "answer": 1,
+      "explanation": "La recompensa informa al agente sobre lo buena o mala que ha sido una acción."
+    },
+    {
+      "id": "saa-t1-q-ud1_15",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Cuál de estos casos encaja mejor con aprendizaje por refuerzo?",
+      "options": [
+        "Predecir el precio de una casa",
+        "Agrupar clientes similares",
+        "Un robot que aprende a caminar",
+        "Clasificar correos spam"
+      ],
+      "answer": 2,
+      "explanation": "Un robot que aprende mediante interacción con el entorno es un ejemplo clásico de aprendizaje por refuerzo."
+    },
+    {
+      "id": "saa-t1-q-ud1_16",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué significa sobreajuste (overfitting)?",
+      "options": [
+        "El modelo generaliza muy bien",
+        "El modelo memoriza demasiado los datos de entrenamiento y falla con datos nuevos",
+        "El modelo no usa datos",
+        "El modelo siempre tiene baja precisión"
+      ],
+      "answer": 1,
+      "explanation": "El sobreajuste ocurre cuando el modelo se adapta demasiado al entrenamiento y pierde capacidad de generalización."
+    },
+    {
+      "id": "saa-t1-q-ud1_17",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Para qué sirve separar datos de entrenamiento y prueba?",
+      "options": [
+        "Para que el modelo vea todas las respuestas antes de evaluarse",
+        "Para comprobar su rendimiento con datos que no ha visto",
+        "Para aumentar artificialmente la precisión",
+        "Para eliminar la necesidad de métricas"
+      ],
+      "answer": 1,
+      "explanation": "El conjunto de prueba permite evaluar el comportamiento del modelo ante datos nuevos."
+    },
+    {
+      "id": "saa-t1-q-ud1_18",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Para qué sirve un conjunto de validación?",
+      "options": [
+        "Para ajustar decisiones o hiperparámetros sin tocar el conjunto de prueba",
+        "Para reemplazar los datos de entrenamiento",
+        "Para eliminar variables objetivo",
+        "Para generar etiquetas aleatorias"
+      ],
+      "answer": 0,
+      "explanation": "La validación ayuda a elegir configuraciones y reducir el riesgo de sobreajuste."
+    },
+    {
+      "id": "saa-t1-q-ud1_19",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es la validación cruzada?",
+      "options": [
+        "Entrenar una sola vez con todos los datos",
+        "Dividir los datos en varios pliegues y repetir entrenamiento/validación",
+        "Eliminar variables automáticamente",
+        "Convertir clasificación en regresión"
+      ],
+      "answer": 1,
+      "explanation": "La validación cruzada repite el proceso con diferentes particiones para obtener una evaluación más robusta."
+    },
+    {
+      "id": "saa-t1-q-ud1_20",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es un hiperparámetro?",
+      "options": [
+        "Un dato de entrada",
+        "Una configuración del algoritmo elegida antes o durante el entrenamiento",
+        "La etiqueta real",
+        "Una métrica obligatoria"
+      ],
+      "answer": 1,
+      "explanation": "Los hiperparámetros controlan el comportamiento del algoritmo, como profundidad de árbol o número de vecinos."
+    },
+    {
+      "id": "saa-t1-q-ud1_21",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Por qué puede ser necesario escalar variables?",
+      "options": [
+        "Para que todas tengan exactamente el mismo valor",
+        "Para evitar que algunas dominen solo por tener una escala numérica mayor",
+        "Para convertir etiquetas en texto",
+        "Para eliminar el conjunto de prueba"
+      ],
+      "answer": 1,
+      "explanation": "El escalado hace comparables las magnitudes y es especialmente importante en algoritmos sensibles a distancias."
+    },
+    {
+      "id": "saa-t1-q-ud1_22",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Cuál de estos algoritmos es habitual en clasificación?",
+      "options": [
+        "k-NN",
+        "K-Means exclusivamente",
+        "PCA exclusivamente",
+        "Ninguno de los anteriores"
+      ],
+      "answer": 0,
+      "explanation": "k-NN es un algoritmo supervisado que puede utilizarse para clasificación."
+    },
+    {
+      "id": "saa-t1-q-ud1_23",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué hace un árbol de decisión?",
+      "options": [
+        "Divide los datos mediante reglas en forma de árbol",
+        "Solo agrupa datos sin etiquetas",
+        "Solo genera texto",
+        "Convierte todas las variables en imágenes"
+      ],
+      "answer": 0,
+      "explanation": "Los árboles de decisión construyen reglas sucesivas para llegar a una predicción."
+    },
+    {
+      "id": "saa-t1-q-ud1_24",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es Random Forest?",
+      "options": [
+        "Un único árbol muy grande",
+        "Un conjunto de árboles de decisión cuyas predicciones se combinan",
+        "Una base de datos",
+        "Un algoritmo exclusivo de visión artificial"
+      ],
+      "answer": 1,
+      "explanation": "Random Forest combina muchos árboles para mejorar robustez y rendimiento."
+    },
+    {
+      "id": "saa-t1-q-ud1_25",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué mide la exactitud (accuracy) en clasificación?",
+      "options": [
+        "El porcentaje total de predicciones correctas",
+        "La diferencia media entre valores reales y predichos",
+        "El número de variables del dataset",
+        "La cantidad de clusters"
+      ],
+      "answer": 0,
+      "explanation": "Accuracy es la proporción de aciertos sobre el total de ejemplos."
+    },
+    {
+      "id": "saa-t1-q-ud1_26",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué indica la precisión (precision) en clasificación?",
+      "options": [
+        "De las predicciones positivas, cuántas son realmente positivas",
+        "De todos los positivos reales, cuántos detectamos",
+        "La distancia media entre puntos",
+        "La varianza explicada"
+      ],
+      "answer": 0,
+      "explanation": "Precision se centra en la fiabilidad de las predicciones positivas."
+    },
+    {
+      "id": "saa-t1-q-ud1_27",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué indica el recall o sensibilidad?",
+      "options": [
+        "De todos los positivos reales, cuántos detecta el modelo",
+        "El porcentaje de verdaderos negativos únicamente",
+        "El error medio absoluto",
+        "La velocidad de entrenamiento"
+      ],
+      "answer": 0,
+      "explanation": "Recall mide la capacidad de encontrar los casos positivos reales."
+    },
+    {
+      "id": "saa-t1-q-ud1_28",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué combina la métrica F1-score?",
+      "options": [
+        "MAE y RMSE",
+        "Precisión y recall",
+        "Accuracy y R²",
+        "MSE y R²"
+      ],
+      "answer": 1,
+      "explanation": "F1 es la media armónica de precisión y recall."
+    },
+    {
+      "id": "saa-t1-q-ud1_29",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué métrica de regresión expresa el error en las mismas unidades que la variable objetivo y penaliza los errores grandes?",
+      "options": [
+        "RMSE",
+        "Accuracy",
+        "Precision",
+        "Recall"
+      ],
+      "answer": 0,
+      "explanation": "RMSE deriva del MSE y queda expresado en las mismas unidades que la variable objetivo."
+    },
+    {
+      "id": "saa-t1-q-ud1_30",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué indica R² en regresión?",
+      "options": [
+        "La proporción de variabilidad explicada por el modelo",
+        "El porcentaje de clases positivas",
+        "El número de parámetros",
+        "El número de errores de clasificación"
+      ],
+      "answer": 0,
+      "explanation": "R² expresa cuánto de la variabilidad de la variable objetivo consigue explicar el modelo."
+    },
+    {
+      "id": "saa-t1-q-ud1_31",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Cuál de estas herramientas se utiliza mucho para Machine Learning en Python?",
+      "options": [
+        "scikit-learn",
+        "PowerPoint",
+        "Paint",
+        "Bloc de notas"
+      ],
+      "answer": 0,
+      "explanation": "scikit-learn incluye numerosos algoritmos y utilidades para ML."
+    },
+    {
+      "id": "saa-t1-q-ud1_32",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Para qué se utiliza pandas?",
+      "options": [
+        "Manipulación y análisis de datos",
+        "Entrenar exclusivamente redes neuronales",
+        "Crear hardware",
+        "Sustituir a Python"
+      ],
+      "answer": 0,
+      "explanation": "pandas facilita cargar, limpiar, transformar y analizar datos tabulares."
+    },
+    {
+      "id": "saa-t1-q-ud1_33",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué repositorio es una fuente habitual de datasets de Machine Learning?",
+      "options": [
+        "UCI Machine Learning Repository",
+        "Calculadora de Windows",
+        "Paint",
+        "WordPad"
+      ],
+      "answer": 0,
+      "explanation": "UCI Machine Learning Repository es una fuente clásica de conjuntos de datos para aprendizaje automático."
+    },
+    {
+      "id": "saa-t1-q-ud1_34",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Cuál es un riesgo ético importante en Machine Learning?",
+      "options": [
+        "Sesgo en los datos",
+        "Que el modelo use números",
+        "Que existan gráficas",
+        "Que haya más de una variable"
+      ],
+      "answer": 0,
+      "explanation": "Los sesgos en los datos pueden producir decisiones injustas o discriminatorias."
+    },
+    {
+      "id": "saa-t1-q-ud1_35",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué significa explicabilidad en IA?",
+      "options": [
+        "Poder entender cómo o por qué un modelo toma una decisión",
+        "Hacer que el modelo use más memoria",
+        "Convertir todos los datos en texto",
+        "Evitar cualquier revisión humana"
+      ],
+      "answer": 0,
+      "explanation": "La explicabilidad busca que podamos comprender los factores que influyen en una decisión del modelo."
+    },
+    {
+      "id": "saa-t1-q-ud1_36",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué rama de la IA se basa especialmente en reglas, hechos y razonamiento lógico?",
+      "options": [
+        "IA simbólica",
+        "Clustering",
+        "Regresión",
+        "Aprendizaje por refuerzo"
+      ],
+      "answer": 0,
+      "explanation": "La IA simbólica representa conocimiento mediante símbolos, hechos y reglas lógicas."
+    },
+    {
+      "id": "saa-t1-q-ud1_37",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué rama utiliza redes neuronales con muchas capas?",
+      "options": [
+        "Deep Learning",
+        "IA simbólica",
+        "Sistemas expertos únicamente",
+        "Regresión lineal clásica"
+      ],
+      "answer": 0,
+      "explanation": "Deep Learning emplea redes neuronales profundas para aprender representaciones complejas."
+    },
+    {
+      "id": "saa-t1-q-ud1_38",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué rama de la IA se ocupa de interpretar imágenes y vídeo?",
+      "options": [
+        "Visión artificial",
+        "Procesamiento del lenguaje natural",
+        "Aprendizaje por refuerzo",
+        "IA simbólica"
+      ],
+      "answer": 0,
+      "explanation": "La visión artificial permite analizar e interpretar información visual."
+    },
+    {
+      "id": "saa-t1-q-ud1_39",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué rama trabaja con comprensión, interpretación y generación de lenguaje humano?",
+      "options": [
+        "PLN",
+        "Visión artificial",
+        "Robótica industrial",
+        "Clustering"
+      ],
+      "answer": 0,
+      "explanation": "El Procesamiento del Lenguaje Natural (PLN) trabaja con texto y lenguaje humano."
+    },
+    {
+      "id": "saa-t1-q-ud1_40",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Cuál es la mejor forma de elegir una técnica de Machine Learning?",
+      "options": [
+        "Usar siempre la más compleja",
+        "Elegir según los datos, el objetivo y el contexto del problema",
+        "Usar siempre Deep Learning",
+        "Elegir la que tenga más parámetros"
+      ],
+      "answer": 1,
+      "explanation": "No existe una técnica universalmente mejor; depende del problema, los datos y el objetivo."
+    },
+    {
+      "id": "saa-t1-q-ud2_1",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué representa el target?",
+      "options": [
+        "La variable que queremos predecir",
+        "Una métrica",
+        "Una variable siempre categórica",
+        "El conjunto de test"
+      ],
+      "answer": 0,
+      "explanation": "El target es la variable objetivo."
+    },
+    {
+      "id": "saa-t1-q-ud2_2",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué son las features?",
+      "options": [
+        "Variables de entrada usadas para predecir",
+        "Predicciones finales",
+        "Métricas",
+        "Solo variables numéricas"
+      ],
+      "answer": 0,
+      "explanation": "Las features son las variables de entrada."
+    },
+    {
+      "id": "saa-t1-q-ud2_3",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es data leakage?",
+      "options": [
+        "Uso indebido de información del futuro o del test durante el entrenamiento",
+        "Eliminar nulos",
+        "Dibujar un histograma",
+        "Separar train y test"
+      ],
+      "answer": 0,
+      "explanation": "La fuga de información hace que la evaluación sea poco realista."
+    },
+    {
+      "id": "saa-t1-q-ud2_4",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Para qué sirve el conjunto test?",
+      "options": [
+        "Evaluar el modelo con datos no vistos",
+        "Entrenar",
+        "Imputar nulos",
+        "Crear nuevas variables"
+      ],
+      "answer": 0,
+      "explanation": "El test debe reservarse para la evaluación final."
+    },
+    {
+      "id": "saa-t1-q-ud2_5",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es overfitting?",
+      "options": [
+        "El modelo aprende demasiado el train y generaliza mal",
+        "El modelo es demasiado simple",
+        "No hay target",
+        "Faltan gráficos"
+      ],
+      "answer": 0,
+      "explanation": "El sobreajuste suele dar buen train y peor test."
+    },
+    {
+      "id": "saa-t1-q-ud2_6",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es underfitting?",
+      "options": [
+        "El modelo es demasiado simple y aprende poco",
+        "Memoriza el train",
+        "Tiene demasiadas features",
+        "Usa validación cruzada"
+      ],
+      "answer": 0,
+      "explanation": "El subajuste implica capacidad insuficiente."
+    },
+    {
+      "id": "saa-t1-q-ud2_7",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué ventaja aporta una Pipeline?",
+      "options": [
+        "Encadena preprocesamiento y modelo de forma reproducible",
+        "Aumenta siempre el Accuracy",
+        "Elimina el test",
+        "Convierte regresión en clasificación"
+      ],
+      "answer": 0,
+      "explanation": "Las pipelines reducen errores y ayudan a evitar fugas."
+    },
+    {
+      "id": "saa-t1-q-ud2_8",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué hace StandardScaler?",
+      "options": [
+        "Centra y escala usando media y desviación típica",
+        "Elimina outliers",
+        "Convierte texto en números",
+        "Calcula Accuracy"
+      ],
+      "answer": 0,
+      "explanation": "StandardScaler estandariza variables numéricas."
+    },
+    {
+      "id": "saa-t1-q-ud2_9",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué hace MinMaxScaler?",
+      "options": [
+        "Lleva valores a un rango, normalmente 0-1",
+        "Elimina nulos",
+        "Calcula correlaciones",
+        "Crea el target"
+      ],
+      "answer": 0,
+      "explanation": "MinMaxScaler reescala según mínimo y máximo."
+    },
+    {
+      "id": "saa-t1-q-ud2_10",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Para qué sirve One-Hot Encoding?",
+      "options": [
+        "Representar categorías sin imponer un orden artificial",
+        "Calcular RMSE",
+        "Detectar outliers",
+        "Separar train/test"
+      ],
+      "answer": 0,
+      "explanation": "One-Hot crea columnas binarias por categoría."
+    },
+    {
+      "id": "saa-t1-q-ud2_11",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Para qué sirve especialmente un boxplot?",
+      "options": [
+        "Detectar posibles outliers y resumir una distribución",
+        "Calcular F1",
+        "Entrenar un árbol",
+        "Ajustar hiperparámetros"
+      ],
+      "answer": 0,
+      "explanation": "El boxplot muestra mediana, cuartiles y valores atípicos."
+    },
+    {
+      "id": "saa-t1-q-ud2_12",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué gráfico usarías para estudiar dos variables numéricas?",
+      "options": [
+        "Scatter plot",
+        "Pie chart",
+        "Matriz de confusión",
+        "Countplot siempre"
+      ],
+      "answer": 0,
+      "explanation": "El scatter permite observar relaciones entre dos variables numéricas."
+    },
+    {
+      "id": "saa-t1-q-ud2_13",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué muestra principalmente un histograma?",
+      "options": [
+        "La distribución de una variable",
+        "La matriz de confusión",
+        "Los pesos del modelo",
+        "Los hiperparámetros"
+      ],
+      "answer": 0,
+      "explanation": "El histograma muestra frecuencia y forma de la distribución."
+    },
+    {
+      "id": "saa-t1-q-ud2_14",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Por qué la diagonal de una matriz de correlación vale 1?",
+      "options": [
+        "Porque cada variable se correlaciona perfectamente consigo misma",
+        "Porque Seaborn la fuerza",
+        "Porque todo dataset está correlacionado",
+        "Porque se normaliza"
+      ],
+      "answer": 0,
+      "explanation": "La autocorrelación de una variable consigo misma es 1."
+    },
+    {
+      "id": "saa-t1-q-ud2_15",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "Una correlación cercana a -1 indica...",
+      "options": [
+        "Relación lineal negativa fuerte",
+        "Ausencia total de relación",
+        "Causalidad segura",
+        "Error del heatmap"
+      ],
+      "answer": 0,
+      "explanation": "Cerca de -1 indica relación lineal negativa fuerte."
+    },
+    {
+      "id": "saa-t1-q-ud2_16",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "Una correlación cercana a 0 significa...",
+      "options": [
+        "Poca relación lineal; podría existir relación no lineal",
+        "Variables idénticas",
+        "Causalidad",
+        "Hay que eliminar la feature"
+      ],
+      "answer": 0,
+      "explanation": "Correlación baja no descarta otros patrones."
+    },
+    {
+      "id": "saa-t1-q-ud2_17",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué mide Accuracy?",
+      "options": [
+        "Proporción total de predicciones correctas",
+        "Solo positivos detectados",
+        "Error medio absoluto",
+        "Número de features"
+      ],
+      "answer": 0,
+      "explanation": "Accuracy = aciertos / total."
+    },
+    {
+      "id": "saa-t1-q-ud2_18",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Cuándo puede engañar Accuracy?",
+      "options": [
+        "Cuando las clases están muy desbalanceadas",
+        "Cuando hay títulos en los gráficos",
+        "Cuando hay dos features",
+        "Cuando usamos Pandas"
+      ],
+      "answer": 0,
+      "explanation": "Puede ser alto aunque el modelo ignore la clase minoritaria."
+    },
+    {
+      "id": "saa-t1-q-ud2_19",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es un falso negativo?",
+      "options": [
+        "Era positivo y el modelo predijo negativo",
+        "Era negativo y predijo positivo",
+        "Era positivo y acertó",
+        "Era negativo y acertó"
+      ],
+      "answer": 0,
+      "explanation": "FN = positivo real clasificado como negativo."
+    },
+    {
+      "id": "saa-t1-q-ud2_20",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué mide Precision?",
+      "options": [
+        "De los positivos predichos, cuántos eran realmente positivos",
+        "De todos los positivos reales, cuántos detectamos",
+        "Error medio",
+        "Variabilidad explicada"
+      ],
+      "answer": 0,
+      "explanation": "Precision = VP/(VP+FP)."
+    },
+    {
+      "id": "saa-t1-q-ud2_21",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué mide Recall?",
+      "options": [
+        "De todos los positivos reales, cuántos detectó el modelo",
+        "De los positivos predichos, cuántos eran correctos",
+        "Error cuadrático",
+        "Número de variables"
+      ],
+      "answer": 0,
+      "explanation": "Recall = VP/(VP+FN)."
+    },
+    {
+      "id": "saa-t1-q-ud2_22",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué resume F1?",
+      "options": [
+        "El equilibrio entre Precision y Recall",
+        "MAE y RMSE",
+        "R² y AUC",
+        "Train y test"
+      ],
+      "answer": 0,
+      "explanation": "F1 es la media armónica de Precision y Recall."
+    },
+    {
+      "id": "saa-t1-q-ud2_23",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "En detección de enfermedad grave, si preocupa no perder positivos, ¿qué priorizarías?",
+      "options": [
+        "Recall",
+        "R²",
+        "MAE",
+        "Precision siempre"
+      ],
+      "answer": 0,
+      "explanation": "Recall alto reduce falsos negativos."
+    },
+    {
+      "id": "saa-t1-q-ud2_24",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué resume ROC-AUC?",
+      "options": [
+        "La capacidad de separar clases a distintos umbrales",
+        "El error medio absoluto",
+        "El número de árboles",
+        "La importancia máxima"
+      ],
+      "answer": 0,
+      "explanation": "AUC resume discriminación del clasificador."
+    },
+    {
+      "id": "saa-t1-q-ud2_25",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué mide MAE?",
+      "options": [
+        "Promedio del error absoluto",
+        "Promedio del error al cuadrado",
+        "Proporción de aciertos",
+        "Correlación"
+      ],
+      "answer": 0,
+      "explanation": "MAE se interpreta en las unidades del objetivo."
+    },
+    {
+      "id": "saa-t1-q-ud2_26",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué característica tiene MSE?",
+      "options": [
+        "Penaliza más los errores grandes al elevarlos al cuadrado",
+        "Siempre está entre 0 y 1",
+        "Solo sirve en clasificación",
+        "No depende de errores grandes"
+      ],
+      "answer": 0,
+      "explanation": "MSE amplifica el efecto de errores grandes."
+    },
+    {
+      "id": "saa-t1-q-ud2_27",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué ventaja interpretativa tiene RMSE?",
+      "options": [
+        "Está en las mismas unidades que la variable objetivo",
+        "No penaliza errores grandes",
+        "Siempre vale menos que MAE",
+        "Solo funciona con árboles"
+      ],
+      "answer": 0,
+      "explanation": "RMSE es la raíz del MSE."
+    },
+    {
+      "id": "saa-t1-q-ud2_28",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué indica R² aproximadamente?",
+      "options": [
+        "Qué proporción de la variabilidad del objetivo explica el modelo",
+        "El porcentaje de positivos",
+        "El número de features",
+        "La Precision"
+      ],
+      "answer": 0,
+      "explanation": "R² mide variabilidad explicada."
+    },
+    {
+      "id": "saa-t1-q-ud2_29",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Quién asigna Feature Importance en Random Forest?",
+      "options": [
+        "El propio modelo según la utilidad de las variables en las divisiones",
+        "El profesor",
+        "El alumno",
+        "Matplotlib"
+      ],
+      "answer": 0,
+      "explanation": "La importancia se calcula a partir de cómo contribuyen las variables a mejorar las divisiones."
+    },
+    {
+      "id": "saa-t1-q-ud2_30",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Feature Importance alta implica causalidad?",
+      "options": [
+        "No",
+        "Sí, siempre",
+        "Solo si supera 0,5",
+        "Sí en Random Forest"
+      ],
+      "answer": 0,
+      "explanation": "Importancia predictiva no implica causalidad."
+    },
+    {
+      "id": "saa-t1-q-ud3_1",
+      "unit": "UD3",
+      "topic": "Clasificación supervisada",
+      "ra": "RA3",
+      "q": "¿Qué caracteriza a un problema de clasificación supervisada?",
+      "options": [
+        "El modelo predice una categoría a partir de ejemplos etiquetados.",
+        "El modelo agrupa datos sin conocer ninguna etiqueta.",
+        "El modelo solo puede trabajar con dos variables.",
+        "El modelo siempre devuelve una probabilidad continua."
+      ],
+      "answer": 0,
+      "explanation": "En clasificación supervisada se dispone de ejemplos con una etiqueta conocida y el modelo aprende a asignar una clase a nuevos datos."
+    },
+    {
+      "id": "saa-t1-q-ud3_2",
+      "unit": "UD3",
+      "topic": "Tipos de clasificación",
+      "ra": "RA3",
+      "q": "¿Cuál de los siguientes ejemplos corresponde a una clasificación multiclase?",
+      "options": [
+        "Predecir si un jugador abandona o continúa.",
+        "Clasificar una flor como Setosa, Versicolor o Virginica.",
+        "Estimar cuántas horas jugará una persona.",
+        "Agrupar jugadores sin etiquetas previas."
+      ],
+      "answer": 1,
+      "explanation": "La clasificación multiclase asigna una instancia a una de tres o más clases posibles."
+    },
+    {
+      "id": "saa-t1-q-ud3_3",
+      "unit": "UD3",
+      "topic": "Datos",
+      "ra": "RA3",
+      "q": "En un dataset para predecir abandono, ¿qué representa normalmente y?",
+      "options": [
+        "Las características de entrada.",
+        "La variable objetivo o etiqueta.",
+        "El conjunto de validación.",
+        "Los hiperparámetros del modelo."
+      ],
+      "answer": 1,
+      "explanation": "En aprendizaje supervisado, X contiene las características y y contiene la etiqueta que queremos predecir."
+    },
+    {
+      "id": "saa-t1-q-ud3_4",
+      "unit": "UD3",
+      "topic": "Partición de datos",
+      "ra": "RA3",
+      "q": "¿Cuál es el objetivo principal del conjunto de entrenamiento?",
+      "options": [
+        "Medir el rendimiento final del modelo.",
+        "Ajustar manualmente el umbral de decisión.",
+        "Permitir que el modelo aprenda patrones.",
+        "Guardar ejemplos que el modelo nunca utilizará."
+      ],
+      "answer": 2,
+      "explanation": "El conjunto de entrenamiento se utiliza para ajustar los parámetros internos del modelo a partir de los datos."
+    },
+    {
+      "id": "saa-t1-q-ud3_5",
+      "unit": "UD3",
+      "topic": "Validación",
+      "ra": "RA3",
+      "q": "¿Para qué se utiliza principalmente un conjunto de validación?",
+      "options": [
+        "Para entrenar el modelo desde cero.",
+        "Para ajustar hiperparámetros y comparar configuraciones.",
+        "Para sustituir al conjunto de prueba.",
+        "Para aumentar artificialmente el número de ejemplos."
+      ],
+      "answer": 1,
+      "explanation": "La validación permite comparar configuraciones e hiperparámetros sin utilizar todavía el conjunto de prueba final."
+    },
+    {
+      "id": "saa-t1-q-ud3_6",
+      "unit": "UD3",
+      "topic": "Escalado",
+      "ra": "RA3",
+      "q": "¿Por qué puede ser importante escalar las variables antes de aplicar k-NN?",
+      "options": [
+        "Porque k-NN calcula distancias y las escalas muy distintas pueden dominar el resultado.",
+        "Porque k-NN solo admite variables entre 0 y 1.",
+        "Porque el escalado convierte automáticamente un problema binario en multiclase.",
+        "Porque evita cualquier posibilidad de overfitting."
+      ],
+      "answer": 0,
+      "explanation": "k-NN se basa en distancias. Una variable con valores mucho mayores puede dominar el cálculo si no se escala."
+    },
+    {
+      "id": "saa-t1-q-ud3_7",
+      "unit": "UD3",
+      "topic": "k-NN",
+      "ra": "RA3",
+      "q": "En k-NN, ¿qué controla el hiperparámetro k?",
+      "options": [
+        "El número de variables del dataset.",
+        "El número de vecinos que participan en la decisión.",
+        "El número de clases posibles.",
+        "El porcentaje de datos de prueba."
+      ],
+      "answer": 1,
+      "explanation": "k indica cuántos vecinos cercanos se consideran para votar la clase del nuevo ejemplo."
+    },
+    {
+      "id": "saa-t1-q-ud3_8",
+      "unit": "UD3",
+      "topic": "k-NN",
+      "ra": "RA3",
+      "q": "¿Qué suele ocurrir si k es demasiado pequeño en k-NN?",
+      "options": [
+        "La frontera de decisión puede volverse muy irregular y sensible al ruido.",
+        "El modelo deja de utilizar distancias.",
+        "Todas las predicciones se convierten en probabilidades iguales.",
+        "El algoritmo pasa a ser un árbol de decisión."
+      ],
+      "answer": 0,
+      "explanation": "Un k muy pequeño produce un modelo más complejo y sensible a ejemplos concretos o ruido."
+    },
+    {
+      "id": "saa-t1-q-ud3_9",
+      "unit": "UD3",
+      "topic": "Regresión logística",
+      "ra": "RA3",
+      "q": "Aunque se llame regresión logística, en esta UD se utiliza principalmente para…",
+      "options": [
+        "Resolver problemas de clasificación estimando probabilidades de pertenencia a una clase.",
+        "Calcular únicamente medias y desviaciones típicas.",
+        "Agrupar datos sin etiquetas.",
+        "Reducir el número de variables mediante PCA."
+      ],
+      "answer": 0,
+      "explanation": "La regresión logística es un clasificador probabilístico muy utilizado, especialmente en clasificación binaria."
+    },
+    {
+      "id": "saa-t1-q-ud3_10",
+      "unit": "UD3",
+      "topic": "Naive Bayes",
+      "ra": "RA3",
+      "q": "¿Qué supuesto simplificador utiliza Naive Bayes?",
+      "options": [
+        "Que todas las clases tienen el mismo tamaño.",
+        "Que los atributos son independientes condicionados a la clase.",
+        "Que siempre existe una frontera lineal perfecta.",
+        "Que no existen valores atípicos."
+      ],
+      "answer": 1,
+      "explanation": "Naive Bayes aplica el teorema de Bayes suponiendo independencia condicional entre atributos."
+    },
+    {
+      "id": "saa-t1-q-ud3_11",
+      "unit": "UD3",
+      "topic": "Árboles de decisión",
+      "ra": "RA3",
+      "q": "¿Qué hace un árbol de decisión durante la clasificación?",
+      "options": [
+        "Divide progresivamente los datos mediante reglas hasta llegar a una decisión.",
+        "Calcula siempre la distancia euclídea a todos los ejemplos.",
+        "Combina cientos de redes neuronales.",
+        "Elimina automáticamente todas las variables poco importantes."
+      ],
+      "answer": 0,
+      "explanation": "Los árboles generan nodos y reglas de decisión que dividen el espacio de datos hasta obtener una clase."
+    },
+    {
+      "id": "saa-t1-q-ud3_12",
+      "unit": "UD3",
+      "topic": "Árboles de decisión",
+      "ra": "RA3",
+      "q": "¿Qué criterio aparece en la UD como forma de elegir una buena división en un árbol?",
+      "options": [
+        "Ganancia de información.",
+        "Error absoluto medio.",
+        "AUC exclusivamente.",
+        "Número de folds."
+      ],
+      "answer": 0,
+      "explanation": "La ganancia de información permite valorar cuánto mejora una división la separación de las clases."
+    },
+    {
+      "id": "saa-t1-q-ud3_13",
+      "unit": "UD3",
+      "topic": "Random Forest",
+      "ra": "RA3",
+      "q": "¿Qué describe mejor a Random Forest?",
+      "options": [
+        "Un único árbol muy profundo.",
+        "Un conjunto de árboles cuyas predicciones se combinan.",
+        "Un algoritmo basado únicamente en probabilidades bayesianas.",
+        "Una técnica de submuestreo de la clase mayoritaria."
+      ],
+      "answer": 1,
+      "explanation": "Random Forest es un ensemble de árboles de decisión; en clasificación combina sus votos."
+    },
+    {
+      "id": "saa-t1-q-ud3_14",
+      "unit": "UD3",
+      "topic": "SVM",
+      "ra": "RA3",
+      "q": "¿Cuál es la idea central de una SVM de clasificación?",
+      "options": [
+        "Buscar un hiperplano que separe las clases maximizando el margen.",
+        "Escoger siempre los tres vecinos más próximos.",
+        "Crear ejemplos sintéticos de la clase minoritaria.",
+        "Dividir el dataset en cinco folds obligatoriamente."
+      ],
+      "answer": 0,
+      "explanation": "SVM busca una frontera de separación con el mayor margen posible entre las clases."
+    },
+    {
+      "id": "saa-t1-q-ud3_15",
+      "unit": "UD3",
+      "topic": "SVM",
+      "ra": "RA3",
+      "q": "¿Para qué sirve un kernel no lineal, como RBF, en SVM?",
+      "options": [
+        "Para trabajar con clases que no son separables linealmente en el espacio original.",
+        "Para sustituir el conjunto de prueba.",
+        "Para calcular directamente el F1-score.",
+        "Para equilibrar automáticamente las clases."
+      ],
+      "answer": 0,
+      "explanation": "El kernel permite representar relaciones no lineales para separar mejor clases que no son linealmente separables."
+    },
+    {
+      "id": "saa-t1-q-ud3_16",
+      "unit": "UD3",
+      "topic": "Hiperparámetros",
+      "ra": "RA3",
+      "q": "¿Cuál de los siguientes es un hiperparámetro?",
+      "options": [
+        "k en k-NN.",
+        "La etiqueta real de un ejemplo.",
+        "El valor predicho para una instancia.",
+        "La matriz de confusión."
+      ],
+      "answer": 0,
+      "explanation": "Un hiperparámetro se fija antes del entrenamiento y controla el comportamiento del algoritmo; k es un ejemplo."
+    },
+    {
+      "id": "saa-t1-q-ud3_17",
+      "unit": "UD3",
+      "topic": "GridSearchCV",
+      "ra": "RA3",
+      "q": "¿Qué hace GridSearchCV?",
+      "options": [
+        "Prueba combinaciones de hiperparámetros y las evalúa con validación cruzada.",
+        "Genera etiquetas nuevas para el dataset.",
+        "Sustituye a cualquier algoritmo de clasificación.",
+        "Calcula únicamente la accuracy del conjunto de entrenamiento."
+      ],
+      "answer": 0,
+      "explanation": "GridSearchCV recorre una rejilla de valores de hiperparámetros y compara configuraciones mediante validación cruzada."
+    },
+    {
+      "id": "saa-t1-q-ud3_18",
+      "unit": "UD3",
+      "topic": "Pipeline",
+      "ra": "RA3",
+      "q": "¿Qué ventaja principal aporta un Pipeline de Scikit-learn?",
+      "options": [
+        "Encadena de forma ordenada preprocesado y modelo en un mismo flujo.",
+        "Convierte cualquier modelo en Random Forest.",
+        "Evita la necesidad de dividir los datos.",
+        "Garantiza siempre un F1 igual a 1."
+      ],
+      "answer": 0,
+      "explanation": "Un Pipeline permite aplicar de forma consistente pasos como escalado, selección de variables y clasificación."
+    },
+    {
+      "id": "saa-t1-q-ud3_19",
+      "unit": "UD3",
+      "topic": "Predicción",
+      "ra": "RA3",
+      "q": "Después de entrenar un clasificador, ¿qué método de Scikit-learn se utiliza habitualmente para obtener clases predichas?",
+      "options": [
+        "predict()",
+        "fit()",
+        "describe()",
+        "drop()"
+      ],
+      "answer": 0,
+      "explanation": "fit() entrena el modelo y predict() devuelve las clases predichas para nuevos datos."
+    },
+    {
+      "id": "saa-t1-q-ud3_20",
+      "unit": "UD3",
+      "topic": "Selección de modelo",
+      "ra": "RA3",
+      "q": "Al comparar varios clasificadores, ¿qué criterio es más correcto?",
+      "options": [
+        "Elegir siempre el algoritmo más complejo.",
+        "Elegir el modelo según el problema, los datos, las métricas y los costes de error.",
+        "Elegir siempre el que tenga más variables.",
+        "Elegir siempre k-NN porque es sencillo."
+      ],
+      "answer": 1,
+      "explanation": "No existe un algoritmo universalmente mejor. La elección depende del contexto, el rendimiento, la interpretabilidad y el coste de los errores."
+    },
+    {
+      "id": "saa-t1-q-ud3_21",
+      "unit": "UD3",
+      "topic": "Generalización",
+      "ra": "RA6",
+      "q": "¿Qué significa que un modelo generaliza bien?",
+      "options": [
+        "Que funciona bien también con datos nuevos no vistos durante el entrenamiento.",
+        "Que memoriza todos los ejemplos de entrenamiento.",
+        "Que obtiene siempre 100 % de accuracy en entrenamiento.",
+        "Que utiliza todas las variables disponibles."
+      ],
+      "answer": 0,
+      "explanation": "Generalizar significa mantener un buen rendimiento cuando aparecen datos nuevos."
+    },
+    {
+      "id": "saa-t1-q-ud3_22",
+      "unit": "UD3",
+      "topic": "Overfitting",
+      "ra": "RA6",
+      "q": "¿Qué describe mejor el overfitting?",
+      "options": [
+        "El modelo es demasiado simple y no aprende patrones.",
+        "El modelo aprende demasiado los datos de entrenamiento y rinde peor en datos nuevos.",
+        "El modelo no tiene suficientes clases.",
+        "El modelo solo utiliza una variable."
+      ],
+      "answer": 1,
+      "explanation": "En overfitting el modelo se ajusta incluso al ruido del entrenamiento y pierde capacidad de generalización."
+    },
+    {
+      "id": "saa-t1-q-ud3_23",
+      "unit": "UD3",
+      "topic": "Underfitting",
+      "ra": "RA6",
+      "q": "¿Qué describe mejor el underfitting?",
+      "options": [
+        "El modelo es demasiado simple y no captura bien los patrones.",
+        "El modelo memoriza exactamente el entrenamiento.",
+        "El conjunto de prueba es demasiado grande.",
+        "La precisión siempre es mayor que el recall."
+      ],
+      "answer": 0,
+      "explanation": "El subajuste aparece cuando el modelo no tiene suficiente capacidad para representar el patrón del problema."
+    },
+    {
+      "id": "saa-t1-q-ud3_24",
+      "unit": "UD3",
+      "topic": "Validación cruzada",
+      "ra": "RA6",
+      "q": "¿Qué ventaja aporta la validación cruzada?",
+      "options": [
+        "Evalúa el modelo en varias particiones y reduce la dependencia de una única división.",
+        "Elimina la necesidad de entrenar.",
+        "Garantiza que no habrá falsos negativos.",
+        "Solo puede utilizarse con SVM."
+      ],
+      "answer": 0,
+      "explanation": "La validación cruzada ofrece una estimación más robusta al repetir entrenamiento y validación sobre distintos folds."
+    },
+    {
+      "id": "saa-t1-q-ud3_25",
+      "unit": "UD3",
+      "topic": "Matriz de confusión",
+      "ra": "RA6",
+      "q": "En una matriz de confusión, un falso negativo (FN) significa que…",
+      "options": [
+        "El caso era positivo, pero el modelo lo predijo como negativo.",
+        "El caso era negativo y se predijo negativo.",
+        "El caso era negativo y se predijo positivo.",
+        "El caso era positivo y se predijo positivo."
+      ],
+      "answer": 0,
+      "explanation": "FN = positivo real que el modelo no detecta y clasifica como negativo."
+    },
+    {
+      "id": "saa-t1-q-ud3_26",
+      "unit": "UD3",
+      "topic": "Matriz de confusión",
+      "ra": "RA6",
+      "q": "En detección de fraude, ¿qué representa un falso positivo (FP)?",
+      "options": [
+        "Una operación fraudulenta detectada correctamente.",
+        "Una operación legítima marcada erróneamente como fraude.",
+        "Un fraude que pasa desapercibido.",
+        "Una operación legítima clasificada correctamente."
+      ],
+      "answer": 1,
+      "explanation": "Un falso positivo genera una alarma de fraude sobre una operación que en realidad era legítima."
+    },
+    {
+      "id": "saa-t1-q-ud3_27",
+      "unit": "UD3",
+      "topic": "Accuracy",
+      "ra": "RA6",
+      "q": "¿Por qué la accuracy puede ser engañosa en un dataset muy desbalanceado?",
+      "options": [
+        "Porque un modelo puede acertar la clase mayoritaria y fallar casi toda la minoritaria.",
+        "Porque solo se puede calcular en regresión.",
+        "Porque ignora los verdaderos negativos.",
+        "Porque siempre es menor que el recall."
+      ],
+      "answer": 0,
+      "explanation": "Con clases 95/5, predecir siempre la mayoritaria puede dar 95 % de accuracy y detectar 0 casos de la minoritaria."
+    },
+    {
+      "id": "saa-t1-q-ud3_28",
+      "unit": "UD3",
+      "topic": "Precision",
+      "ra": "RA6",
+      "q": "La precision responde principalmente a la pregunta…",
+      "options": [
+        "De todos los positivos predichos, ¿cuántos son realmente positivos?",
+        "De todos los positivos reales, ¿cuántos detecto?",
+        "¿Cuántas clases existen?",
+        "¿Cuántos ejemplos uso para entrenar?"
+      ],
+      "answer": 0,
+      "explanation": "Precision = TP / (TP + FP), por tanto mide la calidad de las predicciones positivas."
+    },
+    {
+      "id": "saa-t1-q-ud3_29",
+      "unit": "UD3",
+      "topic": "Recall",
+      "ra": "RA6",
+      "q": "La recall responde principalmente a la pregunta…",
+      "options": [
+        "De todos los positivos reales, ¿cuántos detecta el modelo?",
+        "De todos los negativos reales, ¿cuántos son correctos?",
+        "¿Cuántos ejemplos sintéticos se han creado?",
+        "¿Qué hiperparámetro es mejor?"
+      ],
+      "answer": 0,
+      "explanation": "Recall = TP / (TP + FN), por tanto mide la capacidad de detectar los positivos reales."
+    },
+    {
+      "id": "saa-t1-q-ud3_30",
+      "unit": "UD3",
+      "topic": "F1-score",
+      "ra": "RA6",
+      "q": "¿Qué combina el F1-score?",
+      "options": [
+        "Precision y Recall.",
+        "Accuracy y AUC.",
+        "Train y test.",
+        "TP y TN exclusivamente."
+      ],
+      "answer": 0,
+      "explanation": "F1 es la media armónica de Precision y Recall y busca equilibrar ambas."
+    },
+    {
+      "id": "saa-t1-q-ud3_31",
+      "unit": "UD3",
+      "topic": "ROC-AUC",
+      "ra": "RA6",
+      "q": "¿Qué representa AUC en una curva ROC?",
+      "options": [
+        "La capacidad global del modelo para discriminar entre clases a distintos umbrales.",
+        "El porcentaje de variables eliminadas.",
+        "El número de falsos positivos exclusivamente.",
+        "La profundidad máxima de un árbol."
+      ],
+      "answer": 0,
+      "explanation": "AUC resume la capacidad de discriminación del modelo a través de distintos umbrales de clasificación."
+    },
+    {
+      "id": "saa-t1-q-ud3_32",
+      "unit": "UD3",
+      "topic": "Umbral",
+      "ra": "RA6",
+      "q": "Si bajamos el umbral de decisión de 0,5 a 0,3 en un detector de fraude, normalmente…",
+      "options": [
+        "Aumenta el recall y pueden aumentar los falsos positivos.",
+        "Disminuye siempre el recall.",
+        "Desaparecen todos los falsos positivos.",
+        "El modelo deja de producir probabilidades."
+      ],
+      "answer": 0,
+      "explanation": "Un umbral menor hace más fácil clasificar como positivo: suele detectar más positivos, pero también puede generar más falsas alarmas."
+    },
+    {
+      "id": "saa-t1-q-ud3_33",
+      "unit": "UD3",
+      "topic": "Calibración",
+      "ra": "RA6",
+      "q": "¿Qué significa que las probabilidades de un modelo estén bien calibradas?",
+      "options": [
+        "Que las probabilidades predichas reflejan razonablemente la frecuencia real de los eventos.",
+        "Que todas las probabilidades son 0,5.",
+        "Que el modelo siempre acierta.",
+        "Que el dataset tiene el mismo número de ejemplos por clase."
+      ],
+      "answer": 0,
+      "explanation": "Un modelo calibrado produce probabilidades interpretables: por ejemplo, casos con probabilidad 0,8 deberían ser positivos aproximadamente el 80 % de las veces."
+    },
+    {
+      "id": "saa-t1-q-ud3_34",
+      "unit": "UD3",
+      "topic": "Sesgo",
+      "ra": "RA6",
+      "q": "¿Qué riesgo aparece si los datos de entrenamiento reflejan desigualdades o prejuicios?",
+      "options": [
+        "El modelo puede aprenderlos y reproducirlos.",
+        "El modelo se vuelve automáticamente más interpretable.",
+        "La accuracy deja de existir.",
+        "SVM se convierte en k-NN."
+      ],
+      "answer": 0,
+      "explanation": "Los modelos aprenden patrones presentes en los datos, incluidos sesgos históricos o desigualdades."
+    },
+    {
+      "id": "saa-t1-q-ud3_35",
+      "unit": "UD3",
+      "topic": "Equidad",
+      "ra": "RA6",
+      "q": "Para evaluar la equidad de un modelo es importante…",
+      "options": [
+        "Comprobar si su rendimiento cambia entre grupos relevantes.",
+        "Mirar solo la accuracy global.",
+        "Eliminar siempre la clase minoritaria.",
+        "Utilizar únicamente Random Forest."
+      ],
+      "answer": 0,
+      "explanation": "La evaluación responsable exige comprobar si existen diferencias injustificadas de rendimiento entre grupos."
+    },
+    {
+      "id": "saa-t1-q-ud3_36",
+      "unit": "UD3",
+      "topic": "Explicabilidad",
+      "ra": "RA6",
+      "q": "¿Para qué puede servir analizar la importancia de variables?",
+      "options": [
+        "Para comprender qué variables influyen más en las predicciones y detectar posibles problemas.",
+        "Para convertir cualquier modelo en lineal.",
+        "Para sustituir las métricas de evaluación.",
+        "Para crear automáticamente más datos."
+      ],
+      "answer": 0,
+      "explanation": "La importancia de variables ayuda a interpretar el modelo y a detectar dependencias problemáticas o sesgos."
+    },
+    {
+      "id": "saa-t1-q-ud3_37",
+      "unit": "UD3",
+      "topic": "Desbalanceo",
+      "ra": "RA6",
+      "q": "¿Qué hace class_weight=\"balanced\" en modelos compatibles?",
+      "options": [
+        "Da mayor peso a los errores de la clase minoritaria durante el entrenamiento.",
+        "Duplica físicamente todos los ejemplos minoritarios.",
+        "Elimina ejemplos de la clase mayoritaria.",
+        "Cambia el umbral a 0,3 automáticamente."
+      ],
+      "answer": 0,
+      "explanation": "class_weight modifica el coste de los errores para que la clase minoritaria tenga mayor influencia durante el aprendizaje."
+    },
+    {
+      "id": "saa-t1-q-ud3_38",
+      "unit": "UD3",
+      "topic": "SMOTE",
+      "ra": "RA6",
+      "q": "¿Qué hace SMOTE?",
+      "options": [
+        "Genera ejemplos sintéticos de la clase minoritaria interpolando entre ejemplos cercanos.",
+        "Elimina todos los falsos negativos.",
+        "Reduce la clase mayoritaria a cero.",
+        "Calcula la curva ROC."
+      ],
+      "answer": 0,
+      "explanation": "SMOTE crea nuevos ejemplos sintéticos de la clase minoritaria a partir de vecinos cercanos, en lugar de limitarse a duplicar."
+    },
+    {
+      "id": "saa-t1-q-ud3_39",
+      "unit": "UD3",
+      "topic": "Fuga de información",
+      "ra": "RA6",
+      "q": "¿Dónde debe aplicarse SMOTE o cualquier re-muestreo para evitar data leakage?",
+      "options": [
+        "Solo sobre los datos de entrenamiento, después de separar train/test.",
+        "Antes de dividir el dataset.",
+        "Sobre todo el dataset y después hacer train_test_split.",
+        "Solo sobre el conjunto de prueba."
+      ],
+      "answer": 0,
+      "explanation": "El re-muestreo debe limitarse al entrenamiento. Si se hace antes del split, información derivada del conjunto de prueba puede filtrarse al entrenamiento."
+    },
+    {
+      "id": "saa-t1-q-ud3_40",
+      "unit": "UD3",
+      "topic": "Elección responsable",
+      "ra": "RA6",
+      "q": "¿Cuál es la mejor forma de justificar la elección final de un modelo?",
+      "options": [
+        "Usar métricas adecuadas, analizar los costes de FP/FN, generalización, interpretabilidad y contexto.",
+        "Elegir el que tenga mayor accuracy sin mirar nada más.",
+        "Elegir siempre el modelo más complejo.",
+        "Elegir el que tarde menos aunque falle la clase importante."
+      ],
+      "answer": 0,
+      "explanation": "La elección debe justificarse con métricas y contexto real, incluyendo qué errores son más costosos y si el modelo generaliza y puede explicarse."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "saa-t1-fc-1",
+      "unit": "UD1",
+      "topic": "El mapa del Machine Learning",
+      "ra": "",
+      "q": "¿Qué es el Machine Learning?",
+      "a": "Es una rama de la IA que permite a los sistemas aprender patrones a partir de datos y mejorar sus predicciones sin programar todas las reglas de forma explícita."
+    },
+    {
+      "id": "saa-t1-fc-2",
+      "unit": "UD1",
+      "topic": "El mapa del Machine Learning",
+      "ra": "",
+      "q": "¿Qué relación existe entre Inteligencia Artificial, Machine Learning y Deep Learning?",
+      "a": "La IA es el campo más amplio; el Machine Learning es una rama de la IA y el Deep Learning es una parte del Machine Learning basada en redes neuronales profundas."
+    },
+    {
+      "id": "saa-t1-fc-3",
+      "unit": "UD1",
+      "topic": "El mapa del Machine Learning",
+      "ra": "",
+      "q": "¿Qué diferencia principal existe entre IA débil e IA fuerte?",
+      "a": "La IA débil está diseñada para realizar tareas concretas. La IA fuerte tendría capacidades intelectuales generales similares a las humanas."
+    },
+    {
+      "id": "saa-t1-fc-4",
+      "unit": "UD1",
+      "topic": "El mapa del Machine Learning",
+      "ra": "",
+      "q": "¿Qué significa que una máquina “aprenda”?",
+      "a": "Significa que mejora su comportamiento o sus predicciones a partir de datos y experiencia, identificando patrones."
+    },
+    {
+      "id": "saa-t1-fc-5",
+      "unit": "UD1",
+      "topic": "El mapa del Machine Learning",
+      "ra": "",
+      "q": "¿Cuáles son las etapas básicas de un sistema de Machine Learning?",
+      "a": "Definir el problema, obtener y preparar los datos, entrenar el modelo, evaluarlo y utilizarlo con nuevos datos."
+    },
+    {
+      "id": "saa-t1-fc-6",
+      "unit": "UD1",
+      "topic": "El mapa del Machine Learning",
+      "ra": "",
+      "q": "¿Cuáles son los tres grandes tipos de aprendizaje automático?",
+      "a": "Aprendizaje supervisado, aprendizaje no supervisado y aprendizaje por refuerzo."
+    },
+    {
+      "id": "saa-t1-fc-7",
+      "unit": "UD1",
+      "topic": "El mapa del Machine Learning",
+      "ra": "",
+      "q": "¿Qué caracteriza al aprendizaje supervisado?",
+      "a": "Utiliza datos etiquetados, es decir, ejemplos en los que conocemos la respuesta correcta que queremos que el modelo aprenda a predecir."
+    },
+    {
+      "id": "saa-t1-fc-8",
+      "unit": "UD1",
+      "topic": "El mapa del Machine Learning",
+      "ra": "",
+      "q": "¿Qué caracteriza al aprendizaje no supervisado?",
+      "a": "Trabaja con datos sin etiquetas y busca descubrir automáticamente grupos, patrones, estructuras o relaciones ocultas."
+    },
+    {
+      "id": "saa-t1-fc-9",
+      "unit": "UD1",
+      "topic": "El mapa del Machine Learning",
+      "ra": "",
+      "q": "¿Cómo aprende un sistema de aprendizaje por refuerzo?",
+      "a": "Un agente interactúa con un entorno mediante prueba y error y recibe recompensas o penalizaciones según sus acciones."
+    },
+    {
+      "id": "saa-t1-fc-10",
+      "unit": "UD1",
+      "topic": "El mapa del Machine Learning",
+      "ra": "",
+      "q": "¿Qué es una característica o variable de entrada (X)?",
+      "a": "Es un dato que describe cada ejemplo y que el modelo utiliza como información para realizar una predicción."
+    },
+    {
+      "id": "saa-t1-fc-11",
+      "unit": "UD1",
+      "topic": "El mapa del Machine Learning",
+      "ra": "",
+      "q": "¿Qué es una etiqueta o variable objetivo (y)?",
+      "a": "Es la respuesta o resultado que queremos que el modelo aprenda a predecir."
+    },
+    {
+      "id": "saa-t1-fc-12",
+      "unit": "UD1",
+      "topic": "El mapa del Machine Learning",
+      "ra": "",
+      "q": "¿Cuál es la diferencia entre clasificación y regresión?",
+      "a": "La clasificación predice una categoría o clase, mientras que la regresión predice un valor numérico continuo."
+    },
+    {
+      "id": "saa-t1-fc-13",
+      "unit": "UD1",
+      "topic": "El mapa del Machine Learning",
+      "ra": "",
+      "q": "Pon un ejemplo de problema de clasificación y otro de regresión.",
+      "a": "Clasificación: decidir si un correo es spam o no spam. Regresión: estimar el precio de una vivienda."
+    },
+    {
+      "id": "saa-t1-fc-14",
+      "unit": "UD1",
+      "topic": "El mapa del Machine Learning",
+      "ra": "",
+      "q": "¿Qué significa que un modelo generalice bien?",
+      "a": "Significa que funciona correctamente con datos nuevos que no ha visto durante el entrenamiento y no solo con los datos que ya conoce."
+    },
+    {
+      "id": "saa-t1-fc-15",
+      "unit": "UD1",
+      "topic": "El mapa del Machine Learning",
+      "ra": "",
+      "q": "¿Qué es el sobreajuste u overfitting?",
+      "a": "Ocurre cuando el modelo memoriza demasiado los datos de entrenamiento y obtiene peores resultados con datos nuevos."
+    },
+    {
+      "id": "saa-t1-fc-16",
+      "unit": "UD1",
+      "topic": "El mapa del Machine Learning",
+      "ra": "",
+      "q": "¿Por qué es necesario evaluar un modelo de Machine Learning?",
+      "a": "Para comprobar si sus predicciones son adecuadas, detectar errores y saber si generaliza correctamente a nuevos datos."
+    },
+    {
+      "id": "saa-t1-fc-17",
+      "unit": "UD1",
+      "topic": "El mapa del Machine Learning",
+      "ra": "",
+      "q": "¿Qué es una métrica de evaluación?",
+      "a": "Es una medida utilizada para cuantificar el rendimiento de un modelo, como accuracy, precision, recall, F1, MAE o RMSE."
+    },
+    {
+      "id": "saa-t1-fc-18",
+      "unit": "UD1",
+      "topic": "El mapa del Machine Learning",
+      "ra": "",
+      "q": "¿Qué factores debemos analizar antes de elegir una técnica de Machine Learning?",
+      "a": "Debemos analizar qué datos tenemos, si están etiquetados, qué queremos predecir o descubrir y el contexto del problema."
+    },
+    {
+      "id": "saa-t1-fc-19",
+      "unit": "UD1",
+      "topic": "El mapa del Machine Learning",
+      "ra": "",
+      "q": "¿Qué herramientas pueden utilizarse para trabajar con Machine Learning?",
+      "a": "Algunas herramientas habituales son Python, Google Colab, pandas, scikit-learn, TensorFlow y Orange."
+    },
+    {
+      "id": "saa-t1-fc-20",
+      "unit": "UD1",
+      "topic": "El mapa del Machine Learning",
+      "ra": "",
+      "q": "¿Por qué es importante la calidad de los datos en Machine Learning?",
+      "a": "Porque datos incompletos, incorrectos o sesgados pueden producir modelos poco precisos, injustos o que no representen correctamente la realidad."
+    },
+    {
+      "id": "saa-t1-fc-21",
+      "unit": "UD2",
+      "topic": "Del dato al modelo",
+      "ra": "",
+      "q": "¿Qué función tiene el conjunto de entrenamiento (train)?",
+      "a": "Se utiliza para que el modelo aprenda patrones a partir de los datos y ajuste sus parámetros internos."
+    },
+    {
+      "id": "saa-t1-fc-22",
+      "unit": "UD2",
+      "topic": "Del dato al modelo",
+      "ra": "",
+      "q": "¿Para qué se utiliza el conjunto de test?",
+      "a": "Para evaluar el rendimiento final del modelo con datos que no ha utilizado durante el entrenamiento."
+    },
+    {
+      "id": "saa-t1-fc-23",
+      "unit": "UD2",
+      "topic": "Del dato al modelo",
+      "ra": "",
+      "q": "¿Qué es el data leakage?",
+      "a": "Es una fuga de información que ocurre cuando el modelo accede durante el entrenamiento a datos que no debería conocer, produciendo resultados poco realistas."
+    },
+    {
+      "id": "saa-t1-fc-24",
+      "unit": "UD2",
+      "topic": "Del dato al modelo",
+      "ra": "",
+      "q": "¿Qué diferencia existe entre underfitting y overfitting?",
+      "a": "En underfitting el modelo es demasiado simple y aprende poco; en overfitting aprende demasiado los datos de entrenamiento y generaliza mal."
+    },
+    {
+      "id": "saa-t1-fc-25",
+      "unit": "UD2",
+      "topic": "Del dato al modelo",
+      "ra": "",
+      "q": "¿Qué es la validación cruzada?",
+      "a": "Es una técnica que evalúa varias veces el modelo utilizando diferentes particiones de los datos para obtener una estimación más fiable."
+    },
+    {
+      "id": "saa-t1-fc-26",
+      "unit": "UD2",
+      "topic": "Del dato al modelo",
+      "ra": "",
+      "q": "¿Qué ventaja aporta utilizar un Pipeline?",
+      "a": "Permite encadenar el preprocesamiento y el modelo de forma ordenada, reproducible y reduciendo errores como el data leakage."
+    },
+    {
+      "id": "saa-t1-fc-27",
+      "unit": "UD2",
+      "topic": "Del dato al modelo",
+      "ra": "",
+      "q": "¿Qué es un hiperparámetro?",
+      "a": "Es una configuración del modelo que se establece antes del entrenamiento, como max_depth o n_estimators."
+    },
+    {
+      "id": "saa-t1-fc-28",
+      "unit": "UD2",
+      "topic": "Del dato al modelo",
+      "ra": "",
+      "q": "¿Para qué sirve GridSearchCV?",
+      "a": "Prueba diferentes combinaciones de hiperparámetros y utiliza validación cruzada para seleccionar la configuración con mejor rendimiento."
+    },
+    {
+      "id": "saa-t1-fc-29",
+      "unit": "UD2",
+      "topic": "Del dato al modelo",
+      "ra": "",
+      "q": "¿Qué mide el Accuracy?",
+      "a": "Mide la proporción de predicciones correctas respecto al total de predicciones realizadas."
+    },
+    {
+      "id": "saa-t1-fc-30",
+      "unit": "UD2",
+      "topic": "Del dato al modelo",
+      "ra": "",
+      "q": "¿Por qué puede ser engañoso el Accuracy en un dataset desbalanceado?",
+      "a": "Porque un modelo puede acertar casi siempre la clase mayoritaria y obtener un Accuracy alto aunque falle en la clase minoritaria."
+    },
+    {
+      "id": "saa-t1-fc-31",
+      "unit": "UD2",
+      "topic": "Del dato al modelo",
+      "ra": "",
+      "q": "¿Qué es un falso positivo?",
+      "a": "Es un caso realmente negativo que el modelo clasifica incorrectamente como positivo."
+    },
+    {
+      "id": "saa-t1-fc-32",
+      "unit": "UD2",
+      "topic": "Del dato al modelo",
+      "ra": "",
+      "q": "¿Qué es un falso negativo?",
+      "a": "Es un caso realmente positivo que el modelo clasifica incorrectamente como negativo."
+    },
+    {
+      "id": "saa-t1-fc-33",
+      "unit": "UD2",
+      "topic": "Del dato al modelo",
+      "ra": "",
+      "q": "¿Qué mide la Precision?",
+      "a": "Indica qué proporción de los casos predichos como positivos eran realmente positivos."
+    },
+    {
+      "id": "saa-t1-fc-34",
+      "unit": "UD2",
+      "topic": "Del dato al modelo",
+      "ra": "",
+      "q": "¿Qué mide el Recall?",
+      "a": "Indica qué proporción de todos los positivos reales consiguió detectar correctamente el modelo."
+    },
+    {
+      "id": "saa-t1-fc-35",
+      "unit": "UD2",
+      "topic": "Del dato al modelo",
+      "ra": "",
+      "q": "¿Qué representa la métrica F1?",
+      "a": "Combina Precision y Recall en una única medida, siendo útil cuando interesa mantener un equilibrio entre ambas."
+    },
+    {
+      "id": "saa-t1-fc-36",
+      "unit": "UD2",
+      "topic": "Del dato al modelo",
+      "ra": "",
+      "q": "¿Qué mide el MAE en un problema de regresión?",
+      "a": "Mide el promedio del valor absoluto de los errores entre las predicciones y los valores reales."
+    },
+    {
+      "id": "saa-t1-fc-37",
+      "unit": "UD2",
+      "topic": "Del dato al modelo",
+      "ra": "",
+      "q": "¿Qué diferencia principal existe entre MSE y RMSE?",
+      "a": "MSE utiliza errores al cuadrado; RMSE es su raíz cuadrada y vuelve a expresarse en las mismas unidades que la variable objetivo."
+    },
+    {
+      "id": "saa-t1-fc-38",
+      "unit": "UD2",
+      "topic": "Del dato al modelo",
+      "ra": "",
+      "q": "¿Qué indica el coeficiente R²?",
+      "a": "Indica qué proporción de la variabilidad de la variable objetivo consigue explicar el modelo."
+    },
+    {
+      "id": "saa-t1-fc-39",
+      "unit": "UD2",
+      "topic": "Del dato al modelo",
+      "ra": "",
+      "q": "¿Qué significa que una variable tenga una Feature Importance alta?",
+      "a": "Significa que el modelo utiliza mucho esa variable para realizar sus predicciones; no implica que sea la causa del resultado."
+    },
+    {
+      "id": "saa-t1-fc-40",
+      "unit": "UD2",
+      "topic": "Del dato al modelo",
+      "ra": "",
+      "q": "¿Por qué no debemos elegir un modelo únicamente por obtener la métrica más alta?",
+      "a": "Porque también debemos analizar sus errores, capacidad de generalización, contexto del problema, interpretabilidad y consecuencias de las predicciones."
+    },
+    {
+      "id": "saa-t1-fc-41",
+      "unit": "UD3",
+      "topic": "Clasificación supervisada y evaluación",
+      "ra": "RA3",
+      "q": "¿Qué es un problema de clasificación supervisada?",
+      "a": "Es un problema en el que el modelo aprende a partir de ejemplos etiquetados para asignar una clase a nuevos datos."
+    },
+    {
+      "id": "saa-t1-fc-42",
+      "unit": "UD3",
+      "topic": "Clasificación supervisada y evaluación",
+      "ra": "RA3",
+      "q": "¿Qué diferencia hay entre clasificación binaria y clasificación multiclase?",
+      "a": "La clasificación binaria distingue entre dos clases, mientras que la multiclase permite elegir entre tres o más categorías."
+    },
+    {
+      "id": "saa-t1-fc-43",
+      "unit": "UD3",
+      "topic": "Clasificación supervisada y evaluación",
+      "ra": "RA3",
+      "q": "¿Qué representan normalmente X e y en un problema de clasificación?",
+      "a": "X contiene las características o variables predictoras e y contiene la etiqueta o clase que queremos predecir."
+    },
+    {
+      "id": "saa-t1-fc-44",
+      "unit": "UD3",
+      "topic": "Clasificación supervisada y evaluación",
+      "ra": "RA3",
+      "q": "¿Para qué se utiliza el conjunto de entrenamiento?",
+      "a": "Se utiliza para que el algoritmo aprenda los patrones existentes entre las características de entrada y la variable objetivo."
+    },
+    {
+      "id": "saa-t1-fc-45",
+      "unit": "UD3",
+      "topic": "Clasificación supervisada y evaluación",
+      "ra": "RA3",
+      "q": "¿Por qué puede ser necesario escalar las variables antes de utilizar k-NN?",
+      "a": "Porque k-NN utiliza distancias y una variable con valores mucho mayores podría influir demasiado en el resultado."
+    },
+    {
+      "id": "saa-t1-fc-46",
+      "unit": "UD3",
+      "topic": "Clasificación supervisada y evaluación",
+      "ra": "RA3",
+      "q": "¿Qué representa el hiperparámetro k en el algoritmo k-NN?",
+      "a": "Indica el número de vecinos más cercanos que se tendrán en cuenta para decidir la clase de un nuevo ejemplo."
+    },
+    {
+      "id": "saa-t1-fc-47",
+      "unit": "UD3",
+      "topic": "Clasificación supervisada y evaluación",
+      "ra": "RA3",
+      "q": "¿Qué devuelve la regresión logística antes de asignar una clase?",
+      "a": "Devuelve una probabilidad de pertenencia a una clase, que después se compara con un umbral de decisión."
+    },
+    {
+      "id": "saa-t1-fc-48",
+      "unit": "UD3",
+      "topic": "Clasificación supervisada y evaluación",
+      "ra": "RA3",
+      "q": "¿Cómo realiza una clasificación un árbol de decisión?",
+      "a": "Divide los datos mediante reglas sucesivas sobre sus atributos hasta llegar a una hoja que representa la clase predicha."
+    },
+    {
+      "id": "saa-t1-fc-49",
+      "unit": "UD3",
+      "topic": "Clasificación supervisada y evaluación",
+      "ra": "RA3",
+      "q": "¿Qué es Random Forest?",
+      "a": "Es un conjunto de árboles de decisión cuyas predicciones se combinan, normalmente mediante una votación."
+    },
+    {
+      "id": "saa-t1-fc-50",
+      "unit": "UD3",
+      "topic": "Clasificación supervisada y evaluación",
+      "ra": "RA3",
+      "q": "¿Qué intenta encontrar una SVM para separar dos clases?",
+      "a": "Busca una frontera o hiperplano que separe las clases intentando maximizar el margen entre ellas."
+    },
+    {
+      "id": "saa-t1-fc-51",
+      "unit": "UD3",
+      "topic": "Clasificación supervisada y evaluación",
+      "ra": "RA6",
+      "q": "¿Qué significa que un modelo tenga una buena capacidad de generalización?",
+      "a": "Significa que mantiene un buen rendimiento cuando trabaja con datos nuevos que no utilizó durante el entrenamiento."
+    },
+    {
+      "id": "saa-t1-fc-52",
+      "unit": "UD3",
+      "topic": "Clasificación supervisada y evaluación",
+      "ra": "RA6",
+      "q": "¿Qué es el overfitting o sobreajuste?",
+      "a": "Ocurre cuando el modelo aprende demasiado los datos de entrenamiento y después funciona peor con datos nuevos."
+    },
+    {
+      "id": "saa-t1-fc-53",
+      "unit": "UD3",
+      "topic": "Clasificación supervisada y evaluación",
+      "ra": "RA6",
+      "q": "¿Qué información proporciona una matriz de confusión?",
+      "a": "Muestra los aciertos y errores del clasificador mediante verdaderos positivos, verdaderos negativos, falsos positivos y falsos negativos."
+    },
+    {
+      "id": "saa-t1-fc-54",
+      "unit": "UD3",
+      "topic": "Clasificación supervisada y evaluación",
+      "ra": "RA6",
+      "q": "¿Por qué la Accuracy puede ser engañosa en un dataset desbalanceado?",
+      "a": "Porque el modelo puede acertar casi toda la clase mayoritaria y obtener una Accuracy alta aunque no detecte la clase minoritaria."
+    },
+    {
+      "id": "saa-t1-fc-55",
+      "unit": "UD3",
+      "topic": "Clasificación supervisada y evaluación",
+      "ra": "RA6",
+      "q": "¿Qué mide la Precision de un modelo de clasificación?",
+      "a": "Indica qué proporción de los casos que el modelo predijo como positivos eran realmente positivos."
+    },
+    {
+      "id": "saa-t1-fc-56",
+      "unit": "UD3",
+      "topic": "Clasificación supervisada y evaluación",
+      "ra": "RA6",
+      "q": "¿Qué mide el Recall de un modelo de clasificación?",
+      "a": "Indica qué proporción de todos los casos positivos reales consiguió detectar correctamente el modelo."
+    },
+    {
+      "id": "saa-t1-fc-57",
+      "unit": "UD3",
+      "topic": "Clasificación supervisada y evaluación",
+      "ra": "RA6",
+      "q": "¿Qué representa el F1-score?",
+      "a": "Combina Precision y Recall mediante su media armónica y permite valorar el equilibrio entre ambas métricas."
+    },
+    {
+      "id": "saa-t1-fc-58",
+      "unit": "UD3",
+      "topic": "Clasificación supervisada y evaluación",
+      "ra": "RA6",
+      "q": "¿Qué efecto suele tener disminuir el umbral de clasificación?",
+      "a": "Normalmente aumenta el Recall porque se detectan más positivos, aunque también pueden aumentar los falsos positivos."
+    },
+    {
+      "id": "saa-t1-fc-59",
+      "unit": "UD3",
+      "topic": "Clasificación supervisada y evaluación",
+      "ra": "RA6",
+      "q": "¿Para qué se utiliza class_weight en un problema con clases desbalanceadas?",
+      "a": "Permite dar mayor importancia durante el entrenamiento a los errores cometidos sobre la clase minoritaria."
+    },
+    {
+      "id": "saa-t1-fc-60",
+      "unit": "UD3",
+      "topic": "Clasificación supervisada y evaluación",
+      "ra": "RA6",
+      "q": "¿Qué hace SMOTE y dónde debe aplicarse?",
+      "a": "SMOTE genera ejemplos sintéticos de la clase minoritaria y debe aplicarse únicamente sobre los datos de entrenamiento."
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+---
+import BaseLayout from '@layouts/BaseLayout.astro';
+import Button from '@components/ui/Button.astro';
+import { SITE } from '@config/site';
+---
+
+<BaseLayout
+  title="404 · Página no encontrada"
+  description="La ruta solicitada no existe en TestBitdataIA."
+  indexable={false}
+>
+  <section class="container nf-wrap">
+    <div class="nf-card" data-reveal>
+      <span class="nf-badge mono">HTTP 404 · RUTA NO ENCONTRADA</span>
+      <p class="nf-code living-title" aria-hidden="true">404</p>
+      <h1>Este test no está en el temario</h1>
+      <p class="nf-msg">
+        La página que buscas fue movida o la URL no existe. Vuelve al panel principal para elegir asignatura, tipo test o flashcards.
+      </p>
+      <div class="nf-actions">
+        <Button href="/" variant="primary">Volver a Asignaturas</Button>
+        <Button href="/asignatura/pia/test/" variant="secondary">Ir a PIA Test</Button>
+      </div>
+      <p class="nf-wm mono">{SITE.watermark}</p>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .nf-wrap {
+    min-height: 68vh;
+    display: grid;
+    place-items: center;
+    padding-block: 4rem;
+  }
+  .nf-card {
+    max-width: 36rem;
+    width: 100%;
+    text-align: center;
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-2xl);
+    padding: 3rem 2rem;
+    box-shadow: var(--shadow-lg);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+  }
+  .nf-badge {
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: var(--color-cyan-fg);
+    padding: 0.35rem 0.9rem;
+    border-radius: var(--radius-full);
+    border: 1px solid rgba(0, 229, 255, 0.35);
+    background: rgba(0, 229, 255, 0.08);
+  }
+  .nf-code {
+    font-size: clamp(4.5rem, 14vw, 7.5rem);
+    font-weight: 900;
+    line-height: 0.95;
+    letter-spacing: -0.06em;
+  }
+  .nf-msg {
+    color: var(--color-text-muted);
+    max-width: 28rem;
+  }
+  .nf-actions {
+    display: flex;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 0.5rem;
+  }
+  .nf-wm {
+    margin-top: 1rem;
+    font-size: 0.75rem;
+    color: var(--color-text-subtle);
+  }
+</style>

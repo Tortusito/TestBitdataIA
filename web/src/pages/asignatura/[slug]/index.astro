@@ -1,0 +1,199 @@
+---
+import BaseLayout from '@layouts/BaseLayout.astro';
+import Button from '@components/ui/Button.astro';
+import SubjectIcon from '@components/common/SubjectIcon.astro';
+import { SUBJECTS } from '@data/catalog';
+import { webPageSchema } from '@config/schemas';
+import { SITE } from '@config/site';
+
+export function getStaticPaths() {
+  return SUBJECTS.map((subject) => ({
+    params: { slug: subject.slug },
+    props: { subject },
+  }));
+}
+
+const { subject } = Astro.props;
+const siteBase = (Astro.site?.href || SITE.url).replace(/\/$/, '');
+const schema = webPageSchema({
+  name: `${subject.name} · Temario y Modos de Estudio`,
+  description: subject.description,
+  url: `/asignatura/${subject.slug}/`,
+  siteBase,
+  breadcrumbs: [
+    { name: 'Inicio', url: '/' },
+    { name: subject.shortName, url: `/asignatura/${subject.slug}/` },
+  ],
+});
+
+const totalQ = subject.trimesters.reduce((a, t) => a + t.questions.length, 0);
+const totalFC = subject.trimesters.reduce((a, t) => a + t.flashcards.length, 0);
+---
+
+<BaseLayout title={subject.name} description={subject.description} schema={schema}>
+  <section class="container subj-hero">
+    <nav class="breadcrumb mono" aria-label="Migas de pan">
+      <a href="/">Asignaturas</a>
+      <span aria-hidden="true">/</span>
+      <span>{subject.code}</span>
+    </nav>
+
+    <div class="hub-card" data-reveal>
+      <div class="hub-head">
+        <div class="hub-icon" style={`--subj-accent: ${subject.accentHex};`}>
+          <SubjectIcon name={subject.icon} size={28} />
+        </div>
+        <div>
+          <span class="hub-code mono">{subject.code} · {totalQ} TEST · {totalFC} FLASHCARDS</span>
+          <h1>{subject.name}</h1>
+        </div>
+      </div>
+
+      <p class="hub-desc">{subject.description}</p>
+
+      <div class="hub-actions">
+        <Button href={`/asignatura/${subject.slug}/test/`} variant="primary">
+          Abrir Tipo Test ({totalQ})
+        </Button>
+        <Button href={`/asignatura/${subject.slug}/flashcards/`} variant="secondary">
+          Abrir Flashcards 3D ({totalFC})
+        </Button>
+      </div>
+    </div>
+  </section>
+
+  <section class="container trims-section">
+    {subject.trimesters.map((trim) => (
+      <div class="trim-block" data-reveal>
+        <div class="trim-head">
+          <div>
+            <h2>{trim.trimesterLabel}</h2>
+            <p class="trim-meta mono">
+              {trim.questions.length} preguntas tipo test · {trim.flashcards.length} flashcards · {trim.units.length} unidades
+            </p>
+          </div>
+          <div class="trim-btns">
+            <Button href={`/asignatura/${subject.slug}/test/?trim=${trim.trimesterId}`} variant="secondary">
+              Practicar Test
+            </Button>
+            <Button href={`/asignatura/${subject.slug}/flashcards/?trim=${trim.trimesterId}`} variant="ghost">
+              Repasar Flashcards
+            </Button>
+          </div>
+        </div>
+
+        <div class="units-grid" data-reveal-grid>
+          {trim.units.map((u) => {
+            const uq = trim.questions.filter((q) => q.unit === u.id).length;
+            const ufc = trim.flashcards.filter((f) => f.unit === u.id).length;
+            return (
+              <a href={`/asignatura/${subject.slug}/test/?trim=${trim.trimesterId}&unit=${u.id}`} class="unit-card">
+                <span class="unit-id mono">{u.id}</span>
+                <h3>{u.title}</h3>
+                <p class="mono">{uq} test · {ufc} flashcards</p>
+              </a>
+            );
+          })}
+        </div>
+      </div>
+    ))}
+  </section>
+</BaseLayout>
+
+<style>
+  .subj-hero { padding-top: 2rem; }
+  .breadcrumb {
+    display: flex;
+    gap: 0.5rem;
+    font-size: 0.82rem;
+    color: var(--color-text-muted);
+    margin-bottom: 1rem;
+  }
+  .breadcrumb a { text-decoration: none; }
+  .breadcrumb a:hover { color: var(--color-primary); }
+
+  .hub-card {
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-2xl);
+    padding: clamp(1.5rem, 3.5vw, 2.5rem);
+    display: flex;
+    flex-direction: column;
+    gap: 1.1rem;
+    box-shadow: var(--shadow-lg);
+  }
+  .hub-head {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+  }
+  .hub-icon {
+    width: 3.5rem;
+    height: 3.5rem;
+    border-radius: var(--radius-xl);
+    display: grid;
+    place-items: center;
+    color: var(--subj-accent);
+    background: rgba(148, 58, 222, 0.14);
+    border: 1px solid rgba(148, 58, 222, 0.35);
+  }
+  .hub-code {
+    font-size: 0.78rem;
+    color: var(--color-cyan-fg);
+    font-weight: 700;
+  }
+  .hub-head h1 { font-size: clamp(1.65rem, 3.5vw, 2.5rem); margin-top: 0.25rem; }
+  .hub-desc { color: var(--color-text-muted); max-width: 46rem; }
+  .hub-actions { display: flex; gap: 0.75rem; flex-wrap: wrap; }
+
+  .trims-section { margin-top: 2.5rem; display: flex; flex-direction: column; gap: 2rem; }
+  .trim-block {
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-2xl);
+    padding: 1.75rem;
+  }
+  .trim-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-bottom: 1.25rem;
+  }
+  .trim-meta { font-size: 0.8rem; color: var(--color-text-muted); margin-top: 0.25rem; }
+  .trim-btns { display: flex; gap: 0.6rem; flex-wrap: wrap; }
+
+  .units-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+  }
+  .unit-card {
+    text-decoration: none;
+    background: var(--color-surface-card);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-xl);
+    padding: 1.25rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    transition: transform var(--transition-base), border-color var(--transition-fast);
+  }
+  .unit-card:hover {
+    transform: translateY(-2px);
+    border-color: var(--color-primary);
+  }
+  .unit-id {
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: var(--color-primary);
+  }
+  .unit-card h3 { font-size: 1.05rem; }
+  .unit-card p { font-size: 0.8rem; color: var(--color-text-muted); margin-top: auto; }
+
+  @media (max-width: 820px) {
+    .units-grid { grid-template-columns: 1fr; }
+  }
+</style>

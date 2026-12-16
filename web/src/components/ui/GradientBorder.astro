@@ -1,0 +1,85 @@
+---
+interface Props {
+  borderWidth?: string;
+  radius?: string;
+  speed?: string;
+  class?: string;
+}
+
+const {
+  borderWidth = '1.5px',
+  radius = 'var(--radius-xl)',
+  speed = '4s',
+  class: className,
+} = Astro.props;
+---
+
+<div
+  class:list={['gb', className]}
+  style={`--gb-bw:${borderWidth};--gb-radius:${radius};--gb-speed:${speed};`}
+>
+  <slot />
+</div>
+
+<script>
+  function bindGradientBorders() {
+    for (const el of document.querySelectorAll<HTMLElement>('.gb')) {
+      if (el.dataset.gbBound === '1') continue;
+      el.dataset.gbBound = '1';
+      el.addEventListener('mousemove', (e: MouseEvent) => {
+        const r = el.getBoundingClientRect();
+        el.style.setProperty('--gb-mx', `${((e.clientX - r.left) / r.width) * 100}%`);
+        el.style.setProperty('--gb-my', `${((e.clientY - r.top) / r.height) * 100}%`);
+      });
+      el.addEventListener('mouseleave', () => {
+        el.style.removeProperty('--gb-mx');
+        el.style.removeProperty('--gb-my');
+      });
+    }
+  }
+  bindGradientBorders();
+  document.addEventListener('astro:page-load', bindGradientBorders);
+</script>
+
+<style>
+  .gb {
+    --gb-bw: 1.5px;
+    --gb-radius: var(--radius-xl);
+    --gb-speed: 4s;
+    --gb-mx: 50%;
+    --gb-my: 50%;
+    --gb-c1: #943ade;
+    --gb-c2: #c084fc;
+    --gb-c3: #00e5ff;
+    --gb-c4: #a855f7;
+    --gb-c5: #943ade;
+    position: relative;
+    isolation: isolate;
+    border-radius: var(--gb-radius);
+  }
+
+  .gb::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    padding: var(--gb-bw);
+    background: conic-gradient(
+      from var(--gb-angle) at var(--gb-mx) var(--gb-my),
+      var(--gb-c1), var(--gb-c2), var(--gb-c3), var(--gb-c4), var(--gb-c5)
+    );
+    -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    mask-composite: exclude;
+    animation: gb-rotate var(--gb-speed) linear infinite;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    pointer-events: none;
+    z-index: 2;
+  }
+
+  .gb:hover::before {
+    opacity: 1;
+  }
+</style>

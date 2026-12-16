@@ -1,0 +1,2012 @@
+{
+  "trimesterId": "t1",
+  "trimesterLabel": "1.er Trimestre",
+  "units": [
+    {
+      "id": "UD1",
+      "title": "Fundamentos de IA"
+    },
+    {
+      "id": "UD2",
+      "title": "Resolución de problemas"
+    },
+    {
+      "id": "UD3",
+      "title": "Procesamiento del Lenguaje Natural"
+    }
+  ],
+  "questions": [
+    {
+      "id": "mia-t1-q-1-1",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Cuál de estas opciones describe mejor la Inteligencia Artificial según la UD1?",
+      "options": [
+        "Capacidad de sistemas informáticos para realizar tareas que normalmente requieren inteligencia humana",
+        "Cualquier programa que ejecute una tarea automáticamente",
+        "Una hoja de cálculo con fórmulas complejas",
+        "Un sistema que siempre acierta y no necesita supervisión"
+      ],
+      "answer": 0,
+      "explanation": "La UD1 define la IA como la capacidad de sistemas informáticos para realizar tareas que normalmente requieren inteligencia humana, como aprender, razonar, comprender o tomar decisiones."
+    },
+    {
+      "id": "mia-t1-q-1-2",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Cuál de estas herramientas NO se considera IA por sí sola?",
+      "options": [
+        "Un temporizador que ejecuta siempre la misma acción",
+        "Un sistema recomendador de series",
+        "Un detector de spam entrenado con ejemplos",
+        "Un modelo que genera texto"
+      ],
+      "answer": 0,
+      "explanation": "Un temporizador sigue una regla fija y no aprende ni adapta su comportamiento; por eso es automatización simple, no IA."
+    },
+    {
+      "id": "mia-t1-q-1-3",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué cuatro acciones caracterizan a un sistema inteligente según la unidad?",
+      "options": [
+        "Percibir, procesar, aprender o razonar y actuar",
+        "Guardar, imprimir, borrar y compartir",
+        "Programar, compilar, ejecutar y depurar",
+        "Medir, sumar, ordenar y archivar"
+      ],
+      "answer": 0,
+      "explanation": "La secuencia presentada es: percibir información del entorno, procesarla, aprender o razonar y finalmente actuar."
+    },
+    {
+      "id": "mia-t1-q-1-4",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué diferencia principal se establece entre IA débil e IA general?",
+      "options": [
+        "La IA débil resuelve tareas específicas; la IA general aspiraría a realizar cualquier tarea intelectual humana",
+        "La IA débil no usa datos y la IA general sí",
+        "La IA general ya existe y se usa en móviles",
+        "La IA débil solo funciona con robots físicos"
+      ],
+      "answer": 0,
+      "explanation": "La IA débil está diseñada para tareas concretas. La IA general sería capaz de transferir conocimientos y resolver tareas intelectuales muy diversas, pero aún no existe."
+    },
+    {
+      "id": "mia-t1-q-1-5",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué significa entrenar un modelo de IA?",
+      "options": [
+        "Hacer que aprenda patrones a partir de datos",
+        "Usarlo para generar una respuesta con nuevos datos",
+        "Eliminar todos los datos después de usarlo",
+        "Convertirlo en un sistema experto basado solo en reglas"
+      ],
+      "answer": 0,
+      "explanation": "Entrenamiento es el proceso en el que el modelo aprende patrones a partir de datos. Usarlo después para predecir o responder se denomina inferencia."
+    },
+    {
+      "id": "mia-t1-q-1-6",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es la inferencia en IA?",
+      "options": [
+        "Usar un modelo ya entrenado para generar una predicción, clasificación o respuesta",
+        "Recopilar todos los datos disponibles",
+        "Crear manualmente las reglas del sistema",
+        "Reducir el número de variables de un conjunto de datos"
+      ],
+      "answer": 0,
+      "explanation": "La inferencia es la fase en la que se usa el modelo ya entrenado con nuevos datos para producir un resultado."
+    },
+    {
+      "id": "mia-t1-q-1-7",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Cuál es la relación correcta entre dato, información y conocimiento?",
+      "options": [
+        "Dato = valor en bruto; información = dato con significado; conocimiento = información interpretada para decidir",
+        "Dato = decisión; información = algoritmo; conocimiento = salida",
+        "Dato = modelo; información = entrenamiento; conocimiento = inferencia",
+        "Dato, información y conocimiento significan lo mismo"
+      ],
+      "answer": 0,
+      "explanation": "La unidad distingue dato como valor en bruto, información como datos organizados con significado y conocimiento como información interpretada para tomar decisiones."
+    },
+    {
+      "id": "mia-t1-q-1-8",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Cuál de estos NO aparece como tipo de dato que puede utilizar una IA?",
+      "options": [
+        "Texto, imagen, audio, vídeo, sensores y registros",
+        "Solo números enteros",
+        "Registros de uso de aplicaciones",
+        "Datos procedentes de sensores"
+      ],
+      "answer": 1,
+      "explanation": "La IA puede trabajar con múltiples formatos: texto, imagen, audio, vídeo, sensores y registros. No está limitada a números enteros."
+    },
+    {
+      "id": "mia-t1-q-1-9",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué técnica se basa en reglas lógicas, hechos y razonamiento?",
+      "options": [
+        "IA simbólica",
+        "Deep Learning",
+        "Visión artificial",
+        "IA generativa"
+      ],
+      "answer": 0,
+      "explanation": "La IA simbólica representa conocimiento mediante reglas y hechos, y utiliza razonamiento lógico para obtener conclusiones."
+    },
+    {
+      "id": "mia-t1-q-1-10",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué caracteriza al Machine Learning?",
+      "options": [
+        "Aprende patrones a partir de datos sin programar explícitamente todas las reglas",
+        "Solo ejecuta reglas escritas manualmente",
+        "No necesita datos para funcionar",
+        "Se limita a generar imágenes"
+      ],
+      "answer": 0,
+      "explanation": "Machine Learning permite aprender patrones a partir de ejemplos y utilizarlos para realizar predicciones o decisiones."
+    },
+    {
+      "id": "mia-t1-q-1-11",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué relación existe entre Deep Learning y Machine Learning?",
+      "options": [
+        "Deep Learning es una rama de Machine Learning que usa redes neuronales con muchas capas",
+        "Machine Learning es una rama de Deep Learning",
+        "Son exactamente lo mismo",
+        "Deep Learning solo sirve para sistemas expertos"
+      ],
+      "answer": 0,
+      "explanation": "La unidad presenta Deep Learning como una rama de Machine Learning basada en redes neuronales profundas."
+    },
+    {
+      "id": "mia-t1-q-1-12",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Cuál es un ejemplo típico de visión artificial?",
+      "options": [
+        "Leer una matrícula en una imagen",
+        "Traducir un texto de español a inglés",
+        "Recomendar una canción según gustos",
+        "Generar una respuesta conversacional"
+      ],
+      "answer": 0,
+      "explanation": "La visión artificial interpreta imágenes y vídeos; la lectura de matrículas es uno de los ejemplos mostrados."
+    },
+    {
+      "id": "mia-t1-q-1-13",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Cuál de estas tareas pertenece al Procesamiento del Lenguaje Natural (PLN)?",
+      "options": [
+        "Traducción automática",
+        "Control de un brazo robótico",
+        "Detección de defectos visuales en una fábrica",
+        "Optimización de rutas de reparto"
+      ],
+      "answer": 0,
+      "explanation": "El PLN trabaja con lenguaje humano. La traducción automática, los chatbots y el análisis de sentimiento son ejemplos de la unidad."
+    },
+    {
+      "id": "mia-t1-q-1-14",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué hace principalmente un sistema recomendador?",
+      "options": [
+        "Sugiere productos o contenidos según gustos y comportamiento",
+        "Detecta objetos en una fotografía",
+        "Convierte audio en texto sin personalización",
+        "Ejecuta únicamente reglas fijas"
+      ],
+      "answer": 0,
+      "explanation": "Los recomendadores analizan comportamiento, preferencias y patrones de usuarios para sugerir contenidos, productos o servicios."
+    },
+    {
+      "id": "mia-t1-q-1-15",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Cuál es un uso de IA mostrado en ciberseguridad?",
+      "options": [
+        "Detección de anomalías y fraudes",
+        "Creación de calendarios escolares",
+        "Conversión de documentos a PDF",
+        "Suma automática de columnas"
+      ],
+      "answer": 0,
+      "explanation": "La unidad incluye detección de anomalías, identificación de fraudes y detección de phishing como aplicaciones de IA en ciberseguridad."
+    },
+    {
+      "id": "mia-t1-q-1-16",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Cómo puede ayudar la IA en industria?",
+      "options": [
+        "Mediante mantenimiento predictivo, control de calidad y robots inteligentes",
+        "Solo mediante chatbots",
+        "Únicamente generando imágenes publicitarias",
+        "Sustituyendo todos los trabajadores"
+      ],
+      "answer": 0,
+      "explanation": "En industria se destacan mantenimiento predictivo, control de calidad y robótica inteligente."
+    },
+    {
+      "id": "mia-t1-q-1-17",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué beneficio de la IA se relaciona con adaptar servicios a cada persona?",
+      "options": [
+        "Personalización",
+        "Ruido",
+        "Sesgo",
+        "Caja negra"
+      ],
+      "answer": 0,
+      "explanation": "La personalización adapta contenidos, recomendaciones o servicios a las necesidades e intereses de cada usuario."
+    },
+    {
+      "id": "mia-t1-q-1-18",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué significa que una IA dependa de los datos?",
+      "options": [
+        "Que datos incompletos, incorrectos o sesgados pueden producir resultados malos",
+        "Que cuantos más datos haya, mejor funcionará siempre",
+        "Que no importa la calidad de los datos",
+        "Que la IA deja de necesitar evaluación"
+      ],
+      "answer": 0,
+      "explanation": "La calidad del resultado depende de la calidad y representatividad de los datos; más datos no garantizan mejores resultados."
+    },
+    {
+      "id": "mia-t1-q-1-19",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué se entiende por 'caja negra' en IA?",
+      "options": [
+        "Que puede ser difícil explicar cómo el modelo llegó a una respuesta",
+        "Que la IA solo funciona con datos secretos",
+        "Que el sistema no tiene salida visible",
+        "Que la IA siempre trabaja sin conexión"
+      ],
+      "answer": 0,
+      "explanation": "La expresión 'caja negra' se usa cuando el proceso interno del modelo es complejo y resulta difícil interpretar o justificar su decisión."
+    },
+    {
+      "id": "mia-t1-q-1-20",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué riesgo aparece cuando los datos de entrenamiento contienen prejuicios?",
+      "options": [
+        "Sesgos y discriminación",
+        "Mayor velocidad de procesamiento",
+        "Mejor explicabilidad",
+        "Reducción automática de errores"
+      ],
+      "answer": 0,
+      "explanation": "Si los datos contienen sesgos, el sistema puede reproducir o amplificar desigualdades y producir resultados discriminatorios."
+    },
+    {
+      "id": "mia-t1-q-1-21",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Cuál de estas prácticas forma parte del uso responsable de la IA?",
+      "options": [
+        "Verificar resultados, supervisar, documentar el uso y proteger los datos",
+        "Aceptar siempre la primera respuesta",
+        "Compartir todos los datos personales posibles",
+        "Eliminar la supervisión humana"
+      ],
+      "answer": 0,
+      "explanation": "La unidad recomienda verificar información, mantener supervisión humana, documentar el uso de IA y proteger los datos."
+    },
+    {
+      "id": "mia-t1-q-1-22",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "En la secuencia problema → datos → modelo → resultado → impacto, ¿qué ocurre en la fase 'resultado'?",
+      "options": [
+        "El modelo genera una respuesta o predicción",
+        "Se identifica la necesidad inicial",
+        "Se recopilan y preparan los datos",
+        "Se analizan las consecuencias sociales"
+      ],
+      "answer": 0,
+      "explanation": "Después de trabajar con los datos y el modelo, este produce una salida: predicción, clasificación, decisión o contenido."
+    },
+    {
+      "id": "mia-t1-q-1-23",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Cuál de estas afirmaciones es un error común sobre la IA?",
+      "options": [
+        "La IA siempre tiene razón",
+        "La IA puede equivocarse",
+        "La calidad de los datos influye en el resultado",
+        "La IA debe utilizarse con criterio"
+      ],
+      "answer": 0,
+      "explanation": "La unidad insiste en que la IA puede fallar, sesgarse o interpretar mal el contexto; por tanto, no siempre tiene razón."
+    },
+    {
+      "id": "mia-t1-q-1-24",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué ejemplo de la unidad corresponde a IA generativa?",
+      "options": [
+        "ChatGPT generando un texto nuevo",
+        "Una calculadora haciendo operaciones",
+        "Un temporizador apagando una luz",
+        "Una hoja de cálculo sumando celdas"
+      ],
+      "answer": 0,
+      "explanation": "La IA generativa crea contenido nuevo, como texto, imágenes, audio o código. ChatGPT generando texto es un ejemplo claro."
+    },
+    {
+      "id": "mia-t1-q-1-25",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Cuál resume mejor la idea principal de la UD1?",
+      "options": [
+        "Comprender qué es la IA, cómo funciona, dónde se aplica y usarla con criterio y responsabilidad",
+        "Aprender únicamente a programar redes neuronales",
+        "Memorizar marcas de herramientas de IA",
+        "Asumir que toda automatización es inteligencia artificial"
+      ],
+      "answer": 0,
+      "explanation": "La unidad busca comprender la IA, sus técnicas, aplicaciones, beneficios, límites y riesgos para utilizarla de forma crítica, ética y responsable."
+    },
+    {
+      "id": "mia-t1-q-2-1",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué elementos básicos aparecen al definir un problema?",
+      "options": [
+        "Situación inicial, objetivo, restricciones y criterios de éxito",
+        "Solo datos y algoritmo",
+        "Entrada, servidor y base de datos",
+        "Usuario, interfaz y red"
+      ],
+      "answer": 0,
+      "explanation": "Un problema se describe mediante situación inicial, objetivo, restricciones y criterios de éxito."
+    },
+    {
+      "id": "mia-t1-q-2-2",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Cuál es el orden general del proceso de resolución mostrado en la unidad?",
+      "options": [
+        "Analizar → representar → decidir → actuar → evaluar",
+        "Decidir → actuar → representar → analizar → evaluar",
+        "Representar → evaluar → actuar → decidir → analizar",
+        "Actuar → analizar → decidir → representar → evaluar"
+      ],
+      "answer": 0,
+      "explanation": "La secuencia propuesta es analizar, representar, decidir, actuar y evaluar."
+    },
+    {
+      "id": "mia-t1-q-2-3",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué caracteriza a un agente inteligente?",
+      "options": [
+        "Percibe, decide y actúa",
+        "Solo almacena datos",
+        "Solo ejecuta reglas",
+        "Solo funciona manualmente"
+      ],
+      "answer": 0,
+      "explanation": "Un agente percibe su entorno, toma decisiones y actúa para alcanzar un objetivo."
+    },
+    {
+      "id": "mia-t1-q-2-4",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué elemento del ciclo de un agente analiza el resultado obtenido?",
+      "options": [
+        "Retroalimentación",
+        "Percepción",
+        "Acción",
+        "Inicialización"
+      ],
+      "answer": 0,
+      "explanation": "La retroalimentación permite revisar el resultado de la acción."
+    },
+    {
+      "id": "mia-t1-q-2-5",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué automatización usa IA para decidir y resolver casos?",
+      "options": [
+        "Inteligente",
+        "Manual",
+        "Automatizada fija",
+        "Mecánica"
+      ],
+      "answer": 0,
+      "explanation": "La automatización inteligente utiliza IA para tomar decisiones."
+    },
+    {
+      "id": "mia-t1-q-2-6",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué caracteriza a una automatización adaptativa?",
+      "options": [
+        "Aprende y se ajusta según experiencia y datos",
+        "Siempre repite lo mismo",
+        "No usa entradas",
+        "Solo es manual"
+      ],
+      "answer": 0,
+      "explanation": "La automatización adaptativa ajusta su comportamiento con datos y experiencia."
+    },
+    {
+      "id": "mia-t1-q-2-7",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Cómo se expresa el conocimiento en un sistema basado en reglas?",
+      "options": [
+        "Con reglas SI... ENTONCES...",
+        "Con imágenes",
+        "Solo con probabilidades",
+        "Solo con redes neuronales"
+      ],
+      "answer": 0,
+      "explanation": "Los sistemas de reglas representan conocimiento con condiciones y acciones."
+    },
+    {
+      "id": "mia-t1-q-2-8",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es el motor de inferencia?",
+      "options": [
+        "El componente que aplica reglas sobre hechos para obtener conclusiones",
+        "La interfaz gráfica",
+        "Un sensor",
+        "Una base de datos externa"
+      ],
+      "answer": 0,
+      "explanation": "El motor de inferencia combina hechos y reglas para obtener conclusiones."
+    },
+    {
+      "id": "mia-t1-q-2-9",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué contiene la base de hechos?",
+      "options": [
+        "Información concreta y actual del caso",
+        "Reglas generales del dominio",
+        "Solo resultados finales",
+        "Solo código"
+      ],
+      "answer": 0,
+      "explanation": "La base de hechos recoge información específica del caso actual."
+    },
+    {
+      "id": "mia-t1-q-2-10",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué contiene la base de conocimiento?",
+      "options": [
+        "Reglas y conceptos generales del dominio",
+        "Solo datos temporales",
+        "Solo decisiones tomadas",
+        "Errores del sistema"
+      ],
+      "answer": 0,
+      "explanation": "La base de conocimiento contiene conocimiento general reutilizable."
+    },
+    {
+      "id": "mia-t1-q-2-11",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Cómo funciona el encadenamiento hacia adelante?",
+      "options": [
+        "Parte de hechos conocidos y aplica reglas para obtener conclusiones",
+        "Parte de una conclusión deseada",
+        "Convierte salidas difusas",
+        "Ordena reglas por antigüedad"
+      ],
+      "answer": 0,
+      "explanation": "El encadenamiento hacia adelante parte de los hechos."
+    },
+    {
+      "id": "mia-t1-q-2-12",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Cómo funciona el encadenamiento hacia atrás?",
+      "options": [
+        "Parte de un objetivo y comprueba qué condiciones permitirían alcanzarlo",
+        "Parte de los hechos y aplica todas las reglas",
+        "Convierte valores difusos",
+        "Elimina reglas"
+      ],
+      "answer": 0,
+      "explanation": "El encadenamiento hacia atrás parte de una conclusión u objetivo."
+    },
+    {
+      "id": "mia-t1-q-2-13",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "Si se activan varias reglas a la vez, ¿qué criterio puede resolver el conflicto?",
+      "options": [
+        "Prioridad, especificidad u orden de ejecución",
+        "Elegir al azar",
+        "Eliminar todas las reglas",
+        "Usar la última regla creada"
+      ],
+      "answer": 0,
+      "explanation": "La unidad propone prioridad, especificidad y orden de ejecución."
+    },
+    {
+      "id": "mia-t1-q-2-14",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Cuál es una ventaja de los sistemas de reglas?",
+      "options": [
+        "Sus decisiones pueden explicarse con claridad",
+        "Siempre aprenden solos",
+        "No necesitan mantenimiento",
+        "Gestionan toda incertidumbre perfectamente"
+      ],
+      "answer": 0,
+      "explanation": "Las reglas permiten explicar por qué se tomó una decisión."
+    },
+    {
+      "id": "mia-t1-q-2-15",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Cuál es una limitación típica de los sistemas de reglas?",
+      "options": [
+        "Son poco flexibles ante información imprecisa",
+        "No pueden usar condiciones",
+        "No permiten conclusiones",
+        "Solo funcionan con imágenes"
+      ],
+      "answer": 0,
+      "explanation": "Los sistemas clásicos manejan peor la vaguedad y la incertidumbre."
+    },
+    {
+      "id": "mia-t1-q-2-16",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es el razonamiento impreciso?",
+      "options": [
+        "Razonar con información vaga o no exacta",
+        "Cometer errores intencionadamente",
+        "Trabajar sin datos",
+        "Eliminar reglas"
+      ],
+      "answer": 0,
+      "explanation": "Permite trabajar con conceptos como 'bastante caliente' o 'más bien joven'."
+    },
+    {
+      "id": "mia-t1-q-2-17",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Cuál es la diferencia principal entre lógica clásica y lógica difusa?",
+      "options": [
+        "La clásica usa valores cerrados; la difusa permite grados de pertenencia",
+        "La clásica usa IA y la difusa no",
+        "La difusa solo admite sí/no",
+        "No hay diferencia"
+      ],
+      "answer": 0,
+      "explanation": "La lógica difusa admite grados entre 0 y 1."
+    },
+    {
+      "id": "mia-t1-q-2-18",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué indica una función de pertenencia?",
+      "options": [
+        "El grado con el que un valor pertenece a un conjunto difuso",
+        "La probabilidad exacta de que ocurra algo",
+        "El número de reglas",
+        "La velocidad del procesador"
+      ],
+      "answer": 0,
+      "explanation": "Una función de pertenencia asigna un grado entre 0 y 1."
+    },
+    {
+      "id": "mia-t1-q-2-19",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Cuál es un ejemplo de variable lingüística?",
+      "options": [
+        "Temperatura: frío, templado, caliente",
+        "Temperatura: 18, 20, 22",
+        "CPU: 3,4 GHz",
+        "Memoria: 16 GB"
+      ],
+      "answer": 0,
+      "explanation": "Las variables lingüísticas usan etiquetas del lenguaje natural."
+    },
+    {
+      "id": "mia-t1-q-2-20",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es la fuzzificación?",
+      "options": [
+        "Convertir un valor preciso en grados de pertenencia",
+        "Convertir una salida difusa en número final",
+        "Ordenar reglas",
+        "Eliminar variables"
+      ],
+      "answer": 0,
+      "explanation": "La fuzzificación transforma una entrada precisa en grados de pertenencia."
+    },
+    {
+      "id": "mia-t1-q-2-21",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es la defuzzificación?",
+      "options": [
+        "Convertir un resultado difuso en un valor concreto",
+        "Convertir un número en etiquetas difusas",
+        "Crear una base de hechos",
+        "Elegir una heurística"
+      ],
+      "answer": 0,
+      "explanation": "La defuzzificación produce una salida concreta."
+    },
+    {
+      "id": "mia-t1-q-2-22",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué hace la inferencia en un sistema difuso?",
+      "options": [
+        "Aplica reglas difusas a los grados de pertenencia",
+        "Convierte la salida en base de datos",
+        "Elimina entradas ambiguas",
+        "Sustituye reglas por código"
+      ],
+      "answer": 0,
+      "explanation": "La inferencia combina reglas y grados de pertenencia."
+    },
+    {
+      "id": "mia-t1-q-2-23",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Cuándo conviene utilizar reglas clásicas?",
+      "options": [
+        "Cuando las condiciones son claras y bien definidas",
+        "Cuando todo es vago",
+        "Cuando no hay criterios",
+        "Solo en bases de datos"
+      ],
+      "answer": 0,
+      "explanation": "Las reglas clásicas encajan bien con condiciones precisas."
+    },
+    {
+      "id": "mia-t1-q-2-24",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Cuándo conviene utilizar lógica difusa?",
+      "options": [
+        "Cuando hay vaguedad o conceptos graduales",
+        "Cuando solo hay sí/no",
+        "Cuando no hay entradas",
+        "Solo en bases de datos"
+      ],
+      "answer": 0,
+      "explanation": "La lógica difusa es útil cuando no hay fronteras exactas."
+    },
+    {
+      "id": "mia-t1-q-2-25",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es una heurística?",
+      "options": [
+        "Una regla práctica que orienta una decisión o búsqueda",
+        "Una contraseña",
+        "Una base de hechos",
+        "Una función exclusiva de lógica difusa"
+      ],
+      "answer": 0,
+      "explanation": "Una heurística ayuda a decidir o buscar de forma eficiente sin garantizar siempre la solución óptima."
+    },
+    {
+      "id": "mia-t1-q-2-26",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "En un problema de búsqueda, ¿qué representa un estado?",
+      "options": [
+        "Una situación posible del problema",
+        "Una regla SI... ENTONCES",
+        "Una función de pertenencia",
+        "Una prioridad"
+      ],
+      "answer": 0,
+      "explanation": "Un estado describe una situación posible dentro del problema."
+    },
+    {
+      "id": "mia-t1-q-2-27",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué son los operadores en un problema de búsqueda?",
+      "options": [
+        "Acciones que transforman un estado en otro",
+        "Valores difusos",
+        "Reglas de prioridad",
+        "Resultados finales"
+      ],
+      "answer": 0,
+      "explanation": "Los operadores permiten pasar de un estado a otro."
+    },
+    {
+      "id": "mia-t1-q-2-28",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es el objetivo en un problema de búsqueda?",
+      "options": [
+        "El estado que se desea alcanzar",
+        "La primera regla",
+        "El número de opciones",
+        "La función de pertenencia más alta"
+      ],
+      "answer": 0,
+      "explanation": "El objetivo es la situación final que queremos alcanzar."
+    },
+    {
+      "id": "mia-t1-q-2-29",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué significa buscar una solución?",
+      "options": [
+        "Explorar alternativas hasta encontrar una que cumpla el objetivo",
+        "Aplicar siempre la primera regla",
+        "Eliminar estados intermedios",
+        "Usar solo 0 y 1"
+      ],
+      "answer": 0,
+      "explanation": "La búsqueda explora alternativas dentro del espacio de estados."
+    },
+    {
+      "id": "mia-t1-q-2-30",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué criterio NO aparece para evaluar un sistema de reglas?",
+      "options": [
+        "Color del icono",
+        "Exactitud",
+        "Utilidad",
+        "Tiempo de respuesta"
+      ],
+      "answer": 0,
+      "explanation": "La estética del icono no es un criterio funcional de evaluación."
+    },
+    {
+      "id": "mia-t1-q-2-31",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué se valora al evaluar un sistema difuso?",
+      "options": [
+        "Comportamiento razonable, estabilidad y calidad de la salida",
+        "Número de colores",
+        "Usuarios registrados",
+        "Tamaño del archivo"
+      ],
+      "answer": 0,
+      "explanation": "Se valora que la salida sea coherente, estable y útil."
+    },
+    {
+      "id": "mia-t1-q-2-32",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Cuál es una buena práctica al diseñar sistemas de reglas o difusos?",
+      "options": [
+        "Definir con claridad, probar y documentar",
+        "Añadir excepciones sin límite",
+        "Evitar documentar",
+        "Usar variables irrelevantes"
+      ],
+      "answer": 0,
+      "explanation": "Claridad, coherencia, pruebas y documentación son buenas prácticas."
+    },
+    {
+      "id": "mia-t1-q-2-33",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Cuál es un error frecuente en un sistema de reglas?",
+      "options": [
+        "Crear reglas ambiguas",
+        "Documentar resultados",
+        "Validar con casos reales",
+        "Usar criterios consistentes"
+      ],
+      "answer": 0,
+      "explanation": "Las reglas ambiguas dificultan la interpretación y el mantenimiento."
+    },
+    {
+      "id": "mia-t1-q-2-34",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "En el caso integrador, ¿qué modelo se propone para clasificar incidencias?",
+      "options": [
+        "Sistema de reglas",
+        "Lógica difusa exclusivamente",
+        "Red neuronal profunda",
+        "Algoritmo genético"
+      ],
+      "answer": 0,
+      "explanation": "La clasificación de incidencias se plantea con reglas SI... ENTONCES."
+    },
+    {
+      "id": "mia-t1-q-2-35",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "En el caso integrador, ¿qué modelo se propone para climatización?",
+      "options": [
+        "Modelo difuso",
+        "Sistema manual",
+        "Solo reglas binarias",
+        "Búsqueda exhaustiva"
+      ],
+      "answer": 0,
+      "explanation": "La climatización es un caso adecuado para lógica difusa."
+    },
+    {
+      "id": "mia-t1-q-3-1",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es el Procesamiento del Lenguaje Natural (PLN)?",
+      "options": [
+        "Un conjunto de métodos que permite a los sistemas informáticos trabajar con lenguaje humano",
+        "Una técnica exclusiva para crear imágenes con IA",
+        "Un tipo de base de datos especializada en números",
+        "Un lenguaje de programación diseñado para robots"
+      ],
+      "answer": 0,
+      "explanation": "El PLN permite procesar lenguaje humano para tareas como clasificar textos, traducir, resumir, responder preguntas o trabajar con voz."
+    },
+    {
+      "id": "mia-t1-q-3-2",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Cuál de estas afirmaciones sobre un sistema de PLN es correcta?",
+      "options": [
+        "Puede producir respuestas útiles sin comprender como lo hace una persona",
+        "Siempre comprende el significado exactamente igual que un humano",
+        "Solo funciona con frases muy cortas",
+        "Necesita obligatoriamente conexión a Internet"
+      ],
+      "answer": 0,
+      "explanation": "Un sistema puede generar respuestas convincentes a partir de patrones y representaciones sin tener comprensión humana."
+    },
+    {
+      "id": "mia-t1-q-3-3",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "En la frase «banco» puede significar un asiento o una entidad financiera. ¿Qué tipo de ambigüedad aparece?",
+      "options": [
+        "Léxica",
+        "Sintáctica",
+        "Referencial",
+        "Fonética"
+      ],
+      "answer": 0,
+      "explanation": "La ambigüedad léxica ocurre cuando una misma palabra puede tener varios significados."
+    },
+    {
+      "id": "mia-t1-q-3-4",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué enseñó ELIZA desde un punto de vista didáctico?",
+      "options": [
+        "Que un sistema relativamente simple puede dar sensación de conversación inteligente",
+        "Que las redes neuronales ya existían como hoy en los años 60",
+        "Que un chatbot necesita siempre un LLM",
+        "Que la traducción automática era perfecta"
+      ],
+      "answer": 0,
+      "explanation": "ELIZA utilizaba reglas y patrones, pero aun así podía generar una fuerte sensación de diálogo."
+    },
+    {
+      "id": "mia-t1-q-3-5",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es un corpus en PLN?",
+      "options": [
+        "Una colección organizada de textos o transcripciones",
+        "Una sola palabra convertida en número",
+        "Un algoritmo para ordenar documentos",
+        "Una regla gramatical"
+      ],
+      "answer": 0,
+      "explanation": "Un corpus es un conjunto organizado de textos o transcripciones que puede emplearse para análisis, entrenamiento o evaluación."
+    },
+    {
+      "id": "mia-t1-q-3-6",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es un token?",
+      "options": [
+        "Una unidad de procesamiento definida por el tokenizador",
+        "Siempre una palabra completa",
+        "Una frase necesariamente terminada en punto",
+        "Un documento entero"
+      ],
+      "answer": 0,
+      "explanation": "Un token puede ser una palabra, parte de una palabra, signo u otra unidad según el tokenizador."
+    },
+    {
+      "id": "mia-t1-q-3-7",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Para qué sirve la normalización de texto?",
+      "options": [
+        "Para reducir variaciones innecesarias manteniendo la información útil",
+        "Para traducir automáticamente cualquier texto",
+        "Para añadir errores ortográficos al corpus",
+        "Para convertir todas las frases en imágenes"
+      ],
+      "answer": 0,
+      "explanation": "Normalizar busca homogeneizar el texto, por ejemplo controlando mayúsculas, espacios o ciertos signos, sin destruir información relevante."
+    },
+    {
+      "id": "mia-t1-q-3-8",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Cuál es la diferencia principal entre stemming y lematización?",
+      "options": [
+        "El stemming recorta palabras y la lematización busca su forma base lingüística",
+        "La lematización recorta letras al azar y el stemming traduce",
+        "Son exactamente la misma técnica",
+        "El stemming solo se usa con audio"
+      ],
+      "answer": 0,
+      "explanation": "El stemming aplica recortes o reglas para obtener una raíz aproximada; la lematización intenta obtener el lema correcto."
+    },
+    {
+      "id": "mia-t1-q-3-9",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué capa lingüística estudia la estructura de una oración?",
+      "options": [
+        "Sintaxis",
+        "Semántica",
+        "Pragmática",
+        "Fonética"
+      ],
+      "answer": 0,
+      "explanation": "La sintaxis estudia cómo se organizan y relacionan los elementos dentro de una oración."
+    },
+    {
+      "id": "mia-t1-q-3-10",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué capa lingüística se centra principalmente en el significado?",
+      "options": [
+        "Semántica",
+        "Morfología",
+        "Sintaxis",
+        "Tokenización"
+      ],
+      "answer": 0,
+      "explanation": "La semántica se ocupa del significado de palabras, expresiones y oraciones."
+    },
+    {
+      "id": "mia-t1-q-3-11",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "La frase «Hace frío aquí» puede ser una petición indirecta para cerrar una ventana. ¿Qué capa ayuda especialmente a interpretarlo?",
+      "options": [
+        "Pragmática",
+        "Morfología",
+        "Tokenización",
+        "Ortografía"
+      ],
+      "answer": 0,
+      "explanation": "La pragmática interpreta la intención a partir del contexto y de la situación comunicativa."
+    },
+    {
+      "id": "mia-t1-q-3-12",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "En una tarea de clasificación de texto, ¿qué hace normalmente el sistema?",
+      "options": [
+        "Asigna una categoría a un texto",
+        "Convierte obligatoriamente texto en audio",
+        "Dibuja un gráfico sin analizar el texto",
+        "Elimina todos los sustantivos"
+      ],
+      "answer": 0,
+      "explanation": "Clasificar significa asignar una etiqueta o categoría, por ejemplo spam/no spam o tipo de incidencia."
+    },
+    {
+      "id": "mia-t1-q-3-13",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Cuál es un problema típico del análisis de sentimiento?",
+      "options": [
+        "La ironía puede hacer que las palabras aparenten un sentimiento distinto del real",
+        "Solo puede analizar números",
+        "No puede trabajar con frases",
+        "Siempre necesita reconocer caras"
+      ],
+      "answer": 0,
+      "explanation": "La ironía y el contexto dificultan el análisis porque una frase puede usar palabras positivas con intención negativa, o al revés."
+    },
+    {
+      "id": "mia-t1-q-3-14",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué intenta detectar NER (Named Entity Recognition)?",
+      "options": [
+        "Entidades como personas, organizaciones, lugares o fechas",
+        "Únicamente faltas de ortografía",
+        "La velocidad del procesador",
+        "El tamaño de una base de datos"
+      ],
+      "answer": 0,
+      "explanation": "NER identifica y clasifica entidades mencionadas en el texto, como nombres de personas, empresas, ubicaciones o fechas."
+    },
+    {
+      "id": "mia-t1-q-3-15",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Por qué necesitamos representar las palabras con números?",
+      "options": [
+        "Porque los modelos matemáticos necesitan representaciones numéricas para operar",
+        "Porque las palabras no pueden almacenarse en un ordenador",
+        "Porque así dejan de tener significado",
+        "Porque todos los textos deben convertirse primero en sonido"
+      ],
+      "answer": 0,
+      "explanation": "Los modelos realizan cálculos matemáticos, por lo que necesitan transformar el lenguaje en representaciones numéricas."
+    },
+    {
+      "id": "mia-t1-q-3-16",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es un embedding?",
+      "options": [
+        "Una representación vectorial que intenta capturar propiedades o relaciones de significado",
+        "Una lista alfabética de palabras",
+        "Un archivo de audio comprimido",
+        "Una regla fija de un sistema experto"
+      ],
+      "answer": 0,
+      "explanation": "Los embeddings representan elementos como vectores; elementos con cierta similitud suelen quedar próximos en ese espacio."
+    },
+    {
+      "id": "mia-t1-q-3-17",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué ventaja tienen los embeddings contextuales?",
+      "options": [
+        "La representación de una palabra puede cambiar según el contexto en que aparece",
+        "Asignan siempre el mismo significado a cada palabra",
+        "Eliminan la necesidad de datos",
+        "Solo funcionan con nombres propios"
+      ],
+      "answer": 0,
+      "explanation": "Una palabra como «banco» puede necesitar representaciones diferentes según signifique asiento o entidad financiera."
+    },
+    {
+      "id": "mia-t1-q-3-18",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Para qué sirve el mecanismo de atención en modelos de lenguaje modernos?",
+      "options": [
+        "Para ponderar qué partes del contexto son más relevantes al procesar una entrada",
+        "Para corregir automáticamente cualquier dato falso",
+        "Para aumentar el volumen del audio",
+        "Para sustituir completamente la tokenización"
+      ],
+      "answer": 0,
+      "explanation": "La atención ayuda al modelo a relacionar elementos de la secuencia y a dar más peso a partes relevantes del contexto."
+    },
+    {
+      "id": "mia-t1-q-3-19",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es Transformer?",
+      "options": [
+        "Una arquitectura de redes neuronales basada en mecanismos de atención",
+        "Un formato de documento de texto",
+        "Un algoritmo exclusivo de visión artificial",
+        "Un tipo de base de datos relacional"
+      ],
+      "answer": 0,
+      "explanation": "Transformer es una arquitectura presentada en 2017 que utiliza atención y es la base de muchos modelos de lenguaje actuales."
+    },
+    {
+      "id": "mia-t1-q-3-20",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué describe mejor a un LLM?",
+      "options": [
+        "Un modelo de lenguaje de gran escala que trabaja con secuencias de tokens",
+        "Un programa que solo almacena respuestas escritas por humanos",
+        "Un sistema que garantiza siempre información verdadera",
+        "Un procesador especializado en bases de datos"
+      ],
+      "answer": 0,
+      "explanation": "LLM significa Large Language Model: un modelo de lenguaje de gran escala entrenado sobre grandes cantidades de datos."
+    },
+    {
+      "id": "mia-t1-q-3-21",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "De forma simplificada, ¿qué hace un modelo generativo de lenguaje al producir texto?",
+      "options": [
+        "Predice sucesivamente tokens plausibles según el contexto",
+        "Busca siempre una frase exacta guardada en una tabla",
+        "Consulta obligatoriamente Internet antes de cada palabra",
+        "Comprueba matemáticamente que todo lo generado es cierto"
+      ],
+      "answer": 0,
+      "explanation": "La generación se basa en predecir tokens de forma secuencial condicionados por el contexto disponible."
+    },
+    {
+      "id": "mia-t1-q-3-22",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es la ventana de contexto?",
+      "options": [
+        "La cantidad de información o tokens que el modelo puede considerar en una interacción",
+        "El tamaño físico de la ventana del navegador",
+        "La cantidad de usuarios conectados a una aplicación",
+        "El número de idiomas del modelo"
+      ],
+      "answer": 0,
+      "explanation": "La ventana de contexto limita cuánto contenido previo puede tener presente el modelo al procesar una solicitud."
+    },
+    {
+      "id": "mia-t1-q-3-23",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es un prompt?",
+      "options": [
+        "La instrucción o entrada que damos a un modelo para orientar su respuesta",
+        "Un conjunto de pesos de una red neuronal",
+        "Un archivo donde se guarda un corpus",
+        "Un tipo de entidad nombrada"
+      ],
+      "answer": 0,
+      "explanation": "El prompt incluye las instrucciones, contexto, restricciones y, cuando conviene, ejemplos que orientan la salida del modelo."
+    },
+    {
+      "id": "mia-t1-q-3-24",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué significa few-shot prompting?",
+      "options": [
+        "Incluir unos pocos ejemplos en el prompt para mostrar el comportamiento esperado",
+        "No dar ninguna instrucción al modelo",
+        "Entrenar de nuevo todo el modelo con millones de datos",
+        "Reducir la ventana de contexto a una sola palabra"
+      ],
+      "answer": 0,
+      "explanation": "Few-shot significa proporcionar algunos ejemplos de entrada/salida para guiar la tarea."
+    },
+    {
+      "id": "mia-t1-q-3-25",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué riesgo describe mejor una prompt injection?",
+      "options": [
+        "Una entrada intenta manipular al modelo para ignorar instrucciones o realizar acciones no deseadas",
+        "Un fallo físico del teclado",
+        "Un error de pronunciación al usar TTS",
+        "Una técnica para mejorar automáticamente los embeddings"
+      ],
+      "answer": 0,
+      "explanation": "La prompt injection intenta introducir instrucciones maliciosas o conflictivas para alterar el comportamiento esperado del sistema."
+    },
+    {
+      "id": "mia-t1-q-3-26",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Cuál es la idea básica de RAG?",
+      "options": [
+        "Recuperar información externa relevante antes de generar la respuesta",
+        "Entrenar un LLM desde cero en cada consulta",
+        "Eliminar todos los documentos externos",
+        "Convertir voz en texto sin usar documentos"
+      ],
+      "answer": 0,
+      "explanation": "RAG combina recuperación de información y generación: primero busca fragmentos relevantes y luego los usa como contexto."
+    },
+    {
+      "id": "mia-t1-q-3-27",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Por qué RAG no convierte automáticamente a un modelo en una «máquina de verdad»?",
+      "options": [
+        "Porque puede recuperar información incorrecta, incompleta o mal interpretada",
+        "Porque RAG solo funciona con imágenes",
+        "Porque no utiliza documentos",
+        "Porque impide al modelo utilizar contexto"
+      ],
+      "answer": 0,
+      "explanation": "RAG mejora el acceso a fuentes externas, pero siguen existiendo errores de recuperación, fuentes deficientes y problemas de generación."
+    },
+    {
+      "id": "mia-t1-q-3-28",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué significan ASR y TTS en sistemas de voz?",
+      "options": [
+        "ASR convierte voz en texto y TTS convierte texto en voz",
+        "ASR traduce idiomas y TTS detecta entidades",
+        "ASR crea embeddings y TTS entrena modelos",
+        "Ambos significan exactamente lo mismo"
+      ],
+      "answer": 0,
+      "explanation": "ASR es reconocimiento automático del habla; TTS es síntesis de voz a partir de texto."
+    },
+    {
+      "id": "mia-t1-q-3-29",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es Whisper dentro del contexto de esta unidad?",
+      "options": [
+        "Un sistema/modelo de reconocimiento automático de voz",
+        "Un sistema experto basado únicamente en reglas",
+        "Un motor de bases de datos",
+        "Una técnica exclusiva de clasificación de imágenes"
+      ],
+      "answer": 0,
+      "explanation": "Whisper es un ejemplo moderno de reconocimiento de voz (ASR), útil para convertir audio hablado en texto."
+    },
+    {
+      "id": "mia-t1-q-3-30",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "Antes de decidir usar PLN en un proyecto, ¿qué pregunta es especialmente importante?",
+      "options": [
+        "¿El problema realmente requiere lenguaje y disponemos de datos, métricas y recursos adecuados?",
+        "¿Podemos usar el modelo más grande aunque no haga falta?",
+        "¿Podemos evitar definir criterios de éxito?",
+        "¿Podemos prescindir de evaluar errores?"
+      ],
+      "answer": 0,
+      "explanation": "La viabilidad exige comprobar necesidad real, datos, calidad, costes, privacidad, riesgos y criterios de evaluación."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "mia-t1-fc-1-1",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es la Inteligencia Artificial?",
+      "a": "Es la capacidad de un sistema informático para realizar tareas que normalmente requieren inteligencia humana."
+    },
+    {
+      "id": "mia-t1-fc-1-2",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué diferencia hay entre automatización simple e IA?",
+      "a": "La automatización sigue reglas fijas; la IA puede aprender, razonar o adaptarse a partir de datos."
+    },
+    {
+      "id": "mia-t1-fc-1-3",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué significa que un sistema inteligente percibe?",
+      "a": "Que recibe información del entorno mediante texto, imágenes, sonido, sensores u otras entradas."
+    },
+    {
+      "id": "mia-t1-fc-1-4",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué significa que un sistema inteligente procesa información?",
+      "a": "Que analiza los datos recibidos para obtener información útil."
+    },
+    {
+      "id": "mia-t1-fc-1-5",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué significa que un sistema inteligente actúa?",
+      "a": "Que genera una respuesta, decisión o acción a partir de la información procesada."
+    },
+    {
+      "id": "mia-t1-fc-1-6",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es la IA débil o estrecha?",
+      "a": "Es una IA diseñada para resolver una tarea concreta y específica."
+    },
+    {
+      "id": "mia-t1-fc-1-7",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es la IA general o AGI?",
+      "a": "Sería una IA capaz de realizar distintas tareas intelectuales como una persona; actualmente no existe."
+    },
+    {
+      "id": "mia-t1-fc-1-8",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es un algoritmo?",
+      "a": "Es un conjunto ordenado de pasos o instrucciones para resolver un problema."
+    },
+    {
+      "id": "mia-t1-fc-1-9",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es un modelo de IA?",
+      "a": "Es un sistema que ha aprendido patrones y puede generar predicciones, clasificaciones o respuestas."
+    },
+    {
+      "id": "mia-t1-fc-1-10",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es un dato?",
+      "a": "Es un valor o elemento de información en bruto que puede utilizarse para entrenar una IA."
+    },
+    {
+      "id": "mia-t1-fc-1-11",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es el entrenamiento de un modelo?",
+      "a": "Es el proceso mediante el cual el modelo aprende patrones utilizando ejemplos o datos."
+    },
+    {
+      "id": "mia-t1-fc-1-12",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es la inferencia?",
+      "a": "Es el uso de un modelo entrenado para obtener una predicción, clasificación o respuesta."
+    },
+    {
+      "id": "mia-t1-fc-1-13",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué diferencia hay entre entrenamiento e inferencia?",
+      "a": "En el entrenamiento el modelo aprende; en la inferencia utiliza lo aprendido para responder."
+    },
+    {
+      "id": "mia-t1-fc-1-14",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué diferencia hay entre dato e información?",
+      "a": "El dato es un valor en bruto y la información es ese dato interpretado dentro de un contexto."
+    },
+    {
+      "id": "mia-t1-fc-1-15",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es el conocimiento?",
+      "a": "Es información interpretada que permite comprender una situación o tomar decisiones."
+    },
+    {
+      "id": "mia-t1-fc-1-16",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué tipos de datos puede utilizar una IA?",
+      "a": "Texto, imágenes, audio, vídeo, sensores, registros y otros datos digitales."
+    },
+    {
+      "id": "mia-t1-fc-1-17",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es un patrón en IA?",
+      "a": "Es una relación o regularidad que el sistema identifica dentro de los datos."
+    },
+    {
+      "id": "mia-t1-fc-1-18",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es una predicción?",
+      "a": "Es una estimación sobre un resultado futuro basada en patrones aprendidos de datos anteriores."
+    },
+    {
+      "id": "mia-t1-fc-1-19",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué necesita un sistema de IA para resolver correctamente un problema?",
+      "a": "Un problema bien definido, datos adecuados, un modelo apropiado y una evaluación de los resultados."
+    },
+    {
+      "id": "mia-t1-fc-1-20",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Por qué es importante definir correctamente el problema antes de crear una IA?",
+      "a": "Porque determina qué datos, modelo y resultados serán necesarios."
+    },
+    {
+      "id": "mia-t1-fc-1-21",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es la IA simbólica?",
+      "a": "Es un enfoque de IA basado en reglas, hechos y razonamiento lógico."
+    },
+    {
+      "id": "mia-t1-fc-1-22",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es Machine Learning?",
+      "a": "Es una rama de la IA que permite aprender patrones a partir de datos."
+    },
+    {
+      "id": "mia-t1-fc-1-23",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué diferencia hay entre IA simbólica y Machine Learning?",
+      "a": "La IA simbólica usa reglas definidas; Machine Learning aprende patrones a partir de datos."
+    },
+    {
+      "id": "mia-t1-fc-1-24",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es Deep Learning?",
+      "a": "Es una rama del Machine Learning basada en redes neuronales con muchas capas."
+    },
+    {
+      "id": "mia-t1-fc-1-25",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué diferencia básica hay entre Machine Learning y Deep Learning?",
+      "a": "Deep Learning utiliza redes neuronales profundas y suele necesitar más datos y potencia de cálculo."
+    },
+    {
+      "id": "mia-t1-fc-1-26",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué hace la visión artificial?",
+      "a": "Permite a los sistemas analizar e interpretar imágenes y vídeos."
+    },
+    {
+      "id": "mia-t1-fc-1-27",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "Pon un ejemplo de aplicación de visión artificial.",
+      "a": "Reconocimiento de matrículas, detección de objetos o análisis de imágenes médicas."
+    },
+    {
+      "id": "mia-t1-fc-1-28",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es el Procesamiento del Lenguaje Natural?",
+      "a": "Es el área de la IA que permite comprender, analizar o generar lenguaje humano."
+    },
+    {
+      "id": "mia-t1-fc-1-29",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "Pon un ejemplo de aplicación de PLN.",
+      "a": "Chatbots, traductores automáticos o análisis de sentimiento."
+    },
+    {
+      "id": "mia-t1-fc-1-30",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es la robótica inteligente?",
+      "a": "Es la combinación de robótica e IA para que un robot perciba, decida y actúe en el mundo real."
+    },
+    {
+      "id": "mia-t1-fc-1-31",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es la IA generativa?",
+      "a": "Es una IA capaz de crear contenido nuevo como texto, imágenes, audio o código."
+    },
+    {
+      "id": "mia-t1-fc-1-32",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es un sistema recomendador?",
+      "a": "Es un sistema que propone contenidos, productos o servicios según los gustos y comportamiento del usuario."
+    },
+    {
+      "id": "mia-t1-fc-1-33",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Cómo puede ayudar la IA en educación?",
+      "a": "Puede personalizar el aprendizaje, ofrecer tutores virtuales y detectar dificultades."
+    },
+    {
+      "id": "mia-t1-fc-1-34",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Cómo puede ayudar la IA en sanidad?",
+      "a": "Puede apoyar el diagnóstico, analizar imágenes médicas y ayudar en la investigación."
+    },
+    {
+      "id": "mia-t1-fc-1-35",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Cómo puede aplicarse la IA en ciberseguridad?",
+      "a": "Detectando anomalías, fraudes, ataques o comportamientos sospechosos."
+    },
+    {
+      "id": "mia-t1-fc-1-36",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué significa que una IA dependa de la calidad de los datos?",
+      "a": "Que datos incompletos, incorrectos o sesgados pueden producir resultados erróneos."
+    },
+    {
+      "id": "mia-t1-fc-1-37",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué significa que una IA sea una “caja negra”?",
+      "a": "Que resulta difícil comprender o explicar cómo ha llegado a una determinada decisión."
+    },
+    {
+      "id": "mia-t1-fc-1-38",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es un sesgo en IA?",
+      "a": "Es una tendencia injusta o incorrecta en los resultados causada por los datos o el diseño del sistema."
+    },
+    {
+      "id": "mia-t1-fc-1-39",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué riesgo existe al usar datos personales en sistemas de IA?",
+      "a": "Puede producirse pérdida de privacidad o un uso inadecuado de la información."
+    },
+    {
+      "id": "mia-t1-fc-1-40",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué implica utilizar la IA de forma responsable?",
+      "a": "Verificar sus resultados, supervisar su uso, proteger los datos y tener en cuenta sus riesgos y consecuencias."
+    },
+    {
+      "id": "mia-t1-fc-2-1",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es un problema en el contexto de la IA?",
+      "a": "Una situación con un estado inicial, un objetivo, unas restricciones y unos criterios de éxito."
+    },
+    {
+      "id": "mia-t1-fc-2-2",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué pasos generales se siguen para resolver un problema?",
+      "a": "Analizar, representar, decidir, actuar y evaluar."
+    },
+    {
+      "id": "mia-t1-fc-2-3",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es un agente inteligente?",
+      "a": "Un sistema de IA que percibe su entorno, decide qué hacer y actúa para alcanzar un objetivo."
+    },
+    {
+      "id": "mia-t1-fc-2-4",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Cuáles son las fases básicas del ciclo de un agente?",
+      "a": "Percepción, decisión, acción y retroalimentación."
+    },
+    {
+      "id": "mia-t1-fc-2-5",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es la automatización inteligente?",
+      "a": "La automatización que utiliza IA para tomar decisiones y resolver casos."
+    },
+    {
+      "id": "mia-t1-fc-2-6",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué caracteriza a una automatización adaptativa?",
+      "a": "Que aprende y se ajusta según los datos y la experiencia."
+    },
+    {
+      "id": "mia-t1-fc-2-7",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es un sistema basado en reglas?",
+      "a": "Un sistema que resuelve problemas aplicando conocimiento expresado mediante reglas del tipo “SI... ENTONCES...”."
+    },
+    {
+      "id": "mia-t1-fc-2-8",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es una regla?",
+      "a": "Una condición o conjunto de condiciones que, si se cumplen, producen una acción o conclusión."
+    },
+    {
+      "id": "mia-t1-fc-2-9",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es el motor de inferencia?",
+      "a": "El componente que aplica las reglas sobre los hechos para obtener una conclusión."
+    },
+    {
+      "id": "mia-t1-fc-2-10",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué diferencia hay entre base de conocimiento y base de hechos?",
+      "a": "La base de conocimiento contiene reglas y conceptos generales; la base de hechos contiene los datos concretos del caso actual."
+    },
+    {
+      "id": "mia-t1-fc-2-11",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es el encadenamiento hacia adelante?",
+      "a": "Un proceso que parte de hechos conocidos y aplica reglas para obtener nuevas conclusiones."
+    },
+    {
+      "id": "mia-t1-fc-2-12",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es el encadenamiento hacia atrás?",
+      "a": "Un proceso que parte de un objetivo o conclusión y comprueba si se cumplen las condiciones necesarias para alcanzarlo."
+    },
+    {
+      "id": "mia-t1-fc-2-13",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Cómo pueden resolverse conflictos entre varias reglas activas?",
+      "a": "Mediante prioridad, especificidad u orden de ejecución."
+    },
+    {
+      "id": "mia-t1-fc-2-14",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es el razonamiento impreciso?",
+      "a": "La capacidad de razonar con información vaga, no exacta o gradual."
+    },
+    {
+      "id": "mia-t1-fc-2-15",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué diferencia principal hay entre lógica clásica y lógica difusa?",
+      "a": "La lógica clásica trabaja con valores cerrados, como verdadero o falso; la lógica difusa permite grados de pertenencia entre 0 y 1."
+    },
+    {
+      "id": "mia-t1-fc-2-16",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es un conjunto difuso?",
+      "a": "Un conjunto cuyos elementos pueden pertenecer a él con distintos grados entre 0 y 1."
+    },
+    {
+      "id": "mia-t1-fc-2-17",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es una función de pertenencia?",
+      "a": "Una función que indica con qué grado pertenece un valor a un conjunto difuso."
+    },
+    {
+      "id": "mia-t1-fc-2-18",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es la fuzzificación?",
+      "a": "El proceso de convertir un valor numérico preciso en grados de pertenencia a varios conjuntos difusos."
+    },
+    {
+      "id": "mia-t1-fc-2-19",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es la defuzzificación?",
+      "a": "El proceso de convertir un resultado difuso en un valor concreto de salida."
+    },
+    {
+      "id": "mia-t1-fc-2-20",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es una heurística?",
+      "a": "Una regla práctica que ayuda a decidir más rápido cuando no existe una solución perfecta evidente."
+    },
+    {
+      "id": "mia-t1-fc-3-1",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es el Procesamiento del Lenguaje Natural (PLN)?",
+      "a": "Es el área de la inteligencia artificial que permite a los sistemas informáticos procesar y trabajar con lenguaje humano, como textos o conversaciones."
+    },
+    {
+      "id": "mia-t1-fc-3-2",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es un corpus en Procesamiento del Lenguaje Natural?",
+      "a": "Es una colección de textos o transcripciones utilizada para analizar lenguaje, entrenar sistemas o comprobar cómo funcionan."
+    },
+    {
+      "id": "mia-t1-fc-3-3",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué significa tokenizar un texto?",
+      "a": "Significa dividir el texto en unidades más pequeñas llamadas tokens. Dependiendo del tokenizador, un token puede corresponder a una palabra, parte de una palabra, un signo u otra unidad."
+    },
+    {
+      "id": "mia-t1-fc-3-4",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Para qué sirve normalizar un texto antes de procesarlo?",
+      "a": "Sirve para reducir variaciones innecesarias y preparar el texto para su procesamiento. Puede incluir operaciones como tratar espacios, mayúsculas o determinados caracteres, dependiendo de la tarea."
+    },
+    {
+      "id": "mia-t1-fc-3-5",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué diferencia básica existe entre stemming y lematización?",
+      "a": "El stemming intenta obtener una raíz mediante recortes o reglas, mientras que la lematización intenta obtener la forma base lingüística o lema de la palabra."
+    },
+    {
+      "id": "mia-t1-fc-3-6",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué estudia la sintaxis de una oración?",
+      "a": "Estudia cómo se organizan y se relacionan las palabras dentro de una oración."
+    },
+    {
+      "id": "mia-t1-fc-3-7",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué estudia la semántica?",
+      "a": "Estudia el significado de las palabras, expresiones y oraciones."
+    },
+    {
+      "id": "mia-t1-fc-3-8",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Por qué el contexto es importante cuando una IA procesa lenguaje?",
+      "a": "Porque una misma palabra puede tener significados diferentes dependiendo de la frase en la que aparezca. Por ejemplo, “banco” puede referirse a una entidad financiera o a un asiento. Las representaciones contextuales permiten representar un mismo token de forma diferente según su contexto."
+    },
+    {
+      "id": "mia-t1-fc-3-9",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿En qué consiste la clasificación de textos?",
+      "a": "Consiste en asignar una categoría a un texto. Por ejemplo, clasificar un correo como spam/no spam o una incidencia según su tipo."
+    },
+    {
+      "id": "mia-t1-fc-3-10",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué intenta determinar el análisis de sentimiento?",
+      "a": "Intenta identificar la orientación o sentimiento expresado en un texto, por ejemplo si es positivo, negativo o neutro. El contexto, la ironía y otras características del lenguaje pueden dificultar la tarea."
+    },
+    {
+      "id": "mia-t1-fc-3-11",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué hace el reconocimiento de entidades nombradas o NER?",
+      "a": "Localiza y clasifica entidades dentro del texto, como personas, organizaciones, lugares, productos o cantidades."
+    },
+    {
+      "id": "mia-t1-fc-3-12",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Por qué se transforma el lenguaje en números antes de utilizarlo en muchos modelos de IA?",
+      "a": "Porque los modelos realizan operaciones matemáticas y necesitan representar el texto mediante valores numéricos para poder procesarlo."
+    },
+    {
+      "id": "mia-t1-fc-3-13",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es un embedding?",
+      "a": "Es una representación mediante vectores numéricos. En los embeddings de palabras, términos con significados relacionados pueden tener representaciones más próximas entre sí que términos sin relación."
+    },
+    {
+      "id": "mia-t1-fc-3-14",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué hace el mecanismo de atención?",
+      "a": "Permite al modelo ponderar qué partes de la información disponible son más relevantes al procesar una secuencia y relacionar diferentes elementos entre sí."
+    },
+    {
+      "id": "mia-t1-fc-3-15",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es un Transformer?",
+      "a": "Es una arquitectura de red neuronal presentada en 2017 y basada en mecanismos de atención. Se convirtió en una arquitectura fundamental para numerosos sistemas modernos de Procesamiento del Lenguaje Natural."
+    },
+    {
+      "id": "mia-t1-fc-3-16",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es un LLM?",
+      "a": "Un LLM (Large Language Model) es un modelo de lenguaje de gran escala entrenado para trabajar con secuencias de lenguaje. En los modelos generativos, una de sus funciones fundamentales es predecir tokens a partir del contexto disponible."
+    },
+    {
+      "id": "mia-t1-fc-3-17",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es un prompt?",
+      "a": "Es la entrada o instrucción que proporcionamos a un modelo para indicarle qué queremos que haga. Puede incluir la tarea, contexto, restricciones y ejemplos."
+    },
+    {
+      "id": "mia-t1-fc-3-18",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué significa RAG y para qué se utiliza?",
+      "a": "RAG significa Retrieval-Augmented Generation. Combina un sistema de recuperación de información con un modelo generativo: primero recupera información relevante de documentos y después utiliza esa información para ayudar a generar la respuesta."
+    },
+    {
+      "id": "mia-t1-fc-3-19",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué diferencia existe entre reconocimiento de voz y síntesis de voz?",
+      "a": "El reconocimiento automático del habla o ASR transforma voz en texto, mientras que la síntesis de voz o TTS transforma texto en voz. Whisper es un ejemplo de sistema desarrollado para tareas de reconocimiento del habla."
+    },
+    {
+      "id": "mia-t1-fc-3-20",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Por qué debemos evaluar las limitaciones de un sistema de PLN antes de utilizarlo en un caso real?",
+      "a": "Porque un sistema de PLN puede cometer errores, interpretar incorrectamente el lenguaje o no ser adecuado para todos los contextos. Antes de implantarlo hay que comprobar si resuelve realmente el problema planteado y valorar sus resultados y limitaciones. El análisis del potencial, las aplicaciones y las limitaciones del PLN forma parte explícita del currículo oficial de Modelos de Inteligencia Artificial."
+    }
+  ]
+}

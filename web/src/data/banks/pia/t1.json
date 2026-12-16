@@ -1,0 +1,2632 @@
+{
+  "trimesterId": "t1",
+  "trimesterLabel": "1.er Trimestre",
+  "units": [
+    {
+      "id": "UD1",
+      "title": "Python para construir software de IA"
+    },
+    {
+      "id": "UD2",
+      "title": "Datos, formatos, NumPy, Pandas y APIs"
+    },
+    {
+      "id": "UD3",
+      "title": "Construimos una aplicación con IA"
+    }
+  ],
+  "questions": [
+    {
+      "id": "pia-t1-q-ud1-1",
+      "unit": "UD1",
+      "topic": "Python para construir software de IA",
+      "ra": "",
+      "q": "¿Qué característica describe mejor a Python?",
+      "options": [
+        "Es un lenguaje interpretado y de propósito general.",
+        "Solo sirve para crear páginas web.",
+        "Es un sistema operativo.",
+        "Solo puede ejecutarse en Linux."
+      ],
+      "answer": 0,
+      "explanation": "Python es interpretado, multiplataforma y de propósito general."
+    },
+    {
+      "id": "pia-t1-q-ud1-2",
+      "unit": "UD1",
+      "topic": "Python para construir software de IA",
+      "ra": "",
+      "q": "¿Para qué sirve principalmente una variable?",
+      "options": [
+        "Para guardar un valor que puede utilizarse posteriormente.",
+        "Para instalar librerías.",
+        "Para crear carpetas automáticamente.",
+        "Para conectarse siempre a Internet."
+      ],
+      "answer": 0,
+      "explanation": "Una variable almacena datos en memoria para reutilizarlos o modificarlos."
+    },
+    {
+      "id": "pia-t1-q-ud1-3",
+      "unit": "UD1",
+      "topic": "Python para construir software de IA",
+      "ra": "",
+      "q": "¿Cuál de estos valores es de tipo float?",
+      "options": [
+        "3.14",
+        "7",
+        "\"Hola\"",
+        "True"
+      ],
+      "answer": 0,
+      "explanation": "Un float representa números decimales."
+    },
+    {
+      "id": "pia-t1-q-ud1-4",
+      "unit": "UD1",
+      "topic": "Python para construir software de IA",
+      "ra": "",
+      "q": "¿Qué devuelve input() de forma predeterminada?",
+      "options": [
+        "Texto (str).",
+        "Un entero (int).",
+        "Un booleano (bool).",
+        "Siempre un decimal (float)."
+      ],
+      "answer": 0,
+      "explanation": "input() devuelve texto; si necesitamos un número debemos convertirlo."
+    },
+    {
+      "id": "pia-t1-q-ud1-5",
+      "unit": "UD1",
+      "topic": "Python para construir software de IA",
+      "ra": "",
+      "q": "¿Para qué se usa ==?",
+      "options": [
+        "Para comprobar si dos valores son iguales.",
+        "Para asignar un valor.",
+        "Para importar una librería.",
+        "Para crear una función."
+      ],
+      "answer": 0,
+      "explanation": "== compara valores, mientras que = asigna."
+    },
+    {
+      "id": "pia-t1-q-ud1-6",
+      "unit": "UD1",
+      "topic": "Python para construir software de IA",
+      "ra": "",
+      "q": "¿Qué estructura permite ejecutar código cuando se cumple una condición?",
+      "options": [
+        "if",
+        "for",
+        "import",
+        "def"
+      ],
+      "answer": 0,
+      "explanation": "if evalúa una condición."
+    },
+    {
+      "id": "pia-t1-q-ud1-7",
+      "unit": "UD1",
+      "topic": "Python para construir software de IA",
+      "ra": "",
+      "q": "¿Para qué sirven elif y else?",
+      "options": [
+        "Para gestionar alternativas dentro de una decisión.",
+        "Para crear listas.",
+        "Para importar paquetes.",
+        "Para escribir CSV."
+      ],
+      "answer": 0,
+      "explanation": "elif y else permiten tratar casos alternativos."
+    },
+    {
+      "id": "pia-t1-q-ud1-8",
+      "unit": "UD1",
+      "topic": "Python para construir software de IA",
+      "ra": "",
+      "q": "¿Qué significa and?",
+      "options": [
+        "Las dos condiciones deben ser verdaderas.",
+        "Basta con una verdadera.",
+        "Invierte el resultado.",
+        "Compara textos."
+      ],
+      "answer": 0,
+      "explanation": "and solo es True cuando ambas condiciones son verdaderas."
+    },
+    {
+      "id": "pia-t1-q-ud1-9",
+      "unit": "UD1",
+      "topic": "Python para construir software de IA",
+      "ra": "",
+      "q": "¿Cuándo es apropiado usar for?",
+      "options": [
+        "Para recorrer elementos o repetir un número conocido de veces.",
+        "Solo cuando hay errores.",
+        "Para definir una función.",
+        "Solo para archivos."
+      ],
+      "answer": 0,
+      "explanation": "for es adecuado para recorridos y repeticiones controladas."
+    },
+    {
+      "id": "pia-t1-q-ud1-10",
+      "unit": "UD1",
+      "topic": "Python para construir software de IA",
+      "ra": "",
+      "q": "¿Qué riesgo tiene un while mal diseñado?",
+      "options": [
+        "Puede convertirse en un bucle infinito.",
+        "Convierte todo a texto.",
+        "Borra variables.",
+        "Instala paquetes."
+      ],
+      "answer": 0,
+      "explanation": "Si la condición nunca pasa a False, el bucle no termina."
+    },
+    {
+      "id": "pia-t1-q-ud1-11",
+      "unit": "UD1",
+      "topic": "Python para construir software de IA",
+      "ra": "",
+      "q": "¿Qué hace break?",
+      "options": [
+        "Termina el bucle inmediatamente.",
+        "Salta solo a la siguiente iteración.",
+        "Reinicia el programa.",
+        "Crea una excepción."
+      ],
+      "answer": 0,
+      "explanation": "break interrumpe el bucle."
+    },
+    {
+      "id": "pia-t1-q-ud1-12",
+      "unit": "UD1",
+      "topic": "Python para construir software de IA",
+      "ra": "",
+      "q": "¿Qué hace continue?",
+      "options": [
+        "Salta a la siguiente iteración.",
+        "Finaliza el programa.",
+        "Borra una lista.",
+        "Convierte el bucle en función."
+      ],
+      "answer": 0,
+      "explanation": "continue omite el resto de la iteración actual."
+    },
+    {
+      "id": "pia-t1-q-ud1-13",
+      "unit": "UD1",
+      "topic": "Python para construir software de IA",
+      "ra": "",
+      "q": "¿Qué caracteriza a una lista?",
+      "options": [
+        "Puede guardar varios valores y modificarse.",
+        "No permite repetidos.",
+        "Es inmutable.",
+        "Solo contiene números."
+      ],
+      "answer": 0,
+      "explanation": "Las listas son colecciones ordenadas y mutables."
+    },
+    {
+      "id": "pia-t1-q-ud1-14",
+      "unit": "UD1",
+      "topic": "Python para construir software de IA",
+      "ra": "",
+      "q": "¿Para qué sirve append()?",
+      "options": [
+        "Para añadir un elemento al final.",
+        "Para borrar toda la lista.",
+        "Para ordenar.",
+        "Para convertir en diccionario."
+      ],
+      "answer": 0,
+      "explanation": "append() añade un elemento al final."
+    },
+    {
+      "id": "pia-t1-q-ud1-15",
+      "unit": "UD1",
+      "topic": "Python para construir software de IA",
+      "ra": "",
+      "q": "¿Qué diferencia principal tiene una tupla?",
+      "options": [
+        "Es inmutable.",
+        "Solo admite texto.",
+        "No puede tener varios elementos.",
+        "No usa índices."
+      ],
+      "answer": 0,
+      "explanation": "Una tupla no se modifica como una lista."
+    },
+    {
+      "id": "pia-t1-q-ud1-16",
+      "unit": "UD1",
+      "topic": "Python para construir software de IA",
+      "ra": "",
+      "q": "¿Qué caracteriza a un set?",
+      "options": [
+        "No mantiene elementos duplicados.",
+        "Siempre mantiene un orden fijo.",
+        "Solo admite números.",
+        "Funciona como un archivo."
+      ],
+      "answer": 0,
+      "explanation": "Los sets representan conjuntos sin duplicados."
+    },
+    {
+      "id": "pia-t1-q-ud1-17",
+      "unit": "UD1",
+      "topic": "Python para construir software de IA",
+      "ra": "",
+      "q": "¿Cómo organiza datos un diccionario?",
+      "options": [
+        "En pares clave-valor.",
+        "Solo en filas.",
+        "Solo por índices numéricos.",
+        "Como archivo binario."
+      ],
+      "answer": 0,
+      "explanation": "Un diccionario relaciona claves con valores."
+    },
+    {
+      "id": "pia-t1-q-ud1-18",
+      "unit": "UD1",
+      "topic": "Python para construir software de IA",
+      "ra": "",
+      "q": "¿Qué es una f-string?",
+      "options": [
+        "Una forma de insertar variables dentro de texto.",
+        "Un tipo de lista.",
+        "Una librería de IA.",
+        "Un archivo de configuración."
+      ],
+      "answer": 0,
+      "explanation": "Las f-strings permiten insertar expresiones entre llaves."
+    },
+    {
+      "id": "pia-t1-q-ud1-19",
+      "unit": "UD1",
+      "topic": "Python para construir software de IA",
+      "ra": "",
+      "q": "¿Qué permite el slicing?",
+      "options": [
+        "Obtener una parte de una cadena o lista.",
+        "Instalar Python.",
+        "Eliminar excepciones.",
+        "Crear un entorno virtual."
+      ],
+      "answer": 0,
+      "explanation": "El slicing extrae rangos mediante índices."
+    },
+    {
+      "id": "pia-t1-q-ud1-20",
+      "unit": "UD1",
+      "topic": "Python para construir software de IA",
+      "ra": "",
+      "q": "¿Por qué se usan funciones?",
+      "options": [
+        "Para reutilizar código y dividir el programa en tareas.",
+        "Para sustituir variables.",
+        "Para evitar todo error automáticamente.",
+        "Solo para Internet."
+      ],
+      "answer": 0,
+      "explanation": "Las funciones mejoran reutilización, claridad y mantenimiento."
+    },
+    {
+      "id": "pia-t1-q-ud1-21",
+      "unit": "UD1",
+      "topic": "Python para construir software de IA",
+      "ra": "",
+      "q": "¿Qué palabra clave define una función?",
+      "options": [
+        "def",
+        "func",
+        "return",
+        "classify"
+      ],
+      "answer": 0,
+      "explanation": "Las funciones se definen con def."
+    },
+    {
+      "id": "pia-t1-q-ud1-22",
+      "unit": "UD1",
+      "topic": "Python para construir software de IA",
+      "ra": "",
+      "q": "¿Qué son los parámetros de una función?",
+      "options": [
+        "Datos de entrada que recibe.",
+        "Errores generados.",
+        "Paquetes instalados.",
+        "Archivos creados."
+      ],
+      "answer": 0,
+      "explanation": "Los parámetros permiten recibir valores."
+    },
+    {
+      "id": "pia-t1-q-ud1-23",
+      "unit": "UD1",
+      "topic": "Python para construir software de IA",
+      "ra": "",
+      "q": "¿Para qué sirve return?",
+      "options": [
+        "Para devolver un resultado desde una función.",
+        "Para mostrar siempre texto.",
+        "Para cerrar Python.",
+        "Para importar módulos."
+      ],
+      "answer": 0,
+      "explanation": "return devuelve un valor."
+    },
+    {
+      "id": "pia-t1-q-ud1-24",
+      "unit": "UD1",
+      "topic": "Python para construir software de IA",
+      "ra": "",
+      "q": "¿Qué es una variable local?",
+      "options": [
+        "Una variable cuyo ámbito está dentro de una función.",
+        "Una variable de Internet.",
+        "Una variable inmutable.",
+        "Una variable del sistema."
+      ],
+      "answer": 0,
+      "explanation": "Una variable local existe dentro de su ámbito."
+    },
+    {
+      "id": "pia-t1-q-ud1-25",
+      "unit": "UD1",
+      "topic": "Python para construir software de IA",
+      "ra": "",
+      "q": "¿Para qué sirve el pseudocódigo?",
+      "options": [
+        "Para planificar la lógica antes de programar.",
+        "Para sustituir Python.",
+        "Para instalar paquetes.",
+        "Para cifrar archivos."
+      ],
+      "answer": 0,
+      "explanation": "El pseudocódigo ayuda a diseñar la solución antes del código real."
+    },
+    {
+      "id": "pia-t1-q-ud1-26",
+      "unit": "UD1",
+      "topic": "Python para construir software de IA",
+      "ra": "",
+      "q": "¿Qué representa un diagrama de flujo?",
+      "options": [
+        "La lógica y decisiones de un proceso de forma gráfica.",
+        "Solo carpetas.",
+        "Velocidad de Internet.",
+        "Versión de una librería."
+      ],
+      "answer": 0,
+      "explanation": "Representa pasos y decisiones gráficamente."
+    },
+    {
+      "id": "pia-t1-q-ud1-27",
+      "unit": "UD1",
+      "topic": "Python para construir software de IA",
+      "ra": "",
+      "q": "¿Qué error indica normalmente sintaxis no válida?",
+      "options": [
+        "SyntaxError",
+        "NameError",
+        "ValueError",
+        "FileNotFoundError"
+      ],
+      "answer": 0,
+      "explanation": "SyntaxError aparece cuando la estructura del código es incorrecta."
+    },
+    {
+      "id": "pia-t1-q-ud1-28",
+      "unit": "UD1",
+      "topic": "Python para construir software de IA",
+      "ra": "",
+      "q": "¿Qué error puede aparecer al usar una variable que no existe?",
+      "options": [
+        "NameError",
+        "IndentationError",
+        "ValueError",
+        "ZeroWarning"
+      ],
+      "answer": 0,
+      "explanation": "NameError indica que Python no encuentra ese nombre."
+    },
+    {
+      "id": "pia-t1-q-ud1-29",
+      "unit": "UD1",
+      "topic": "Python para construir software de IA",
+      "ra": "",
+      "q": "¿Qué permite try/except?",
+      "options": [
+        "Capturar y gestionar errores.",
+        "Eliminar errores antes de ejecutar.",
+        "Instalar paquetes.",
+        "Convertir listas."
+      ],
+      "answer": 0,
+      "explanation": "try/except permite controlar excepciones."
+    },
+    {
+      "id": "pia-t1-q-ud1-30",
+      "unit": "UD1",
+      "topic": "Python para construir software de IA",
+      "ra": "",
+      "q": "¿Qué ventaja ofrece with al trabajar con archivos?",
+      "options": [
+        "Gestiona el cierre del archivo de forma segura.",
+        "Convierte a JSON.",
+        "Impide modificarlo.",
+        "Lo hace público."
+      ],
+      "answer": 0,
+      "explanation": "with ayuda a cerrar correctamente el archivo."
+    },
+    {
+      "id": "pia-t1-q-ud1-31",
+      "unit": "UD1",
+      "topic": "Python para construir software de IA",
+      "ra": "",
+      "q": "¿Qué formato se usa habitualmente para datos tabulares sencillos?",
+      "options": [
+        "CSV",
+        "PNG",
+        "MP3",
+        "EXE"
+      ],
+      "answer": 0,
+      "explanation": "CSV es habitual para tablas sencillas."
+    },
+    {
+      "id": "pia-t1-q-ud1-32",
+      "unit": "UD1",
+      "topic": "Python para construir software de IA",
+      "ra": "",
+      "q": "¿Qué formato es común en APIs?",
+      "options": [
+        "JSON",
+        "BMP",
+        "WAV",
+        "ISO"
+      ],
+      "answer": 0,
+      "explanation": "JSON se usa mucho para intercambiar datos estructurados."
+    },
+    {
+      "id": "pia-t1-q-ud1-33",
+      "unit": "UD1",
+      "topic": "Python para construir software de IA",
+      "ra": "",
+      "q": "¿Qué es un módulo de Python?",
+      "options": [
+        "Un archivo Python con código reutilizable.",
+        "Un tipo de variable.",
+        "Una carpeta obligatoria.",
+        "Un servidor."
+      ],
+      "answer": 0,
+      "explanation": "Un módulo suele ser un archivo .py con código reutilizable."
+    },
+    {
+      "id": "pia-t1-q-ud1-34",
+      "unit": "UD1",
+      "topic": "Python para construir software de IA",
+      "ra": "",
+      "q": "¿Para qué sirve import?",
+      "options": [
+        "Para utilizar módulos o librerías.",
+        "Para pedir datos.",
+        "Para crear un bucle.",
+        "Para definir una API."
+      ],
+      "answer": 0,
+      "explanation": "import permite usar código de otros módulos."
+    },
+    {
+      "id": "pia-t1-q-ud1-35",
+      "unit": "UD1",
+      "topic": "Python para construir software de IA",
+      "ra": "",
+      "q": "¿Qué herramienta instala paquetes de Python?",
+      "options": [
+        "pip",
+        "print",
+        "input",
+        "range"
+      ],
+      "answer": 0,
+      "explanation": "pip es el gestor habitual de paquetes."
+    },
+    {
+      "id": "pia-t1-q-ud1-36",
+      "unit": "UD1",
+      "topic": "Python para construir software de IA",
+      "ra": "",
+      "q": "¿Para qué sirve un entorno virtual?",
+      "options": [
+        "Para aislar dependencias y versiones por proyecto.",
+        "Para acelerar el procesador.",
+        "Para sustituir Git.",
+        "Para convertir Python en Java."
+      ],
+      "answer": 0,
+      "explanation": "Los entornos virtuales evitan conflictos entre proyectos."
+    },
+    {
+      "id": "pia-t1-q-ud1-37",
+      "unit": "UD1",
+      "topic": "Python para construir software de IA",
+      "ra": "",
+      "q": "¿Qué ventaja ofrece Jupyter Notebook?",
+      "options": [
+        "Combina código, resultados y texto explicativo.",
+        "Solo escribe documentos.",
+        "Obliga a usar Internet.",
+        "No ejecuta Python."
+      ],
+      "answer": 0,
+      "explanation": "Jupyter es útil para experimentar y documentar."
+    },
+    {
+      "id": "pia-t1-q-ud1-38",
+      "unit": "UD1",
+      "topic": "Python para construir software de IA",
+      "ra": "",
+      "q": "¿Qué función cumple Git?",
+      "options": [
+        "Controlar versiones y facilitar colaboración.",
+        "Ejecutar modelos automáticamente.",
+        "Sustituir Python.",
+        "Crear bases de datos."
+      ],
+      "answer": 0,
+      "explanation": "Git registra cambios y versiones."
+    },
+    {
+      "id": "pia-t1-q-ud1-39",
+      "unit": "UD1",
+      "topic": "Python para construir software de IA",
+      "ra": "",
+      "q": "¿Qué es GitHub?",
+      "options": [
+        "Una plataforma para alojar y colaborar en proyectos Git.",
+        "Un lenguaje.",
+        "Una librería de arrays.",
+        "Un formato de datos."
+      ],
+      "answer": 0,
+      "explanation": "GitHub aloja repositorios Git."
+    },
+    {
+      "id": "pia-t1-q-ud1-40",
+      "unit": "UD1",
+      "topic": "Python para construir software de IA",
+      "ra": "",
+      "q": "¿Qué es una API?",
+      "options": [
+        "Una interfaz para comunicarse con un servicio.",
+        "Un tipo de bucle.",
+        "Un error.",
+        "Una carpeta."
+      ],
+      "answer": 0,
+      "explanation": "Una API permite intercambiar datos entre programas."
+    },
+    {
+      "id": "pia-t1-q-ud1-41",
+      "unit": "UD1",
+      "topic": "Python para construir software de IA",
+      "ra": "",
+      "q": "¿Qué flujo representa mejor una app de IA?",
+      "options": [
+        "Entrada → proceso/modelo → salida.",
+        "Salida → archivo → teclado.",
+        "Error → Git → variable.",
+        "Función → pip → imagen."
+      ],
+      "answer": 0,
+      "explanation": "Una app recibe datos, los procesa y produce un resultado."
+    },
+    {
+      "id": "pia-t1-q-ud1-42",
+      "unit": "UD1",
+      "topic": "Python para construir software de IA",
+      "ra": "",
+      "q": "¿Qué significa usar un modelo preentrenado?",
+      "options": [
+        "Usar un modelo que ya fue entrenado previamente.",
+        "Crear un modelo sin datos.",
+        "Usar solo if/else.",
+        "Evitar evaluación."
+      ],
+      "answer": 0,
+      "explanation": "Un modelo preentrenado ya ha aprendido patrones."
+    },
+    {
+      "id": "pia-t1-q-ud1-43",
+      "unit": "UD1",
+      "topic": "Python para construir software de IA",
+      "ra": "",
+      "q": "¿Por qué conviene validar entradas?",
+      "options": [
+        "Para detectar datos vacíos, incorrectos o fuera de rango.",
+        "Para convertir todo a texto.",
+        "Para evitar funciones.",
+        "Para reemplazar testing."
+      ],
+      "answer": 0,
+      "explanation": "La validación mejora robustez y experiencia de usuario."
+    },
+    {
+      "id": "pia-t1-q-ud1-44",
+      "unit": "UD1",
+      "topic": "Python para construir software de IA",
+      "ra": "",
+      "q": "¿Qué significa preparar datos antes de IA?",
+      "options": [
+        "Limpiarlos, convertirlos y seleccionar información útil.",
+        "Borrarlos siempre.",
+        "Guardarlos solo en PDF.",
+        "Publicarlos."
+      ],
+      "answer": 0,
+      "explanation": "Preparar datos incluye limpieza, conversión y selección."
+    },
+    {
+      "id": "pia-t1-q-ud1-45",
+      "unit": "UD1",
+      "topic": "Python para construir software de IA",
+      "ra": "",
+      "q": "¿Qué práctica es correcta sobre privacidad?",
+      "options": [
+        "Evitar enviar datos sensibles innecesarios y usar servicios confiables.",
+        "Compartir contraseñas.",
+        "Guardar datos sin consentimiento.",
+        "Ignorar políticas."
+      ],
+      "answer": 0,
+      "explanation": "Hay que proteger la información personal."
+    },
+    {
+      "id": "pia-t1-q-ud1-46",
+      "unit": "UD1",
+      "topic": "Python para construir software de IA",
+      "ra": "",
+      "q": "¿Qué hacer ante una respuesta inesperada de una app de IA?",
+      "options": [
+        "Validar el resultado y gestionar el fallo.",
+        "Asumir que la IA siempre acierta.",
+        "Cerrar para siempre.",
+        "Borrar el código."
+      ],
+      "answer": 0,
+      "explanation": "Una app robusta debe gestionar fallos."
+    },
+    {
+      "id": "pia-t1-q-ud1-47",
+      "unit": "UD1",
+      "topic": "Python para construir software de IA",
+      "ra": "",
+      "q": "¿Cuál es una buena práctica de código?",
+      "options": [
+        "Usar nombres claros, funciones pequeñas y evitar duplicación.",
+        "Usar nombres crípticos.",
+        "Copiar código muchas veces.",
+        "Eliminar pruebas."
+      ],
+      "answer": 0,
+      "explanation": "La claridad y modularidad mejoran el mantenimiento."
+    },
+    {
+      "id": "pia-t1-q-ud1-48",
+      "unit": "UD1",
+      "topic": "Python para construir software de IA",
+      "ra": "",
+      "q": "¿Qué objetivo tiene el testing básico?",
+      "options": [
+        "Comprobar casos normales, límite y erróneos.",
+        "Demostrar que nunca habrá fallos.",
+        "Evitar datos de prueba.",
+        "Sustituir al usuario."
+      ],
+      "answer": 0,
+      "explanation": "El testing comprueba comportamiento en distintos escenarios."
+    },
+    {
+      "id": "pia-t1-q-ud1-49",
+      "unit": "UD1",
+      "topic": "Python para construir software de IA",
+      "ra": "",
+      "q": "¿Qué debería incluir un pequeño proyecto final?",
+      "options": [
+        "Código funcional, datos de prueba y explicación.",
+        "Solo una portada.",
+        "Solo capturas.",
+        "Una app sin probar."
+      ],
+      "answer": 0,
+      "explanation": "Un proyecto debe funcionar, probarse y poder explicarse."
+    },
+    {
+      "id": "pia-t1-q-ud1-50",
+      "unit": "UD1",
+      "topic": "Python para construir software de IA",
+      "ra": "",
+      "q": "¿Qué describe mejor una aplicación de IA?",
+      "options": [
+        "Software que usa datos, reglas o modelos para ayudar a resolver problemas.",
+        "Un programa que siempre aprende solo.",
+        "Cualquier archivo Python.",
+        "Un sistema que nunca se equivoca."
+      ],
+      "answer": 0,
+      "explanation": "Una aplicación de IA integra software, datos y modelos o reglas."
+    },
+    {
+      "id": "pia-t1-q-ud2-1",
+      "unit": "UD2",
+      "topic": "CSV",
+      "ra": "",
+      "q": "¿Cuántas columnas espera el archivo cuya cabecera es producto,precio,cantidad?",
+      "options": [
+        "Dos",
+        "Tres",
+        "Cuatro",
+        "Depende del número de productos"
+      ],
+      "answer": 1,
+      "explanation": "La cabecera contiene tres campos: producto, precio y cantidad."
+    },
+    {
+      "id": "pia-t1-q-ud2-2",
+      "unit": "UD2",
+      "topic": "CSV",
+      "ra": "",
+      "q": "¿Qué problema tiene la fila Mario Kart,40,3,ERROR en el CSV de la misión?",
+      "options": [
+        "Una columna adicional",
+        "Un nombre con espacios",
+        "Un precio decimal",
+        "Un campo entrecomillado"
+      ],
+      "answer": 0,
+      "explanation": "Contiene cuatro campos, aunque la cabecera define únicamente tres."
+    },
+    {
+      "id": "pia-t1-q-ud2-3",
+      "unit": "UD2",
+      "topic": "CSV",
+      "ra": "",
+      "q": "¿Por qué se escribe \"Zelda, Edición Especial\",50,1 con comillas en el primer campo?",
+      "options": [
+        "Para convertirlo en un número",
+        "Para que la coma del título no se interprete como separador",
+        "Para eliminar espacios",
+        "Para indicar que toda la línea es un comentario"
+      ],
+      "answer": 1,
+      "explanation": "Las comillas permiten conservar la coma dentro de un único campo CSV."
+    },
+    {
+      "id": "pia-t1-q-ud2-4",
+      "unit": "UD2",
+      "topic": "CSV",
+      "ra": "",
+      "q": "¿Qué reparación respeta los datos originales de Mario Kart,40,3,ERROR?",
+      "options": [
+        "Eliminar la fila completa",
+        "Cambiar la cantidad por ERROR",
+        "Quitar el campo extra ERROR",
+        "Cambiar el precio por cero"
+      ],
+      "answer": 2,
+      "explanation": "Se conserva producto, precio y cantidad y se elimina el cuarto campo sobrante."
+    },
+    {
+      "id": "pia-t1-q-ud2-5",
+      "unit": "UD2",
+      "topic": "CSV",
+      "ra": "",
+      "q": "¿Cuántas unidades se vendieron si las cantidades son 2, 1, 3 y 2?",
+      "options": [
+        "6",
+        "7",
+        "8",
+        "10"
+      ],
+      "answer": 2,
+      "explanation": "2 + 1 + 3 + 2 = 8 unidades; no se suman los precios."
+    },
+    {
+      "id": "pia-t1-q-ud2-6",
+      "unit": "UD2",
+      "topic": "CSV",
+      "ra": "",
+      "q": "Si queremos comprobar que un CSV es consistente, ¿qué debemos revisar?",
+      "options": [
+        "Que todas las filas tengan el número de campos previsto",
+        "Que todos los productos tengan el mismo precio",
+        "Que el archivo incluya al menos una imagen",
+        "Que todos los registros estén ordenados alfabéticamente"
+      ],
+      "answer": 0,
+      "explanation": "El número de campos debe concordar con la estructura de la cabecera, respetando campos entrecomillados."
+    },
+    {
+      "id": "pia-t1-q-ud2-7",
+      "unit": "UD2",
+      "topic": "JSON",
+      "ra": "",
+      "q": "¿Qué representa el valor entre corchetes en \"usuarios\": [...]?",
+      "options": [
+        "Un número entero",
+        "Un array o lista",
+        "Un nombre de archivo",
+        "Un comentario"
+      ],
+      "answer": 1,
+      "explanation": "Los corchetes indican un array de elementos JSON."
+    },
+    {
+      "id": "pia-t1-q-ud2-8",
+      "unit": "UD2",
+      "topic": "JSON",
+      "ra": "",
+      "q": "¿Qué error hay entre los objetos de Luis y Marta en el JSON de la misión?",
+      "options": [
+        "Falta una coma separadora",
+        "Falta la llave inicial de todo el documento",
+        "La palabra true está mal escrita",
+        "Hay una clave sin comillas"
+      ],
+      "answer": 0,
+      "explanation": "Los objetos consecutivos de un array deben separarse con una coma."
+    },
+    {
+      "id": "pia-t1-q-ud2-9",
+      "unit": "UD2",
+      "topic": "JSON",
+      "ra": "",
+      "q": "¿Qué ocurre si se deja una coma después del último objeto de un array JSON?",
+      "options": [
+        "El archivo sigue siendo JSON válido",
+        "Se ignora automáticamente",
+        "Produce un error de sintaxis JSON",
+        "Convierte la lista en un objeto"
+      ],
+      "answer": 2,
+      "explanation": "JSON no permite comas finales después del último elemento."
+    },
+    {
+      "id": "pia-t1-q-ud2-10",
+      "unit": "UD2",
+      "topic": "JSON",
+      "ra": "",
+      "q": "¿Cómo se representan los booleanos dentro de un archivo JSON válido?",
+      "options": [
+        "True y False",
+        "true y false",
+        "VERDADERO y FALSO",
+        "1 y 0 obligatoriamente"
+      ],
+      "answer": 1,
+      "explanation": "JSON utiliza los literales en minúscula true y false."
+    },
+    {
+      "id": "pia-t1-q-ud2-11",
+      "unit": "UD2",
+      "topic": "JSON",
+      "ra": "",
+      "q": "Tras reparar el JSON de la misión, ¿qué usuarios tienen activo = true?",
+      "options": [
+        "Ana y Marta",
+        "Ana y Luis",
+        "Solo Luis",
+        "Los tres usuarios"
+      ],
+      "answer": 0,
+      "explanation": "Ana y Marta están activos; Luis tiene false."
+    },
+    {
+      "id": "pia-t1-q-ud2-12",
+      "unit": "UD2",
+      "topic": "JSON",
+      "ra": "",
+      "q": "¿Qué función lee el contenido de un archivo JSON abierto en Python?",
+      "options": [
+        "json.write()",
+        "json.load()",
+        "json.csv()",
+        "json.render()"
+      ],
+      "answer": 1,
+      "explanation": "json.load(f) lee el flujo de archivo y devuelve objetos de Python."
+    },
+    {
+      "id": "pia-t1-q-ud2-13",
+      "unit": "UD2",
+      "topic": "Python",
+      "ra": "",
+      "q": "¿Qué tipo tienen los valores de cantidades = [\"2\", \"1\", \"4\"]?",
+      "options": [
+        "Enteros",
+        "Cadenas de texto",
+        "Valores booleanos",
+        "Números decimales"
+      ],
+      "answer": 1,
+      "explanation": "Al estar entre comillas, son cadenas de texto (str)."
+    },
+    {
+      "id": "pia-t1-q-ud2-14",
+      "unit": "UD2",
+      "topic": "Python",
+      "ra": "",
+      "q": "¿Qué imprime el código \"2\" + \"1\" + \"4\" en Python?",
+      "options": [
+        "7",
+        "214",
+        "Error de sintaxis",
+        "2 + 1 + 4"
+      ],
+      "answer": 1,
+      "explanation": "El operador + concatena cadenas de texto, así que el resultado es 214 como texto."
+    },
+    {
+      "id": "pia-t1-q-ud2-15",
+      "unit": "UD2",
+      "topic": "Python",
+      "ra": "",
+      "q": "¿Qué devuelve int(\"4\")?",
+      "options": [
+        "La cadena \"4\"",
+        "El entero 4",
+        "El decimal 4.5",
+        "El booleano false"
+      ],
+      "answer": 1,
+      "explanation": "int convierte una cadena numérica válida en un entero."
+    },
+    {
+      "id": "pia-t1-q-ud2-16",
+      "unit": "UD2",
+      "topic": "Python",
+      "ra": "",
+      "q": "¿Cuál es una solución que suma cualquier cantidad de números guardados como cadenas?",
+      "options": [
+        "sum(int(x) for x in cantidades)",
+        "cantidades[0] + cantidades[1]",
+        "str(cantidades)",
+        "len(cantidades) + 4"
+      ],
+      "answer": 0,
+      "explanation": "La expresión convierte cada elemento a entero antes de sumar todos los valores."
+    },
+    {
+      "id": "pia-t1-q-ud2-17",
+      "unit": "UD2",
+      "topic": "Python",
+      "ra": "",
+      "q": "¿Qué función te permite comprobar el tipo de una variable?",
+      "options": [
+        "len()",
+        "type()",
+        "sorted()",
+        "printfile()"
+      ],
+      "answer": 1,
+      "explanation": "type(variable) devuelve el tipo del objeto."
+    },
+    {
+      "id": "pia-t1-q-ud2-18",
+      "unit": "UD2",
+      "topic": "Python",
+      "ra": "",
+      "q": "¿Qué resultado debe obtenerse al convertir y sumar [\"2\", \"1\", \"4\"]?",
+      "options": [
+        "214",
+        "8",
+        "7",
+        "3"
+      ],
+      "answer": 2,
+      "explanation": "2 + 1 + 4 = 7 unidades."
+    },
+    {
+      "id": "pia-t1-q-ud2-19",
+      "unit": "UD2",
+      "topic": "Fechas",
+      "ra": "",
+      "q": "¿Cuál es el formato normalizado exigido en la misión para las fechas?",
+      "options": [
+        "DD/MM/AAAA",
+        "AAAA-MM-DD",
+        "MM-DD-AAAA",
+        "AAAA/DD/MM siempre"
+      ],
+      "answer": 1,
+      "explanation": "Se utiliza la representación de fecha de calendario AAAA-MM-DD."
+    },
+    {
+      "id": "pia-t1-q-ud2-20",
+      "unit": "UD2",
+      "topic": "Fechas",
+      "ra": "",
+      "q": "¿Cómo debe quedar 05/11/2026 si el original usa día/mes/año?",
+      "options": [
+        "2026-05-11",
+        "2026-11-05",
+        "2026-11-15",
+        "2026-05-01"
+      ],
+      "answer": 1,
+      "explanation": "El día es 05, el mes es 11 y el año es 2026."
+    },
+    {
+      "id": "pia-t1-q-ud2-21",
+      "unit": "UD2",
+      "topic": "Fechas",
+      "ra": "",
+      "q": "¿Cómo debe normalizarse 04-11-2026 sabiendo que significa día-mes-año?",
+      "options": [
+        "2026-04-11",
+        "2026-11-04",
+        "2026-11-14",
+        "2026-04-01"
+      ],
+      "answer": 1,
+      "explanation": "La fecha corresponde al 4 de noviembre de 2026."
+    },
+    {
+      "id": "pia-t1-q-ud2-22",
+      "unit": "UD2",
+      "topic": "Fechas",
+      "ra": "",
+      "q": "¿Cuál es la primera alerta en el orden cronológico de la misión?",
+      "options": [
+        "A1: Error de conexión",
+        "A3: Datos incompletos",
+        "A2: Token caducado",
+        "Las tres son del mismo día"
+      ],
+      "answer": 2,
+      "explanation": "A2 está fechada el 3 de noviembre, antes que A3 (4) y A1 (5)."
+    },
+    {
+      "id": "pia-t1-q-ud2-23",
+      "unit": "UD2",
+      "topic": "Fechas",
+      "ra": "",
+      "q": "¿Por qué es peligroso ordenar fechas con diferentes formatos como simples cadenas?",
+      "options": [
+        "Porque cambian de zona horaria automáticamente",
+        "Porque el orden lexicográfico puede diferir del cronológico",
+        "Porque Python elimina los días pares",
+        "Porque solo los meses impares se pueden ordenar"
+      ],
+      "answer": 1,
+      "explanation": "Primero hay que interpretar y normalizar cada fecha; el texto mezclado no garantiza orden temporal."
+    },
+    {
+      "id": "pia-t1-q-ud2-24",
+      "unit": "UD2",
+      "topic": "Fechas",
+      "ra": "",
+      "q": "Si A2 = 2026-11-03, A3 = 2026-11-04 y A1 = 2026-11-05, ¿cuál es el orden correcto?",
+      "options": [
+        "A1, A3, A2",
+        "A3, A2, A1",
+        "A2, A3, A1",
+        "A2, A1, A3"
+      ],
+      "answer": 2,
+      "explanation": "Se ordenan por fecha ascendente: 3, 4 y 5 de noviembre."
+    },
+    {
+      "id": "pia-t1-q-ud2-25",
+      "unit": "UD2",
+      "topic": "Validación",
+      "ra": "",
+      "q": "¿Qué intervalo de temperaturas se considera válido en el escape room?",
+      "options": [
+        "0 ≤ t ≤ 50 °C",
+        "0 < t < 50 °C",
+        "-10 ≤ t ≤ 100 °C",
+        "t ≥ 50 °C"
+      ],
+      "answer": 0,
+      "explanation": "El rango admitido incluye ambos extremos: 0 y 50."
+    },
+    {
+      "id": "pia-t1-q-ud2-26",
+      "unit": "UD2",
+      "topic": "Validación",
+      "ra": "",
+      "q": "¿Cuáles son las temperaturas incorrectas en [21, 99, -5, 34, 18]?",
+      "options": [
+        "21 y 18",
+        "99 y -5",
+        "34 y 18",
+        "Todas"
+      ],
+      "answer": 1,
+      "explanation": "99 supera el límite superior y -5 está por debajo del mínimo."
+    },
+    {
+      "id": "pia-t1-q-ud2-27",
+      "unit": "UD2",
+      "topic": "Validación",
+      "ra": "",
+      "q": "¿Cuántos datos válidos quedan al filtrar [21, 99, -5, 34, 18]?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "answer": 1,
+      "explanation": "Los valores válidos son 21, 34 y 18: tres medidas."
+    },
+    {
+      "id": "pia-t1-q-ud2-28",
+      "unit": "UD2",
+      "topic": "Validación",
+      "ra": "",
+      "q": "¿Qué condición Python comprueba correctamente el rango permitido de temperaturas?",
+      "options": [
+        "t < 0 and t > 50",
+        "0 <= t <= 50",
+        "t == 0 or t == 50 únicamente",
+        "t <= 0 or t >= 50"
+      ],
+      "answer": 1,
+      "explanation": "La comparación encadenada es verdadera para todos los valores entre 0 y 50 incluidos."
+    },
+    {
+      "id": "pia-t1-q-ud2-29",
+      "unit": "UD2",
+      "topic": "Validación",
+      "ra": "",
+      "q": "Si el sensor envía 50 °C, ¿qué debe hacer el validador de esta misión?",
+      "options": [
+        "Rechazar el valor",
+        "Aceptar el valor",
+        "Cambiarlo automáticamente a 49",
+        "Guardarlo como error de sintaxis"
+      ],
+      "answer": 1,
+      "explanation": "El valor 50 es válido porque el límite superior está incluido."
+    },
+    {
+      "id": "pia-t1-q-ud2-30",
+      "unit": "UD2",
+      "topic": "Validación",
+      "ra": "",
+      "q": "¿Por qué conviene descartar o marcar mediciones fuera de rango antes de enviar datos a la IA?",
+      "options": [
+        "Para que el archivo ocupe más espacio",
+        "Para evitar que mediciones inválidas distorsionen el análisis",
+        "Para que el código no tenga ningún bucle",
+        "Para obtener siempre una predicción del 100 %"
+      ],
+      "answer": 1,
+      "explanation": "Los valores inválidos pueden contaminar análisis, alertas o modelos; deben gestionarse con una regla explícita."
+    },
+    {
+      "id": "pia-t1-q-ud3-1",
+      "unit": "UD3",
+      "topic": "Construimos una aplicación con IA",
+      "ra": "",
+      "q": "¿Cuál describe mejor una aplicación con IA?",
+      "options": [
+        "Un modelo entrenado aislado sin interfaz",
+        "Software que utiliza un modelo o servicio de IA para resolver una tarea útil y entregar una respuesta a un usuario",
+        "Un conjunto de datos sin código",
+        "Una base de datos con reglas fijas"
+      ],
+      "answer": 1,
+      "explanation": "Una aplicación con IA integra el modelo dentro de una solución de software: añade lógica, entradas, salidas, interfaz y utilidad para una necesidad real."
+    },
+    {
+      "id": "pia-t1-q-ud3-2",
+      "unit": "UD3",
+      "topic": "Construimos una aplicación con IA",
+      "ra": "",
+      "q": "¿Qué diferencia principal existe entre un modelo de IA y una aplicación con IA?",
+      "options": [
+        "El modelo es siempre una web y la aplicación un fichero",
+        "El modelo realiza la inferencia; la aplicación lo integra con lógica, interfaz y flujo de usuario",
+        "No existe ninguna diferencia",
+        "La aplicación entrena siempre al modelo desde cero"
+      ],
+      "answer": 1,
+      "explanation": "El modelo es una pieza de la solución. La aplicación incorpora además preprocesado, lógica de negocio, API, interfaz, validación y presentación del resultado."
+    },
+    {
+      "id": "pia-t1-q-ud3-3",
+      "unit": "UD3",
+      "topic": "Construimos una aplicación con IA",
+      "ra": "",
+      "q": "¿Cuál es el orden más coherente de un pipeline de inferencia?",
+      "options": [
+        "Respuesta → modelo → entrada → preprocesado",
+        "Entrada → preprocesado → modelo → postprocesado → respuesta",
+        "Modelo → entrada → respuesta → datos",
+        "Interfaz → usuario → entrenamiento → salida"
+      ],
+      "answer": 1,
+      "explanation": "Primero llega la entrada, se adapta al formato del modelo, se ejecuta la inferencia y después se interpreta/formatea la salida para el usuario."
+    },
+    {
+      "id": "pia-t1-q-ud3-4",
+      "unit": "UD3",
+      "topic": "Construimos una aplicación con IA",
+      "ra": "",
+      "q": "¿Qué objetivo tiene el preprocesado?",
+      "options": [
+        "Convertir la salida técnica en un mensaje bonito",
+        "Preparar la entrada para que tenga el formato que espera el modelo",
+        "Crear la documentación Swagger",
+        "Empaquetar la aplicación en Docker"
+      ],
+      "answer": 1,
+      "explanation": "El preprocesado limpia, transforma, normaliza o adapta la entrada antes de enviarla al modelo."
+    },
+    {
+      "id": "pia-t1-q-ud3-5",
+      "unit": "UD3",
+      "topic": "Construimos una aplicación con IA",
+      "ra": "",
+      "q": "¿Qué objetivo tiene el postprocesado?",
+      "options": [
+        "Entrenar el modelo",
+        "Instalar las dependencias",
+        "Interpretar y formatear la salida del modelo para convertirla en una respuesta útil",
+        "Crear un entorno virtual"
+      ],
+      "answer": 2,
+      "explanation": "El postprocesado traduce la salida técnica —por ejemplo una etiqueta o probabilidad— a una respuesta clara, contextualizada y útil."
+    },
+    {
+      "id": "pia-t1-q-ud3-6",
+      "unit": "UD3",
+      "topic": "Construimos una aplicación con IA",
+      "ra": "",
+      "q": "¿Cuál NO es una forma habitual de integrar IA en una aplicación?",
+      "options": [
+        "Usar un modelo propio",
+        "Usar un modelo preentrenado",
+        "Consumir una API externa",
+        "Sustituir toda la lógica de la aplicación por una hoja de cálculo sin IA"
+      ],
+      "answer": 3,
+      "explanation": "Las tres vías trabajadas son modelo propio, modelo preentrenado y servicio/API externa. Una hoja de cálculo sin IA no constituye una forma de integración de IA."
+    },
+    {
+      "id": "pia-t1-q-ud3-7",
+      "unit": "UD3",
+      "topic": "Construimos una aplicación con IA",
+      "ra": "",
+      "q": "¿Cuándo resulta especialmente útil un modelo preentrenado?",
+      "options": [
+        "Cuando queremos obligatoriamente entrenar desde cero",
+        "Cuando necesitamos una solución rápida y no disponemos de grandes cantidades de datos propios",
+        "Solo cuando no existe Internet",
+        "Únicamente para bases de datos SQL"
+      ],
+      "answer": 1,
+      "explanation": "Los modelos preentrenados permiten partir de conocimiento ya aprendido, ahorrando tiempo, datos y recursos."
+    },
+    {
+      "id": "pia-t1-q-ud3-8",
+      "unit": "UD3",
+      "topic": "Construimos una aplicación con IA",
+      "ra": "",
+      "q": "En el caso guía de la UD3, ¿qué recibe el clasificador inteligente de incidencias?",
+      "options": [
+        "Únicamente una imagen",
+        "Un texto de incidencia",
+        "Solo una coordenada GPS",
+        "Una contraseña del usuario"
+      ],
+      "answer": 1,
+      "explanation": "El caso guía recibe texto de una incidencia y devuelve información como categoría, prioridad y confianza."
+    },
+    {
+      "id": "pia-t1-q-ud3-9",
+      "unit": "UD3",
+      "topic": "Construimos una aplicación con IA",
+      "ra": "",
+      "q": "¿Qué representa la confianza de una predicción?",
+      "options": [
+        "El número de usuarios de la aplicación",
+        "Un indicador del grado de seguridad o certeza asociado al resultado del modelo",
+        "El tamaño del archivo del modelo",
+        "La velocidad de Internet"
+      ],
+      "answer": 1,
+      "explanation": "La confianza es un valor que acompaña a la predicción e informa del nivel de certeza estimado por el modelo."
+    },
+    {
+      "id": "pia-t1-q-ud3-10",
+      "unit": "UD3",
+      "topic": "Construimos una aplicación con IA",
+      "ra": "",
+      "q": "¿Qué es una API en el contexto de la UD3?",
+      "options": [
+        "Una interfaz de reglas y rutas que permite que aplicaciones se comuniquen entre sí",
+        "Un algoritmo que entrena redes neuronales",
+        "Un formato exclusivo de imagen",
+        "Un sistema operativo"
+      ],
+      "answer": 0,
+      "explanation": "Una API expone funcionalidades mediante rutas y reglas para que otros programas puedan enviar datos y recibir respuestas."
+    },
+    {
+      "id": "pia-t1-q-ud3-11",
+      "unit": "UD3",
+      "topic": "Construimos una aplicación con IA",
+      "ra": "",
+      "q": "¿Qué es un endpoint?",
+      "options": [
+        "Una carpeta que contiene el modelo",
+        "Una ruta concreta de la API que ofrece una funcionalidad",
+        "Un parámetro de Docker",
+        "Un tipo de base de datos"
+      ],
+      "answer": 1,
+      "explanation": "Un endpoint combina una ruta de la API con una operación concreta, como GET /salud o POST /predict."
+    },
+    {
+      "id": "pia-t1-q-ud3-12",
+      "unit": "UD3",
+      "topic": "Construimos una aplicación con IA",
+      "ra": "",
+      "q": "¿Para qué usarías normalmente GET /salud?",
+      "options": [
+        "Para entrenar el modelo",
+        "Para comprobar si el servicio está disponible y responde",
+        "Para borrar todos los datos",
+        "Para crear un contenedor"
+      ],
+      "answer": 1,
+      "explanation": "Una ruta de salud permite verificar rápidamente que la API está levantada y funcionando."
+    },
+    {
+      "id": "pia-t1-q-ud3-13",
+      "unit": "UD3",
+      "topic": "Construimos una aplicación con IA",
+      "ra": "",
+      "q": "¿Para qué se usa normalmente un endpoint POST /predict?",
+      "options": [
+        "Para enviar datos de entrada y obtener una predicción",
+        "Para consultar únicamente archivos estáticos",
+        "Para detener el servidor",
+        "Para instalar Python"
+      ],
+      "answer": 0,
+      "explanation": "POST permite enviar un cuerpo de petición, por ejemplo JSON, que la API procesa para devolver una predicción."
+    },
+    {
+      "id": "pia-t1-q-ud3-14",
+      "unit": "UD3",
+      "topic": "Construimos una aplicación con IA",
+      "ra": "",
+      "q": "¿Qué papel cumple Pydantic en una API FastAPI?",
+      "options": [
+        "Diseñar el logotipo",
+        "Definir y validar la estructura de los datos de entrada y salida",
+        "Crear contenedores Docker",
+        "Sustituir a Uvicorn"
+      ],
+      "answer": 1,
+      "explanation": "Pydantic permite describir modelos de datos, comprobar tipos y validar automáticamente las peticiones recibidas."
+    },
+    {
+      "id": "pia-t1-q-ud3-15",
+      "unit": "UD3",
+      "topic": "Construimos una aplicación con IA",
+      "ra": "",
+      "q": "¿Qué formato se utiliza habitualmente para intercambiar datos entre la interfaz y una API REST?",
+      "options": [
+        "MP3",
+        "JSON",
+        "PSD",
+        "EXE"
+      ],
+      "answer": 1,
+      "explanation": "JSON es un formato textual estructurado muy utilizado para request y response en APIs web."
+    },
+    {
+      "id": "pia-t1-q-ud3-16",
+      "unit": "UD3",
+      "topic": "Construimos una aplicación con IA",
+      "ra": "",
+      "q": "¿Qué indica normalmente un código HTTP 200?",
+      "options": [
+        "Petición procesada correctamente",
+        "Recurso no encontrado",
+        "Error interno del servidor",
+        "Datos obligatorios ausentes"
+      ],
+      "answer": 0,
+      "explanation": "Los códigos 2xx indican éxito. 200 OK significa que la petición se ha procesado correctamente."
+    },
+    {
+      "id": "pia-t1-q-ud3-17",
+      "unit": "UD3",
+      "topic": "Construimos una aplicación con IA",
+      "ra": "",
+      "q": "En FastAPI, ¿qué suele indicar un error 422?",
+      "options": [
+        "Que Docker no está instalado",
+        "Que la petición no cumple la validación esperada de los datos",
+        "Que el servidor ha desaparecido físicamente",
+        "Que Git no tiene commits"
+      ],
+      "answer": 1,
+      "explanation": "FastAPI devuelve 422 cuando la petición llega pero sus datos no satisfacen el esquema esperado, por ejemplo falta un campo obligatorio."
+    },
+    {
+      "id": "pia-t1-q-ud3-18",
+      "unit": "UD3",
+      "topic": "Construimos una aplicación con IA",
+      "ra": "",
+      "q": "¿Para qué sirve Swagger UI en FastAPI?",
+      "options": [
+        "Para entrenar automáticamente modelos",
+        "Para documentar y probar interactivamente los endpoints desde el navegador",
+        "Para sustituir Python por Java",
+        "Para diseñar bases de datos"
+      ],
+      "answer": 1,
+      "explanation": "Swagger UI muestra rutas, parámetros y esquemas y permite ejecutar peticiones con Try it out y Execute."
+    },
+    {
+      "id": "pia-t1-q-ud3-19",
+      "unit": "UD3",
+      "topic": "Construimos una aplicación con IA",
+      "ra": "",
+      "q": "¿Dónde se encuentra por defecto Swagger UI en una aplicación FastAPI?",
+      "options": [
+        "/admin",
+        "/docs",
+        "/docker",
+        "/model"
+      ],
+      "answer": 1,
+      "explanation": "FastAPI publica por defecto Swagger UI en /docs."
+    },
+    {
+      "id": "pia-t1-q-ud3-20",
+      "unit": "UD3",
+      "topic": "Construimos una aplicación con IA",
+      "ra": "",
+      "q": "¿Para qué resulta útil Postman?",
+      "options": [
+        "Para probar peticiones HTTP y revisar status, JSON y tiempos",
+        "Para entrenar redes neuronales",
+        "Para editar imágenes",
+        "Para compilar Python"
+      ],
+      "answer": 0,
+      "explanation": "Postman permite enviar peticiones GET/POST, inspeccionar respuestas, códigos, cabeceras y tiempos y depurar APIs."
+    },
+    {
+      "id": "pia-t1-q-ud3-21",
+      "unit": "UD3",
+      "topic": "Construimos una aplicación con IA",
+      "ra": "",
+      "q": "¿Cuál es una buena práctica al manejar errores en el backend?",
+      "options": [
+        "Ocultar siempre cualquier mensaje",
+        "Devolver códigos y mensajes claros, validar entradas y registrar información útil",
+        "Cerrar la API ante el primer fallo",
+        "Responder siempre con código 200 aunque haya error"
+      ],
+      "answer": 1,
+      "explanation": "Una API robusta valida, usa códigos HTTP adecuados, devuelve mensajes comprensibles y registra errores para facilitar el diagnóstico."
+    },
+    {
+      "id": "pia-t1-q-ud3-22",
+      "unit": "UD3",
+      "topic": "Construimos una aplicación con IA",
+      "ra": "",
+      "q": "¿Qué herramienta de la UD3 se propuso para crear rápidamente una interfaz web en Python?",
+      "options": [
+        "Streamlit",
+        "SQLite",
+        "Wireshark",
+        "PowerPoint"
+      ],
+      "answer": 0,
+      "explanation": "Streamlit permite crear interfaces web sencillas en Python con muy poco código, ideal para prototipos y apps de datos/IA."
+    },
+    {
+      "id": "pia-t1-q-ud3-23",
+      "unit": "UD3",
+      "topic": "Construimos una aplicación con IA",
+      "ra": "",
+      "q": "¿Qué instrucción se utiliza en Python para enviar una petición POST desde la interfaz al backend en la práctica?",
+      "options": [
+        "requests.post()",
+        "print()",
+        "model.fit()",
+        "docker.run()"
+      ],
+      "answer": 0,
+      "explanation": "La librería requests puede enviar el JSON de la interfaz a la API mediante requests.post()."
+    },
+    {
+      "id": "pia-t1-q-ud3-24",
+      "unit": "UD3",
+      "topic": "Construimos una aplicación con IA",
+      "ra": "",
+      "q": "¿Qué flujo representa correctamente la arquitectura FastAPI + Streamlit?",
+      "options": [
+        "Usuario → Streamlit → FastAPI → respuesta → Streamlit → usuario",
+        "FastAPI → usuario → Docker → modelo",
+        "Usuario → Git → README → Streamlit",
+        "Docker → navegador → entrenamiento → usuario"
+      ],
+      "answer": 0,
+      "explanation": "Streamlit recoge la entrada, la envía a FastAPI, recibe la respuesta JSON y la muestra al usuario."
+    },
+    {
+      "id": "pia-t1-q-ud3-25",
+      "unit": "UD3",
+      "topic": "Construimos una aplicación con IA",
+      "ra": "",
+      "q": "¿Cuál es una buena práctica de UX en una aplicación con IA?",
+      "options": [
+        "Mostrar únicamente códigos técnicos",
+        "Dar instrucciones claras, feedback de carga/éxito/error y resultados comprensibles",
+        "Ocultar cualquier error al usuario",
+        "Usar texto muy pequeño para ahorrar espacio"
+      ],
+      "answer": 1,
+      "explanation": "Una interfaz usable explica qué debe hacer el usuario, informa del estado de la operación y presenta el resultado de forma clara."
+    },
+    {
+      "id": "pia-t1-q-ud3-26",
+      "unit": "UD3",
+      "topic": "Construimos una aplicación con IA",
+      "ra": "",
+      "q": "¿Qué mejora especialmente la accesibilidad de la interfaz?",
+      "options": [
+        "Contraste suficiente y tamaño de texto legible",
+        "Eliminar las etiquetas de los formularios",
+        "Usar únicamente color para transmitir información",
+        "Reducir todas las fuentes al mínimo"
+      ],
+      "answer": 0,
+      "explanation": "Contraste, texto legible, lenguaje claro y feedback comprensible mejoran la accesibilidad."
+    },
+    {
+      "id": "pia-t1-q-ud3-27",
+      "unit": "UD3",
+      "topic": "Construimos una aplicación con IA",
+      "ra": "",
+      "q": "¿Qué significa evaluar funcionalmente una app de IA?",
+      "options": [
+        "Comprobar si hace lo que promete con entradas y resultados esperados",
+        "Medir únicamente el tamaño del repositorio",
+        "Cambiar el color de la interfaz",
+        "Contar las líneas de código"
+      ],
+      "answer": 0,
+      "explanation": "La evaluación funcional verifica el comportamiento de principio a fin con casos de prueba representativos."
+    },
+    {
+      "id": "pia-t1-q-ud3-28",
+      "unit": "UD3",
+      "topic": "Construimos una aplicación con IA",
+      "ra": "",
+      "q": "¿Cuál es una métrica o aspecto técnico de la aplicación, no del modelo?",
+      "options": [
+        "Tiempo de respuesta",
+        "Categoría predicha",
+        "Etiqueta real",
+        "Clase de entrenamiento"
+      ],
+      "answer": 0,
+      "explanation": "El tiempo de respuesta, estabilidad, consumo y mantenibilidad pertenecen a la calidad técnica del sistema."
+    },
+    {
+      "id": "pia-t1-q-ud3-29",
+      "unit": "UD3",
+      "topic": "Construimos una aplicación con IA",
+      "ra": "",
+      "q": "¿Qué pretende la explicabilidad hacia el usuario?",
+      "options": [
+        "Mostrar todo el código fuente",
+        "Explicar de forma sencilla qué significa el resultado y, cuando sea posible, por qué se obtuvo",
+        "Ocultar la confianza del modelo",
+        "Reemplazar la interfaz por logs"
+      ],
+      "answer": 1,
+      "explanation": "La explicabilidad busca que el usuario comprenda el resultado sin necesitar conocimientos técnicos avanzados."
+    },
+    {
+      "id": "pia-t1-q-ud3-30",
+      "unit": "UD3",
+      "topic": "Construimos una aplicación con IA",
+      "ra": "",
+      "q": "¿Qué es Docker?",
+      "options": [
+        "Un lenguaje de programación de IA",
+        "Una tecnología de contenedores que empaqueta aplicación, dependencias y configuración",
+        "Un tipo de modelo de clasificación",
+        "Una base de datos vectorial"
+      ],
+      "answer": 1,
+      "explanation": "Docker permite empaquetar la app y sus dependencias para reproducir el mismo entorno en distintos equipos."
+    },
+    {
+      "id": "pia-t1-q-ud3-31",
+      "unit": "UD3",
+      "topic": "Construimos una aplicación con IA",
+      "ra": "",
+      "q": "¿Qué archivo describe normalmente cómo construir una imagen Docker?",
+      "options": [
+        "Dockerfile",
+        "README.md",
+        "data.csv",
+        "model.pkl"
+      ],
+      "answer": 0,
+      "explanation": "El Dockerfile contiene instrucciones como imagen base, copia de archivos, instalación de dependencias, puerto y comando de inicio."
+    },
+    {
+      "id": "pia-t1-q-ud3-32",
+      "unit": "UD3",
+      "topic": "Construimos una aplicación con IA",
+      "ra": "",
+      "q": "¿Qué hace docker build?",
+      "options": [
+        "Construye una imagen a partir del Dockerfile",
+        "Ejecuta una interfaz Streamlit directamente",
+        "Entrena un modelo",
+        "Genera Swagger"
+      ],
+      "answer": 0,
+      "explanation": "docker build procesa el Dockerfile y crea una imagen de contenedor."
+    },
+    {
+      "id": "pia-t1-q-ud3-33",
+      "unit": "UD3",
+      "topic": "Construimos una aplicación con IA",
+      "ra": "",
+      "q": "¿Qué hace docker run?",
+      "options": [
+        "Ejecuta un contenedor a partir de una imagen",
+        "Crea un repositorio Git",
+        "Convierte JSON en XML",
+        "Instala Pydantic"
+      ],
+      "answer": 0,
+      "explanation": "docker run inicia un contenedor y puede mapear puertos y variables de entorno."
+    },
+    {
+      "id": "pia-t1-q-ud3-34",
+      "unit": "UD3",
+      "topic": "Construimos una aplicación con IA",
+      "ra": "",
+      "q": "¿Para qué se utiliza un archivo .env?",
+      "options": [
+        "Para guardar configuración y secretos fuera del código fuente",
+        "Para almacenar únicamente imágenes",
+        "Para escribir la documentación de usuario",
+        "Para definir preguntas de Swagger"
+      ],
+      "answer": 0,
+      "explanation": "Las variables de entorno permiten separar claves y configuración del código y evitar hardcodear secretos."
+    },
+    {
+      "id": "pia-t1-q-ud3-35",
+      "unit": "UD3",
+      "topic": "Construimos una aplicación con IA",
+      "ra": "",
+      "q": "¿Qué debe contener un README útil?",
+      "options": [
+        "Solo el nombre del proyecto",
+        "Objetivo, instalación, ejecución, configuración, ejemplos de uso y estructura básica",
+        "Las contraseñas reales del equipo",
+        "Únicamente capturas sin explicación"
+      ],
+      "answer": 1,
+      "explanation": "El README debe permitir que otra persona entienda, instale y ejecute el proyecto."
+    },
+    {
+      "id": "pia-t1-q-ud3-36",
+      "unit": "UD3",
+      "topic": "Construimos una aplicación con IA",
+      "ra": "",
+      "q": "¿Qué tipos de casos conviene incluir al probar una aplicación?",
+      "options": [
+        "Solo entradas perfectas",
+        "Entradas normales, casos límite y entradas erróneas",
+        "Solo entradas erróneas",
+        "Solo una entrada repetida muchas veces"
+      ],
+      "answer": 1,
+      "explanation": "Probar casos normales, límite y erróneos ayuda a comprobar el comportamiento y la robustez de la aplicación."
+    },
+    {
+      "id": "pia-t1-q-ud3-37",
+      "unit": "UD3",
+      "topic": "Construimos una aplicación con IA",
+      "ra": "",
+      "q": "¿Para qué sirven los logs?",
+      "options": [
+        "Para registrar peticiones, resultados y errores que ayudan a seguir y depurar el sistema",
+        "Para sustituir las pruebas",
+        "Para diseñar la interfaz",
+        "Para eliminar el backend"
+      ],
+      "answer": 0,
+      "explanation": "Los logs aportan trazabilidad y permiten investigar qué ocurrió antes, durante o después de un fallo."
+    },
+    {
+      "id": "pia-t1-q-ud3-38",
+      "unit": "UD3",
+      "topic": "Construimos una aplicación con IA",
+      "ra": "",
+      "q": "En una API de IA generativa, ¿qué relación es correcta?",
+      "options": [
+        "Prompt + contexto → servicio de IA → respuesta generada",
+        "Docker + Git → prompt → dataset",
+        "Endpoint → contraseña → entrenamiento obligatorio",
+        "HTML → modelo → BIOS"
+      ],
+      "answer": 0,
+      "explanation": "La aplicación envía instrucciones y contexto al servicio de IA y recibe una salida generada."
+    },
+    {
+      "id": "pia-t1-q-ud3-39",
+      "unit": "UD3",
+      "topic": "Construimos una aplicación con IA",
+      "ra": "",
+      "q": "¿Qué son los embeddings en el contexto de la UD3?",
+      "options": [
+        "Representaciones vectoriales que permiten comparar información por similitud semántica",
+        "Archivos Docker comprimidos",
+        "Códigos HTTP especiales",
+        "Variables de entorno cifradas"
+      ],
+      "answer": 0,
+      "explanation": "Los embeddings convierten contenido en vectores para medir cercanía semántica y recuperar elementos relacionados."
+    },
+    {
+      "id": "pia-t1-q-ud3-40",
+      "unit": "UD3",
+      "topic": "Construimos una aplicación con IA",
+      "ra": "",
+      "q": "¿Qué describe mejor un sistema RAG?",
+      "options": [
+        "Recupera información relevante y la utiliza como contexto para generar una respuesta",
+        "Entrena siempre un LLM desde cero",
+        "Sustituye cualquier base de datos por Swagger",
+        "Solo crea imágenes sin consultar información"
+      ],
+      "answer": 0,
+      "explanation": "RAG combina recuperación de información con generación para fundamentar la respuesta en documentos relevantes."
+    },
+    {
+      "id": "pia-t1-q-ud3-41",
+      "unit": "UD3",
+      "topic": "Construimos una aplicación con IA",
+      "ra": "",
+      "q": "¿Qué caracteriza a un agente sencillo de IA?",
+      "options": [
+        "Puede perseguir un objetivo, usar herramientas y ejecutar varios pasos",
+        "Solo almacena archivos JSON",
+        "Es siempre un modelo de visión",
+        "No puede tomar ninguna acción"
+      ],
+      "answer": 0,
+      "explanation": "Un agente combina objetivo, herramientas y una secuencia de decisiones/acciones para completar una tarea."
+    },
+    {
+      "id": "pia-t1-q-ud3-42",
+      "unit": "UD3",
+      "topic": "Construimos una aplicación con IA",
+      "ra": "",
+      "q": "¿Qué práctica es adecuada para proteger una clave API?",
+      "options": [
+        "Escribirla directamente en GitHub para compartirla",
+        "Guardarla en variables de entorno o un gestor de secretos y no subirla al repositorio",
+        "Ponerla en el título de Streamlit",
+        "Incluirla en ejemplos públicos"
+      ],
+      "answer": 1,
+      "explanation": "Las claves deben mantenerse fuera del código y de repositorios públicos mediante variables de entorno o sistemas de secretos."
+    },
+    {
+      "id": "pia-t1-q-ud3-43",
+      "unit": "UD3",
+      "topic": "Construimos una aplicación con IA",
+      "ra": "",
+      "q": "¿Qué factor afecta al coste y rendimiento de una API de IA?",
+      "options": [
+        "Latencia, límites/cuotas, consumo y elección del modelo",
+        "Solo el color de la interfaz",
+        "El nombre del archivo README",
+        "La cantidad de comentarios del código"
+      ],
+      "answer": 0,
+      "explanation": "En servicios de IA importan latencia, cuotas, consumo, escalabilidad y selección del modelo adecuado."
+    },
+    {
+      "id": "pia-t1-q-ud3-44",
+      "unit": "UD3",
+      "topic": "Construimos una aplicación con IA",
+      "ra": "",
+      "q": "¿Cuándo NO compensa usar IA?",
+      "options": [
+        "Cuando una solución tradicional simple resuelve mejor el problema o el riesgo de error es demasiado alto",
+        "Siempre que haya datos",
+        "Cada vez que existe una API",
+        "Solo cuando usamos Python"
+      ],
+      "answer": 0,
+      "explanation": "La IA no debe añadirse por moda: puede no aportar valor en tareas simples, con falta de datos o con riesgos inaceptables."
+    },
+    {
+      "id": "pia-t1-q-ud3-45",
+      "unit": "UD3",
+      "topic": "Construimos una aplicación con IA",
+      "ra": "",
+      "q": "¿Cuál es un reparto de roles coherente para el proyecto de la UD3?",
+      "options": [
+        "Analista, programador/a, tester, diseñador/a y documentación",
+        "Únicamente una persona hace todo obligatoriamente",
+        "Director de cine, chef y árbitro",
+        "Solo tester y nadie programa"
+      ],
+      "answer": 0,
+      "explanation": "El proyecto propone roles complementarios para cubrir problema, implementación, pruebas, UX/UI y documentación."
+    },
+    {
+      "id": "pia-t1-q-ud3-46",
+      "unit": "UD3",
+      "topic": "Construimos una aplicación con IA",
+      "ra": "",
+      "q": "¿Qué debe demostrar el proyecto final de la UD3?",
+      "options": [
+        "Una pequeña aplicación funcional que integra IA, tiene interfaz, pruebas y documentación",
+        "Solo una presentación teórica sin aplicación",
+        "Únicamente un modelo entrenado sin integración",
+        "Solo un Dockerfile vacío"
+      ],
+      "answer": 0,
+      "explanation": "El producto final debe integrar la IA en una aplicación utilizable y acompañarse de pruebas, documentación y presentación."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "pia-t1-fc-1",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es Python?",
+      "a": "Es un lenguaje de programación interpretado, legible y multiplataforma, muy utilizado en IA, datos y automatización."
+    },
+    {
+      "id": "pia-t1-fc-2",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es una variable?",
+      "a": "Es un espacio donde guardamos un valor para poder utilizarlo o modificarlo posteriormente."
+    },
+    {
+      "id": "pia-t1-fc-3",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué tipos de datos básicos hemos trabajado en Python?",
+      "a": "int, float, str y bool, para enteros, decimales, texto y valores lógicos."
+    },
+    {
+      "id": "pia-t1-fc-4",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué devuelve la función input()?",
+      "a": "Devuelve siempre un dato de tipo texto (str), aunque el usuario escriba un número."
+    },
+    {
+      "id": "pia-t1-fc-5",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Para qué sirven int(), float() y str()?",
+      "a": "Sirven para convertir un valor de un tipo de dato a otro."
+    },
+    {
+      "id": "pia-t1-fc-6",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué diferencia hay entre = y ==?",
+      "a": "= asigna un valor a una variable, mientras que == compara si dos valores son iguales."
+    },
+    {
+      "id": "pia-t1-fc-7",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Para qué sirve una estructura if?",
+      "a": "Permite ejecutar un bloque de código únicamente cuando se cumple una condición."
+    },
+    {
+      "id": "pia-t1-fc-8",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Para qué sirven elif y else?",
+      "a": "Permiten comprobar alternativas cuando la condición inicial de un if no se cumple."
+    },
+    {
+      "id": "pia-t1-fc-9",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué hacen los operadores and, or y not?",
+      "a": "Permiten combinar o modificar condiciones lógicas que producen valores True o False."
+    },
+    {
+      "id": "pia-t1-fc-10",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es un bucle?",
+      "a": "Es una estructura que permite repetir una o varias instrucciones automáticamente."
+    },
+    {
+      "id": "pia-t1-fc-11",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Cuándo se suele utilizar un bucle for?",
+      "a": "Cuando queremos recorrer una colección o repetir una tarea un número conocido de veces."
+    },
+    {
+      "id": "pia-t1-fc-12",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Cuándo se utiliza normalmente un bucle while?",
+      "a": "Cuando queremos repetir instrucciones mientras una condición siga siendo verdadera."
+    },
+    {
+      "id": "pia-t1-fc-13",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué hace break dentro de un bucle?",
+      "a": "Finaliza inmediatamente el bucle aunque todavía quedaran iteraciones por realizar."
+    },
+    {
+      "id": "pia-t1-fc-14",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué hace continue dentro de un bucle?",
+      "a": "Salta el resto de la iteración actual y continúa con la siguiente."
+    },
+    {
+      "id": "pia-t1-fc-15",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es una lista en Python?",
+      "a": "Es una colección ordenada y modificable que permite guardar varios valores en una misma variable."
+    },
+    {
+      "id": "pia-t1-fc-16",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Para qué sirve el método append()?",
+      "a": "Añade un nuevo elemento al final de una lista."
+    },
+    {
+      "id": "pia-t1-fc-17",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué diferencia principal existe entre una lista y una tupla?",
+      "a": "Una lista puede modificarse, mientras que una tupla es inmutable."
+    },
+    {
+      "id": "pia-t1-fc-18",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué característica principal tiene un set?",
+      "a": "Es una colección que no mantiene elementos duplicados."
+    },
+    {
+      "id": "pia-t1-fc-19",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Cómo almacena los datos un diccionario?",
+      "a": "Los almacena mediante pares formados por una clave y un valor."
+    },
+    {
+      "id": "pia-t1-fc-20",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es una f-string?",
+      "a": "Es una forma de crear textos insertando fácilmente valores de variables dentro de una cadena."
+    },
+    {
+      "id": "pia-t1-fc-21",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es el slicing?",
+      "a": "Es una técnica que permite obtener una parte de una cadena, lista u otra secuencia mediante índices."
+    },
+    {
+      "id": "pia-t1-fc-22",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es una función?",
+      "a": "Es un bloque de código reutilizable que realiza una tarea concreta."
+    },
+    {
+      "id": "pia-t1-fc-23",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué son los parámetros de una función?",
+      "a": "Son los datos de entrada que recibe una función para poder trabajar con distintos valores."
+    },
+    {
+      "id": "pia-t1-fc-24",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Para qué sirve return?",
+      "a": "Sirve para devolver un resultado desde una función al programa que la llamó."
+    },
+    {
+      "id": "pia-t1-fc-25",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué diferencia hay entre una variable local y una global?",
+      "a": "La local existe dentro de una función; la global puede utilizarse desde distintas partes del programa."
+    },
+    {
+      "id": "pia-t1-fc-26",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Para qué sirve try...except?",
+      "a": "Permite capturar y gestionar errores para evitar que el programa termine de forma inesperada."
+    },
+    {
+      "id": "pia-t1-fc-27",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué diferencia básica hay entre CSV y JSON?",
+      "a": "CSV suele representar datos tabulares; JSON permite representar información estructurada mediante claves y valores."
+    },
+    {
+      "id": "pia-t1-fc-28",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Para qué sirve un entorno virtual de Python?",
+      "a": "Permite instalar dependencias específicas para cada proyecto sin provocar conflictos con otros proyectos."
+    },
+    {
+      "id": "pia-t1-fc-29",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué función cumplen Git y GitHub?",
+      "a": "Git controla las versiones del código y GitHub permite alojar repositorios y colaborar con otras personas."
+    },
+    {
+      "id": "pia-t1-fc-30",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Cuál es el flujo básico de una aplicación de IA?",
+      "a": "Recibe unos datos de entrada, los procesa mediante reglas o un modelo y produce una salida, predicción o recomendación."
+    },
+    {
+      "id": "pia-t1-fc-31",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es un archivo CSV y para qué se utiliza?",
+      "a": "Un CSV es un archivo de texto que almacena datos organizados en filas y columnas. Se utiliza para guardar e intercambiar información tabular entre aplicaciones."
+    },
+    {
+      "id": "pia-t1-fc-32",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué representa cada fila y cada columna de un CSV?",
+      "a": "Cada fila representa un registro, como un alumno o un producto. Cada columna representa una característica de ese registro, como su nombre, edad o precio."
+    },
+    {
+      "id": "pia-t1-fc-33",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Por qué es importante conocer el separador utilizado en un CSV?",
+      "a": "Porque permite identificar dónde termina un dato y comienza el siguiente. Si utilizamos un separador incorrecto, los datos pueden leerse mal."
+    },
+    {
+      "id": "pia-t1-fc-34",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es JSON y para qué se utiliza habitualmente?",
+      "a": "JSON es un formato de texto que permite organizar e intercambiar datos estructurados. Se utiliza especialmente para comunicar aplicaciones mediante APIs."
+    },
+    {
+      "id": "pia-t1-fc-35",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué diferencia existe entre un objeto y un array en JSON?",
+      "a": "Un objeto organiza la información mediante pares clave-valor y utiliza llaves { }. Un array almacena una lista de valores y utiliza corchetes [ ]."
+    },
+    {
+      "id": "pia-t1-fc-36",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué diferencia principal existe entre CSV y JSON?",
+      "a": "CSV organiza los datos en tablas de filas y columnas, mientras que JSON permite estructuras más complejas, como objetos y listas anidadas."
+    },
+    {
+      "id": "pia-t1-fc-37",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es XML y cómo organiza la información?",
+      "a": "XML es un lenguaje de marcado que organiza los datos mediante etiquetas. Su estructura es jerárquica, similar a un árbol con elementos padres e hijos."
+    },
+    {
+      "id": "pia-t1-fc-38",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué diferencia existe entre un XML bien formado y un XML válido?",
+      "a": "Un XML bien formado cumple las reglas básicas de sintaxis, como cerrar correctamente las etiquetas. Un XML válido, además, cumple las reglas definidas en un esquema, como un XSD."
+    },
+    {
+      "id": "pia-t1-fc-39",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es NumPy y para qué se utiliza en Python?",
+      "a": "NumPy es una biblioteca de Python que permite trabajar con arrays y realizar operaciones matemáticas y numéricas de forma eficiente."
+    },
+    {
+      "id": "pia-t1-fc-40",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es un array de NumPy?",
+      "a": "Es una estructura que almacena varios valores, normalmente del mismo tipo, y permite trabajar con ellos mediante operaciones numéricas."
+    },
+    {
+      "id": "pia-t1-fc-41",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué diferencia existe entre un array unidimensional y uno bidimensional?",
+      "a": "Un array unidimensional organiza los valores en una sola dimensión, como una lista. Un array bidimensional los organiza en filas y columnas, como una matriz."
+    },
+    {
+      "id": "pia-t1-fc-42",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Para qué sirven shape y reshape() en NumPy?",
+      "a": "shape permite conocer las dimensiones de un array. reshape() permite reorganizarlo cambiando su forma, siempre que se mantenga el número total de elementos."
+    },
+    {
+      "id": "pia-t1-fc-43",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué significa realizar operaciones vectorizadas con NumPy?",
+      "a": "Significa aplicar operaciones matemáticas directamente sobre los elementos de un array, sin tener que escribir un bucle para recorrerlos uno a uno."
+    },
+    {
+      "id": "pia-t1-fc-44",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Para qué sirven las máscaras booleanas en NumPy?",
+      "a": "Permiten seleccionar los elementos de un array que cumplen una condición. Por ejemplo, seleccionar únicamente las temperaturas superiores a 30 grados."
+    },
+    {
+      "id": "pia-t1-fc-45",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es Pandas y para qué se utiliza?",
+      "a": "Pandas es una biblioteca de Python que facilita la lectura, organización, limpieza, transformación y análisis de datos."
+    },
+    {
+      "id": "pia-t1-fc-46",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué diferencia existe entre una Serie y un DataFrame de Pandas?",
+      "a": "Una Serie es una estructura de datos unidimensional. Un DataFrame es una estructura bidimensional organizada en filas y columnas."
+    },
+    {
+      "id": "pia-t1-fc-47",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué función de Pandas permite leer un archivo CSV?",
+      "a": "La función pd.read_csv() permite cargar los datos de un archivo CSV en un DataFrame para trabajar con ellos."
+    },
+    {
+      "id": "pia-t1-fc-48",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Para qué sirven las funciones head(), info() y describe() de Pandas?",
+      "a": "head() muestra las primeras filas; info() muestra información sobre las columnas y los tipos de datos; describe() ofrece estadísticas descriptivas de los datos."
+    },
+    {
+      "id": "pia-t1-fc-49",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Por qué es importante limpiar los datos antes de analizarlos?",
+      "a": "Porque pueden contener valores vacíos, duplicados o incorrectos. Si no se corrigen o gestionan, los resultados del análisis pueden ser poco fiables."
+    },
+    {
+      "id": "pia-t1-fc-50",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Para qué se utiliza groupby() en Pandas?",
+      "a": "Se utiliza para agrupar registros que comparten una característica y realizar cálculos sobre ellos, como obtener sumas, medias o cantidades. Por ejemplo, calcular las ventas totales de cada categoría de videojuegos."
+    },
+    {
+      "id": "pia-t1-fc-51",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es HTTP y para qué sirve?",
+      "a": "HTTP es un protocolo de comunicación que permite intercambiar información entre un cliente y un servidor, por ejemplo, cuando una aplicación solicita datos a una página web."
+    },
+    {
+      "id": "pia-t1-fc-52",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué diferencia existe entre un cliente y un servidor?",
+      "a": "El cliente solicita información o servicios. El servidor recibe la petición, la procesa y devuelve una respuesta."
+    },
+    {
+      "id": "pia-t1-fc-53",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es una API y para qué sirve?",
+      "a": "Una API es un conjunto de reglas que permite que diferentes aplicaciones se comuniquen y compartan datos o funcionalidades."
+    },
+    {
+      "id": "pia-t1-fc-54",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué significa que una API sea REST?",
+      "a": "Significa que sigue un estilo de arquitectura basado en recursos identificados mediante URLs y utiliza métodos HTTP para operar sobre ellos. Las peticiones deben ser independientes y contener la información necesaria para procesarlas."
+    },
+    {
+      "id": "pia-t1-fc-55",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Para qué sirven los métodos HTTP GET, POST, PUT y DELETE?",
+      "a": "GET: obtener información. POST: enviar datos para procesarlos o crear recursos. PUT: crear o reemplazar el estado de un recurso. DELETE: solicitar la eliminación de un recurso."
+    },
+    {
+      "id": "pia-t1-fc-56",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué indican los códigos HTTP 200, 404 y 500?",
+      "a": "200: la petición se ha realizado correctamente. 404: no se ha encontrado el recurso solicitado. 500: se ha producido un error interno en el servidor."
+    },
+    {
+      "id": "pia-t1-fc-57",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué significa validar datos y por qué es importante?",
+      "a": "Validar datos significa comprobar que cumplen unas reglas establecidas. Es importante para detectar errores y evitar que las aplicaciones trabajen con información incorrecta."
+    },
+    {
+      "id": "pia-t1-fc-58",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué diferencia existe entre validación sintáctica y validación semántica?",
+      "a": "La validación sintáctica comprueba que los datos tengan el formato o la estructura esperada. La validación semántica comprueba que tengan sentido según las reglas del problema. Por ejemplo, 2026-12-04 tiene un formato de fecha correcto, mientras que una edad de -15 puede tener formato numérico correcto pero no ser válida."
+    },
+    {
+      "id": "pia-t1-fc-59",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué aspectos debemos comprobar al validar un archivo CSV, JSON o XML?",
+      "a": "Debemos comprobar que su estructura sea correcta, que contenga los datos necesarios y que los valores cumplan los tipos y reglas esperados. Cada formato tiene sus propias reglas de sintaxis."
+    },
+    {
+      "id": "pia-t1-fc-60",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "",
+      "q": "¿Por qué es importante validar los datos que recibe una aplicación de inteligencia artificial?",
+      "a": "Porque los datos incorrectos, incompletos o incoherentes pueden provocar errores y resultados poco fiables. Validarlos ayuda a que el sistema funcione de manera más segura y consistente."
+    },
+    {
+      "id": "pia-t1-fc-61",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué diferencia hay entre un modelo de IA y una aplicación con IA?",
+      "a": "El modelo realiza la predicción o generación. La aplicación añade lógica, interfaz y resuelve una necesidad real del usuario."
+    },
+    {
+      "id": "pia-t1-fc-62",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Cuáles son las principales piezas de una solución de IA?",
+      "a": "Datos de entrada, preprocesado, modelo, lógica de negocio, respuesta, interfaz y monitorización."
+    },
+    {
+      "id": "pia-t1-fc-63",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué función cumple el preprocesado?",
+      "a": "Prepara la entrada antes de usar el modelo, limpiando, transformando y adaptando los datos."
+    },
+    {
+      "id": "pia-t1-fc-64",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es la inferencia?",
+      "a": "Es el proceso de enviar una entrada a un modelo ya entrenado para obtener una predicción o generación."
+    },
+    {
+      "id": "pia-t1-fc-65",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué hace el postprocesado?",
+      "a": "Convierte la salida técnica del modelo en una respuesta clara, útil y comprensible para el usuario."
+    },
+    {
+      "id": "pia-t1-fc-66",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué ventaja principal tiene un modelo preentrenado?",
+      "a": "Permite ahorrar tiempo y recursos porque ya ha sido entrenado con grandes cantidades de datos."
+    },
+    {
+      "id": "pia-t1-fc-67",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es una API?",
+      "a": "Es un conjunto de reglas que permite que distintas aplicaciones se comuniquen entre sí e intercambien datos."
+    },
+    {
+      "id": "pia-t1-fc-68",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Para qué se usa FastAPI?",
+      "a": "Para crear APIs web en Python de forma rápida, sencilla y con validación y documentación automática."
+    },
+    {
+      "id": "pia-t1-fc-69",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es un endpoint?",
+      "a": "Es una ruta o URL de la API que ofrece una funcionalidad concreta."
+    },
+    {
+      "id": "pia-t1-fc-70",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué diferencia hay entre GET y POST?",
+      "a": "GET suele usarse para consultar información; POST se utiliza para enviar datos y obtener o crear un resultado."
+    },
+    {
+      "id": "pia-t1-fc-71",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Para qué sirve Pydantic en FastAPI?",
+      "a": "Para definir y validar la estructura de los datos que recibe la API."
+    },
+    {
+      "id": "pia-t1-fc-72",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es JSON?",
+      "a": "Es un formato estructurado para intercambiar datos entre aplicaciones, por ejemplo entre una interfaz y una API."
+    },
+    {
+      "id": "pia-t1-fc-73",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Para qué sirve Swagger/OpenAPI?",
+      "a": "Para documentar la API de forma interactiva y probar sus endpoints directamente desde el navegador."
+    },
+    {
+      "id": "pia-t1-fc-74",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Para qué sirve Postman?",
+      "a": "Para enviar peticiones a una API, revisar respuestas y detectar errores durante las pruebas."
+    },
+    {
+      "id": "pia-t1-fc-75",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué indica un error HTTP 422?",
+      "a": "Que los datos recibidos no cumplen el formato o la estructura esperada por la API."
+    },
+    {
+      "id": "pia-t1-fc-76",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Por qué hay que validar los datos antes de usar el modelo?",
+      "a": "Para evitar entradas incorrectas, campos vacíos, tipos inválidos o valores fuera de los límites permitidos."
+    },
+    {
+      "id": "pia-t1-fc-77",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué características debería tener una buena interfaz de una app con IA?",
+      "a": "Debe ser clara, sencilla, accesible, comprensible y ofrecer feedback al usuario."
+    },
+    {
+      "id": "pia-t1-fc-78",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Para qué se puede utilizar Streamlit?",
+      "a": "Para crear rápidamente una interfaz web sencilla para una aplicación o modelo de IA."
+    },
+    {
+      "id": "pia-t1-fc-79",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Cómo se comunica normalmente una interfaz con una API?",
+      "a": "La interfaz envía una solicitud con datos y la API devuelve una respuesta con el resultado."
+    },
+    {
+      "id": "pia-t1-fc-80",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué información conviene mostrar junto a una predicción?",
+      "a": "La predicción, el nivel de confianza, una explicación y, si procede, una recomendación."
+    },
+    {
+      "id": "pia-t1-fc-81",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué representa la confianza de una predicción?",
+      "a": "Indica el nivel de seguridad que ofrece el modelo sobre el resultado obtenido."
+    },
+    {
+      "id": "pia-t1-fc-82",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué diferencia hay entre evaluación funcional y técnica?",
+      "a": "La funcional comprueba si la app hace lo que promete; la técnica analiza rendimiento, estabilidad, consumo y mantenibilidad."
+    },
+    {
+      "id": "pia-t1-fc-83",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es la explicabilidad?",
+      "a": "Es la capacidad de explicar al usuario, de forma sencilla, por qué se ha obtenido un determinado resultado."
+    },
+    {
+      "id": "pia-t1-fc-84",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es Docker?",
+      "a": "Es una tecnología de contenedores que empaqueta la aplicación con su código, dependencias y configuración."
+    },
+    {
+      "id": "pia-t1-fc-85",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Para qué sirve un Dockerfile?",
+      "a": "Define los pasos necesarios para construir la imagen Docker de una aplicación."
+    },
+    {
+      "id": "pia-t1-fc-86",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué información puede guardar un sistema de logs?",
+      "a": "Peticiones recibidas, resultados generados y errores producidos durante la ejecución."
+    },
+    {
+      "id": "pia-t1-fc-87",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Para qué se utiliza un archivo .env?",
+      "a": "Para guardar configuración y claves sensibles sin escribirlas directamente dentro del código."
+    },
+    {
+      "id": "pia-t1-fc-88",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué son los embeddings?",
+      "a": "Son representaciones vectoriales que permiten comparar información por similitud de significado."
+    },
+    {
+      "id": "pia-t1-fc-89",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es RAG?",
+      "a": "Es una técnica que recupera información relevante y la utiliza como contexto para generar una respuesta."
+    },
+    {
+      "id": "pia-t1-fc-90",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué elementos básicos puede tener un agente sencillo de IA?",
+      "a": "Un objetivo, herramientas disponibles y un plan de ejecución para decidir y realizar varios pasos."
+    }
+  ]
+}

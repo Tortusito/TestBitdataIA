@@ -1,0 +1,36 @@
+# ─── Astro / Node ───────────────────────────────────────────────
+node_modules/
+dist/
+.output/
+.astro/
+.env
+.env.*
+!.env.example
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+.DS_Store
+
+# ─── Flutter / Dart ──────────────────────────────────────────────
+app/.dart_tool/
+app/.flutter-plugins
+app/.flutter-plugins-dependencies
+app/.packages
+app/build/
+app/android/.gradle/
+app/android/local.properties
+app/android/key.properties
+app/ios/Flutter/flutter_export_environment.sh
+app/ios/.symlinks/
+app/ios/Pods/
+app/ios/Runner.xcworkspace/xcuserdata/
+app/*.iml
+app/coverage/
+app/pubspec.lock
+
+# ─── IDEs ────────────────────────────────────────────────────────
+.idea/
+.vscode/settings.json
+*.suo
+*.user

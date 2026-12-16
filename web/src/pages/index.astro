@@ -1,0 +1,440 @@
+---
+import BaseLayout from '@layouts/BaseLayout.astro';
+import GradientBorder from '@components/ui/GradientBorder.astro';
+import Button from '@components/ui/Button.astro';
+import SubjectIcon from '@components/common/SubjectIcon.astro';
+import { SUBJECTS, getCourseTotals } from '@data/catalog';
+import { SITE } from '@config/site';
+
+const totals = getCourseTotals();
+---
+
+<BaseLayout title="Inicio · Curso IA y Big Data" description={SITE.description}>
+  <section class="container hero-section">
+    <div class="hero-card" data-reveal>
+      <div class="hero-top-row">
+        <span class="hero-tag mono">CURSO DE ESPECIALIZACIÓN · IA & BIG DATA</span>
+        <span class="hero-wm mono">{SITE.watermark}</span>
+      </div>
+
+      <h1 class="hero-title">
+        Domina cada examen con <span class="living-title">Tipo Test y Flashcards</span>
+      </h1>
+
+      <p class="hero-lead">
+        Todo el banco oficial del curso reunido en una plataforma rápida, sin base de datos y adaptable a cada trimestre: elige temas libres, corrección instantánea o examen completo y descarga tus resultados.
+      </p>
+
+      <div class="hero-actions">
+        <Button href="#asignaturas" variant="primary">Explorar asignaturas</Button>
+        <Button href="/asignatura/pia/test/" variant="secondary">Empezar Test rápido</Button>
+      </div>
+
+      <div class="hero-metrics" data-reveal-grid>
+        <div class="metric-box">
+          <strong class="mono">{totals.subjects}</strong>
+          <span>Asignaturas activas</span>
+        </div>
+        <div class="metric-box">
+          <strong class="mono">{totals.questions}</strong>
+          <span>Preguntas tipo test</span>
+        </div>
+        <div class="metric-box">
+          <strong class="mono">{totals.flashcards}</strong>
+          <span>Flashcards 3D</span>
+        </div>
+        <div class="metric-box">
+          <strong class="mono" id="global-mastered">0</strong>
+          <span>Ítems dominados (tú)</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="asignaturas" class="container subjects-section">
+    <div class="section-head" data-reveal>
+      <div>
+        <h2>Asignaturas del curso</h2>
+        <p class="section-sub">Selecciona módulo para abrir su configurador de Tipo Test o repasar con Flashcards 3D.</p>
+      </div>
+      <button type="button" id="reset-all-progress" class="wf-btn wf-btn--ghost btn-sm">
+        Reiniciar progreso local
+      </button>
+    </div>
+
+    <div class="subjects-grid" data-reveal-grid>
+      {SUBJECTS.map((subj) => {
+        const qCount = subj.trimesters.reduce((acc, t) => acc + t.questions.length, 0);
+        const fcCount = subj.trimesters.reduce((acc, t) => acc + t.flashcards.length, 0);
+        const unitCount = subj.trimesters.reduce((acc, t) => acc + t.units.length, 0);
+        return (
+          <GradientBorder radius="var(--radius-2xl)" class="subject-gb" >
+            <article class="subject-card" data-subject-slug={subj.slug} data-total-items={qCount + fcCount} data-reveal>
+              <div class="subject-head">
+                <div class="subject-icon" style={`--subj-accent: ${subj.accentHex};`}>
+                  <SubjectIcon name={subj.icon} size={24} />
+                </div>
+                <div class="subject-codes">
+                  <span class="subj-code mono">{subj.code}</span>
+                  <span class="subj-trims mono">{subj.trimesters.map((t) => t.trimesterLabel).join(' · ')}</span>
+                </div>
+              </div>
+
+              <h3 class="subject-title">
+                <a href={`/asignatura/${subj.slug}/`}>{subj.name}</a>
+              </h3>
+              <p class="subject-desc">{subj.description}</p>
+
+              <div class="subject-counts mono">
+                <span>{qCount} preguntas test</span>
+                <span>{fcCount} flashcards</span>
+                <span>{unitCount} unidades</span>
+              </div>
+
+              <div class="subject-progress" id={`prog-${subj.slug}`}>
+                <div class="prog-meta">
+                  <span>Tu dominio guardado</span>
+                  <strong class="mono" data-prog-label>0%</strong>
+                </div>
+                <div class="prog-track">
+                  <div class="prog-fill" data-prog-fill style="width: 0%"></div>
+                </div>
+              </div>
+
+              <div class="subject-actions">
+                <Button href={`/asignatura/${subj.slug}/test/`} variant="primary" class="flex-1">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M9 11l3 3L22 4" /><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11" />
+                  </svg>
+                  Tipo Test
+                </Button>
+                <Button href={`/asignatura/${subj.slug}/flashcards/`} variant="secondary" class="flex-1">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="2" y="6" width="20" height="12" rx="2" /><path d="M12 12h.01" />
+                  </svg>
+                  Flashcards
+                </Button>
+                <a href={`/asignatura/${subj.slug}/`} class="wf-btn wf-btn--ghost" aria-label={`Ver detalles de ${subj.shortName}`}>
+                  Temario
+                </a>
+              </div>
+            </article>
+          </GradientBorder>
+        );
+      })}
+    </div>
+  </section>
+
+  <section id="progreso" class="container features-section">
+    <div class="section-head" data-reveal>
+      <div>
+        <h2>Pensada para estudiar de verdad</h2>
+        <p class="section-sub">Sin distracciones, sin cuentas ni base de datos. Todo se guarda al instante en tu navegador.</p>
+      </div>
+    </div>
+
+    <div class="features-grid" data-reveal-grid>
+      <div class="feature-card" data-reveal>
+        <div class="feature-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"/></svg>
+        </div>
+        <h3>Temas a tu medida</h3>
+        <p>Activa o desactiva unidades y resultados de aprendizaje (UD1, UD2, UD3, RAs) y elige límite de preguntas o reparto equilibrado.</p>
+      </div>
+
+      <div class="feature-card" data-reveal>
+        <div class="feature-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+        </div>
+        <h3>3 modos de corrección</h3>
+        <p>Elige corrección instantánea nada más tocar, comprobación manual pregunta a pregunta o simulacro completo evaluado al final.</p>
+      </div>
+
+      <div class="feature-card" data-reveal>
+        <div class="feature-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+        </div>
+        <h3>Resultados descargables</h3>
+        <p>Descarga tu informe completo en PDF imprimible, Markdown/TXT, CSV para Excel o JSON con desglose por unidad y explicaciones.</p>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<script>
+  function hydrateHomeProgress() {
+    let globalMastered = 0;
+    const cards = document.querySelectorAll<HTMLElement>('.subject-card[data-subject-slug]');
+    cards.forEach((card) => {
+      const slug = card.dataset.subjectSlug;
+      const total = Number(card.dataset.totalItems || '0');
+      if (!slug) return;
+      let mastered = 0;
+      try {
+        const qMarks = JSON.parse(localStorage.getItem(`testbitdataia_v1_qmarks_${slug}`) || '{}');
+        const fcMarks = JSON.parse(localStorage.getItem(`testbitdataia_v1_fcmarks_${slug}`) || '{}');
+        mastered += Object.values(qMarks).filter((v) => v === 'known').length;
+        mastered += Object.values(fcMarks).filter((v) => v === 'known').length;
+      } catch {}
+      globalMastered += mastered;
+      const pct = total > 0 ? Math.min(100, Math.round((mastered / total) * 100)) : 0;
+      const label = card.querySelector<HTMLElement>('[data-prog-label]');
+      const fill = card.querySelector<HTMLElement>('[data-prog-fill]');
+      if (label) label.textContent = `${mastered}/${total} (${pct}%)`;
+      if (fill) fill.style.width = `${pct}%`;
+    });
+
+    const gm = document.getElementById('global-mastered');
+    if (gm) gm.textContent = String(globalMastered);
+
+    const resetBtn = document.getElementById('reset-all-progress');
+    if (resetBtn && resetBtn.dataset.bound !== '1') {
+      resetBtn.dataset.bound = '1';
+      resetBtn.addEventListener('click', () => {
+        if (!confirm('¿Borrar todo el progreso guardado en este navegador de todas las asignaturas?')) return;
+        try {
+          for (let i = localStorage.length - 1; i >= 0; i--) {
+            const k = localStorage.key(i);
+            if (k && k.startsWith('testbitdataia_v1_')) {
+              localStorage.removeItem(k);
+            }
+          }
+        } catch {}
+        hydrateHomeProgress();
+      });
+    }
+  }
+
+  hydrateHomeProgress();
+  document.addEventListener('astro:page-load', hydrateHomeProgress);
+</script>
+
+<style>
+  .hero-section { padding-top: 2.5rem; }
+  .hero-card {
+    position: relative;
+    overflow: hidden;
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-2xl);
+    padding: clamp(1.75rem, 4vw, 3.25rem);
+    box-shadow: var(--shadow-lg);
+  }
+  .hero-top-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-bottom: 1.25rem;
+  }
+  .hero-tag {
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: var(--color-cyan-fg);
+    padding: 0.35rem 0.9rem;
+    border-radius: var(--radius-full);
+    border: 1px solid rgba(0, 229, 255, 0.32);
+    background: rgba(0, 229, 255, 0.08);
+  }
+  .hero-wm {
+    font-size: 0.75rem;
+    color: var(--color-text-muted);
+    font-weight: 600;
+  }
+  .hero-title {
+    font-size: clamp(2rem, 4.8vw, 3.6rem);
+    line-height: 1.06;
+    max-width: 52rem;
+    margin-bottom: 1rem;
+  }
+  .hero-lead {
+    color: var(--color-text-muted);
+    font-size: 1.05rem;
+    max-width: 44rem;
+    margin-bottom: 1.75rem;
+  }
+  .hero-actions {
+    display: flex;
+    gap: 0.85rem;
+    flex-wrap: wrap;
+    margin-bottom: 2.25rem;
+  }
+  .hero-metrics {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 0.9rem;
+  }
+  .metric-box {
+    background: var(--color-surface-card);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-xl);
+    padding: 1rem 1.15rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+  }
+  .metric-box strong {
+    font-size: 1.75rem;
+    color: var(--color-primary);
+    line-height: 1.1;
+  }
+  .metric-box span {
+    font-size: 0.82rem;
+    color: var(--color-text-muted);
+  }
+
+  .subjects-section, .features-section { margin-top: 3.5rem; }
+  .section-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+  }
+  .section-head h2 { font-size: clamp(1.5rem, 3vw, 2.1rem); }
+  .section-sub { color: var(--color-text-muted); margin-top: 0.3rem; }
+  .btn-sm { padding: 0.5rem 1rem; font-size: 0.82rem; }
+
+  .subjects-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.35rem;
+  }
+  .subject-gb { height: 100%; }
+  .subject-card {
+    height: 100%;
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-2xl);
+    padding: 1.65rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.95rem;
+    transition: transform var(--transition-base), box-shadow var(--transition-base);
+  }
+  .subject-gb:hover .subject-card {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-lg);
+  }
+  .subject-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+  }
+  .subject-icon {
+    width: 3rem;
+    height: 3rem;
+    border-radius: var(--radius-xl);
+    display: grid;
+    place-items: center;
+    color: var(--subj-accent);
+    background: rgba(148, 58, 222, 0.12);
+    border: 1px solid rgba(148, 58, 222, 0.28);
+  }
+  .subject-codes {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+  }
+  .subj-code {
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 0.25rem 0.65rem;
+    border-radius: var(--radius-full);
+    background: var(--color-surface-alt);
+    border: 1px solid var(--color-border);
+  }
+  .subj-trims {
+    font-size: 0.72rem;
+    color: var(--color-text-muted);
+  }
+  .subject-title { font-size: 1.3rem; }
+  .subject-title a { text-decoration: none; }
+  .subject-title a:hover { color: var(--color-primary); }
+  .subject-desc {
+    color: var(--color-text-muted);
+    font-size: 0.92rem;
+    flex: 1;
+  }
+  .subject-counts {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.65rem;
+    font-size: 0.78rem;
+    color: var(--color-cyan-fg);
+  }
+  .subject-counts span {
+    padding: 0.25rem 0.65rem;
+    border-radius: var(--radius-full);
+    background: var(--color-surface-alt);
+    border: 1px solid var(--color-border-muted);
+  }
+  .subject-progress {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+  }
+  .prog-meta {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.78rem;
+    color: var(--color-text-muted);
+  }
+  .prog-track {
+    height: 7px;
+    border-radius: 9999px;
+    background: var(--color-surface-alt);
+    overflow: hidden;
+  }
+  .prog-fill {
+    height: 100%;
+    border-radius: 9999px;
+    background: linear-gradient(90deg, #943ade, #00e5ff);
+    transition: width 0.35s ease;
+  }
+  .subject-actions {
+    display: flex;
+    gap: 0.6rem;
+    flex-wrap: wrap;
+    margin-top: 0.35rem;
+  }
+  .flex-1 { flex: 1 1 auto; }
+
+  .features-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.25rem;
+  }
+  .feature-card {
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-xl);
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.65rem;
+  }
+  .feature-icon {
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: var(--radius-lg);
+    display: grid;
+    place-items: center;
+    background: rgba(148, 58, 222, 0.14);
+    color: var(--color-primary);
+  }
+  .feature-card p {
+    font-size: 0.9rem;
+    color: var(--color-text-muted);
+  }
+
+  @media (max-width: 860px) {
+    .hero-metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .subjects-grid, .features-grid { grid-template-columns: 1fr; }
+  }
+</style>

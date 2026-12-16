@@ -1,0 +1,69 @@
+---
+import BaseLayout from '@layouts/BaseLayout.astro';
+import TestEngine from '@components/study/TestEngine.astro';
+import { SUBJECTS } from '@data/catalog';
+import { webPageSchema } from '@config/schemas';
+import { SITE } from '@config/site';
+
+export function getStaticPaths() {
+  return SUBJECTS.map((subject) => ({
+    params: { slug: subject.slug },
+    props: { subject },
+  }));
+}
+
+const { subject } = Astro.props;
+const siteBase = (Astro.site?.href || SITE.url).replace(/\/$/, '');
+const schema = webPageSchema({
+  name: `Tipo Test · ${subject.name}`,
+  description: `Cuestionarios tipo test de ${subject.name} con corrección configurable y descarga de resultados.`,
+  url: `/asignatura/${subject.slug}/test/`,
+  siteBase,
+  breadcrumbs: [
+    { name: 'Inicio', url: '/' },
+    { name: subject.shortName, url: `/asignatura/${subject.slug}/` },
+    { name: 'Tipo Test', url: `/asignatura/${subject.slug}/test/` },
+  ],
+});
+---
+
+<BaseLayout
+  title={`Tipo Test · ${subject.shortName}`}
+  description={`Practica preguntas tipo test de ${subject.name} por temas, corrección instantánea o examen completo.`}
+  schema={schema}
+>
+  <div class="container crumb-bar no-print">
+    <nav class="mono" aria-label="Migas de pan">
+      <a href="/">Asignaturas</a>
+      <span>/</span>
+      <a href={`/asignatura/${subject.slug}/`}>{subject.code}</a>
+      <span>/</span>
+      <span>Tipo Test</span>
+    </nav>
+    <a href={`/asignatura/${subject.slug}/flashcards/`} class="wf-btn wf-btn--ghost btn-switch">
+      Ir a Flashcards 3D
+    </a>
+  </div>
+
+  <TestEngine subject={subject} />
+</BaseLayout>
+
+<style>
+  .crumb-bar {
+    padding-top: 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+  }
+  .crumb-bar nav {
+    display: flex;
+    gap: 0.5rem;
+    font-size: 0.82rem;
+    color: var(--color-text-muted);
+  }
+  .crumb-bar a { text-decoration: none; }
+  .crumb-bar a:hover { color: var(--color-primary); }
+  .btn-switch { padding: 0.45rem 0.95rem; font-size: 0.82rem; }
+</style>

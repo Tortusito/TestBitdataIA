@@ -1,0 +1,3247 @@
+{
+  "trimesterId": "t1",
+  "trimesterLabel": "1.er Trimestre",
+  "units": [
+    {
+      "id": "UD1",
+      "title": "Del dato al Data Lake"
+    },
+    {
+      "id": "UD2",
+      "title": "Hadoop, HDFS y computación distribuida"
+    },
+    {
+      "id": "UD3",
+      "title": "HDFS, MapReduce, YARN, Hive y automatización"
+    }
+  ],
+  "questions": [
+    {
+      "id": "big-data-aplicado-t1-q-1",
+      "unit": "UD1",
+      "topic": "UD1 · Del dato al Data Lake",
+      "ra": "",
+      "q": "¿Cuál es la mejor definición de Big Data?",
+      "options": [
+        "Conjuntos de datos de gran volumen, velocidad o variedad que requieren técnicas y arquitecturas adecuadas para extraer valor",
+        "Cualquier archivo que ocupe más de 1 GB",
+        "Una base de datos relacional con muchas tablas",
+        "Una colección de documentos almacenados exclusivamente en la nube"
+      ],
+      "answer": 0,
+      "explanation": "Big Data no depende solo del tamaño. También importan la velocidad, variedad, veracidad y el valor."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-2",
+      "unit": "UD1",
+      "topic": "UD1 · Del dato al Data Lake",
+      "ra": "",
+      "q": "¿Qué representa la V de «Veracidad» en Big Data?",
+      "options": [
+        "La calidad, fiabilidad y confianza que podemos tener en los datos",
+        "La rapidez con la que se transmiten los datos",
+        "La variedad de formatos disponibles",
+        "El volumen máximo que admite un servidor"
+      ],
+      "answer": 0,
+      "explanation": "Veracidad se refiere a la calidad y fiabilidad de los datos."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-3",
+      "unit": "UD1",
+      "topic": "UD1 · Del dato al Data Lake",
+      "ra": "",
+      "q": "¿Cuál de los siguientes ejemplos es un dato semiestructurado?",
+      "options": [
+        "Un documento JSON recibido desde una API",
+        "Una tabla SQL perfectamente definida",
+        "Una fotografía JPEG",
+        "Un vídeo MP4"
+      ],
+      "answer": 0,
+      "explanation": "JSON tiene estructura mediante claves y valores, pero no una tabla rígida."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-4",
+      "unit": "UD1",
+      "topic": "UD1 · Del dato al Data Lake",
+      "ra": "",
+      "q": "¿Cuál de estos sería un ejemplo típico de dato no estructurado?",
+      "options": [
+        "Comentarios escritos por usuarios en una red social",
+        "Una tabla de ventas con columnas fijas",
+        "Un fichero CSV de clientes",
+        "Una tabla de productos en una base de datos relacional"
+      ],
+      "answer": 0,
+      "explanation": "El texto libre, imágenes, audio y vídeo son datos no estructurados."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-5",
+      "unit": "UD1",
+      "topic": "UD1 · Del dato al Data Lake",
+      "ra": "",
+      "q": "¿Qué secuencia representa mejor un pipeline de datos básico?",
+      "options": [
+        "Captar → almacenar → procesar → analizar → decidir",
+        "Analizar → eliminar → comprar → almacenar → imprimir",
+        "Procesar → captar → borrar → decidir → almacenar",
+        "Almacenar → decidir → captar → exportar → borrar"
+      ],
+      "answer": 0,
+      "explanation": "El pipeline comienza con la captura y termina convirtiendo el dato en valor para decidir."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-6",
+      "unit": "UD1",
+      "topic": "UD1 · Del dato al Data Lake",
+      "ra": "",
+      "q": "¿Qué diferencia principal existe entre procesamiento batch y streaming?",
+      "options": [
+        "Batch procesa datos por lotes; streaming procesa datos de forma continua o casi inmediata",
+        "Batch solo funciona con CSV y streaming solo con JSON",
+        "Batch es siempre cloud y streaming siempre local",
+        "Streaming sirve solo para imágenes"
+      ],
+      "answer": 0,
+      "explanation": "Batch agrupa datos; streaming procesa eventos conforme llegan."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-7",
+      "unit": "UD1",
+      "topic": "UD1 · Del dato al Data Lake",
+      "ra": "",
+      "q": "¿Qué es un dataset?",
+      "options": [
+        "Un conjunto de datos relacionado con un tema o problema",
+        "Un servidor dedicado a Hadoop",
+        "Una herramienta para hacer dashboards",
+        "Una técnica para cifrar datos"
+      ],
+      "answer": 0,
+      "explanation": "Dataset significa conjunto de datos."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-8",
+      "unit": "UD1",
+      "topic": "UD1 · Del dato al Data Lake",
+      "ra": "",
+      "q": "¿Cuál es una fuente de datos externa para una empresa?",
+      "options": [
+        "Datos meteorológicos obtenidos mediante una API pública",
+        "Ventas registradas por la propia empresa",
+        "Logs internos de sus servidores",
+        "Datos de su sistema de facturación"
+      ],
+      "answer": 0,
+      "explanation": "Los datos externos proceden de fuera de la organización."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-9",
+      "unit": "UD1",
+      "topic": "UD1 · Del dato al Data Lake",
+      "ra": "",
+      "q": "¿Cuál es la principal ventaja del formato CSV?",
+      "options": [
+        "Es simple, ligero y ampliamente compatible",
+        "Soporta estructuras jerárquicas muy complejas",
+        "Está optimizado para análisis columnar masivo",
+        "Incluye siempre un esquema de datos formal"
+      ],
+      "answer": 0,
+      "explanation": "CSV es simple y muy compatible, aunque limitado para estructuras complejas."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-10",
+      "unit": "UD1",
+      "topic": "UD1 · Del dato al Data Lake",
+      "ra": "",
+      "q": "¿En qué escenario es especialmente habitual JSON?",
+      "options": [
+        "Respuestas de APIs y eventos de aplicaciones",
+        "Almacenamiento columnar de grandes volúmenes para analítica",
+        "Copia física de discos",
+        "Representación de imágenes médicas"
+      ],
+      "answer": 0,
+      "explanation": "JSON es muy usado en servicios web, APIs y eventos."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-11",
+      "unit": "UD1",
+      "topic": "UD1 · Del dato al Data Lake",
+      "ra": "",
+      "q": "¿Qué característica hace especialmente útil a Parquet en Big Data?",
+      "options": [
+        "Su almacenamiento columnar, que permite leer solo las columnas necesarias",
+        "Que almacena imágenes y vídeo sin compresión",
+        "Que solo funciona con bases de datos SQL",
+        "Que obliga a procesar todas las columnas del archivo"
+      ],
+      "answer": 0,
+      "explanation": "Parquet es columnar y eficiente para analítica."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-12",
+      "unit": "UD1",
+      "topic": "UD1 · Del dato al Data Lake",
+      "ra": "",
+      "q": "¿Qué aporta Avro respecto a formatos simples como CSV?",
+      "options": [
+        "Serialización eficiente con un esquema asociado y evolución del esquema",
+        "Únicamente mayor legibilidad humana",
+        "Solo permite almacenar números",
+        "No puede utilizarse en ecosistemas distribuidos"
+      ],
+      "answer": 0,
+      "explanation": "Avro trabaja con esquemas y facilita su evolución."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-13",
+      "unit": "UD1",
+      "topic": "UD1 · Del dato al Data Lake",
+      "ra": "",
+      "q": "¿Qué problema de calidad existe si un mismo registro aparece varias veces?",
+      "options": [
+        "Duplicidad",
+        "Latencia",
+        "Escalabilidad",
+        "Particionado"
+      ],
+      "answer": 0,
+      "explanation": "Los duplicados pueden distorsionar métricas y análisis."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-14",
+      "unit": "UD1",
+      "topic": "UD1 · Del dato al Data Lake",
+      "ra": "",
+      "q": "¿Qué significa ETL?",
+      "options": [
+        "Extraer, Transformar y Cargar",
+        "Explorar, Transferir y Leer",
+        "Evaluar, Traducir y Limpiar",
+        "Extraer, Testear y Lanzar"
+      ],
+      "answer": 0,
+      "explanation": "ETL = Extraer, Transformar y Cargar."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-15",
+      "unit": "UD1",
+      "topic": "UD1 · Del dato al Data Lake",
+      "ra": "",
+      "q": "¿Qué diferencia esencial tiene ELT respecto a ETL?",
+      "options": [
+        "En ELT los datos se cargan antes de transformarlos",
+        "ELT elimina la fase de extracción",
+        "ELT solo admite datos estructurados",
+        "ELT no permite trabajar con cloud"
+      ],
+      "answer": 0,
+      "explanation": "ELT carga primero y transforma después en el destino."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-16",
+      "unit": "UD1",
+      "topic": "UD1 · Del dato al Data Lake",
+      "ra": "",
+      "q": "¿Cuál es una fase razonable dentro de un proceso de ingestión?",
+      "options": [
+        "Validar el formato y la calidad básica de los datos",
+        "Eliminar todos los metadatos",
+        "Transformar siempre todos los datos aunque no sea necesario",
+        "Evitar registrar errores o métricas"
+      ],
+      "answer": 0,
+      "explanation": "Validar ayuda a detectar problemas antes de almacenar o procesar."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-17",
+      "unit": "UD1",
+      "topic": "UD1 · Del dato al Data Lake",
+      "ra": "",
+      "q": "¿Qué es un Data Lake?",
+      "options": [
+        "Un repositorio capaz de almacenar grandes volúmenes de datos, frecuentemente en su formato original",
+        "Una base de datos exclusivamente relacional",
+        "Un sistema destinado solo a informes finales",
+        "Una aplicación para crear gráficos"
+      ],
+      "answer": 0,
+      "explanation": "El Data Lake permite almacenar datos variados, incluso en bruto."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-18",
+      "unit": "UD1",
+      "topic": "UD1 · Del dato al Data Lake",
+      "ra": "",
+      "q": "¿Qué diferencia típica existe entre Data Lake y Data Warehouse?",
+      "options": [
+        "El Data Lake suele aceptar datos en bruto y variados; el Data Warehouse contiene datos más estructurados y preparados",
+        "El Data Warehouse solo admite imágenes",
+        "El Data Lake solo almacena tablas SQL",
+        "No existe ninguna diferencia conceptual"
+      ],
+      "answer": 0,
+      "explanation": "Data Lake prioriza flexibilidad; Data Warehouse, estructura y preparación."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-19",
+      "unit": "UD1",
+      "topic": "UD1 · Del dato al Data Lake",
+      "ra": "",
+      "q": "¿Qué pretende combinar un Lakehouse?",
+      "options": [
+        "La flexibilidad de un Data Lake con capacidades de gestión y análisis propias de un Data Warehouse",
+        "Dos proveedores cloud diferentes",
+        "Dos bases de datos relacionales idénticas",
+        "Streaming y correo electrónico"
+      ],
+      "answer": 0,
+      "explanation": "Lakehouse intenta unir flexibilidad y estructura."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-20",
+      "unit": "UD1",
+      "topic": "UD1 · Del dato al Data Lake",
+      "ra": "",
+      "q": "En un Data Lake por zonas, ¿qué contiene normalmente la zona RAW?",
+      "options": [
+        "Datos tal y como llegan desde las fuentes",
+        "Solo dashboards terminados",
+        "Únicamente datos eliminados",
+        "Datos que ya han sido convertidos en decisiones"
+      ],
+      "answer": 0,
+      "explanation": "RAW conserva los datos crudos."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-21",
+      "unit": "UD1",
+      "topic": "UD1 · Del dato al Data Lake",
+      "ra": "",
+      "q": "¿Cuál es el objetivo de una zona REFINED?",
+      "options": [
+        "Contener datos transformados y preparados para análisis",
+        "Guardar exclusivamente copias dañadas",
+        "Eliminar toda estructura",
+        "Guardar únicamente contraseñas"
+      ],
+      "answer": 0,
+      "explanation": "Refined contiene datos preparados y enriquecidos."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-22",
+      "unit": "UD1",
+      "topic": "UD1 · Del dato al Data Lake",
+      "ra": "",
+      "q": "¿Para qué sirve el particionado de datos?",
+      "options": [
+        "Para organizar los datos por criterios como fecha o región y reducir lo que debe leerse en una consulta",
+        "Para duplicar siempre todos los archivos",
+        "Para sustituir los metadatos",
+        "Para convertir automáticamente cualquier dato en imagen"
+      ],
+      "answer": 0,
+      "explanation": "Particionar mejora la eficiencia de consulta."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-23",
+      "unit": "UD1",
+      "topic": "UD1 · Del dato al Data Lake",
+      "ra": "",
+      "q": "¿Qué son los metadatos?",
+      "options": [
+        "Información que describe otros datos, como su origen, formato, propietario o fecha",
+        "Datos que siempre deben borrarse",
+        "Copias de seguridad completas",
+        "Únicamente nombres de usuario"
+      ],
+      "answer": 0,
+      "explanation": "Los metadatos describen y contextualizan los datos."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-24",
+      "unit": "UD1",
+      "topic": "UD1 · Del dato al Data Lake",
+      "ra": "",
+      "q": "¿Qué objetivo tiene la replicación en almacenamiento distribuido?",
+      "options": [
+        "Mejorar la disponibilidad y tolerancia a fallos manteniendo copias de los datos",
+        "Reducir todos los archivos a una sola copia",
+        "Eliminar los bloques del sistema",
+        "Impedir la recuperación ante fallos"
+      ],
+      "answer": 0,
+      "explanation": "La replicación permite recuperarse ante fallos de nodos."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-25",
+      "unit": "UD1",
+      "topic": "UD1 · Del dato al Data Lake",
+      "ra": "",
+      "q": "¿Qué es HDFS a nivel conceptual?",
+      "options": [
+        "Un sistema de archivos distribuido diseñado para almacenar grandes volúmenes de datos en varios nodos",
+        "Un formato de imagen",
+        "Un lenguaje de programación",
+        "Una herramienta exclusiva para dashboards"
+      ],
+      "answer": 0,
+      "explanation": "HDFS distribuye archivos en bloques entre varios nodos."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-26",
+      "unit": "UD1",
+      "topic": "UD1 · Del dato al Data Lake",
+      "ra": "",
+      "q": "¿Qué caracteriza a una arquitectura batch?",
+      "options": [
+        "Procesa grandes volúmenes de datos agrupados en lotes, normalmente de forma diferida",
+        "Procesa exclusivamente eventos individuales en milisegundos",
+        "Solo funciona con IoT",
+        "No puede generar informes históricos"
+      ],
+      "answer": 0,
+      "explanation": "Batch es adecuado cuando la inmediatez no es crítica."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-27",
+      "unit": "UD1",
+      "topic": "UD1 · Del dato al Data Lake",
+      "ra": "",
+      "q": "¿Qué caracteriza a una arquitectura streaming?",
+      "options": [
+        "Procesa eventos de forma continua con baja latencia",
+        "Solo procesa datos una vez al mes",
+        "Necesita convertir todos los datos a CSV",
+        "No puede generar alertas"
+      ],
+      "answer": 0,
+      "explanation": "Streaming permite reaccionar casi en tiempo real."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-28",
+      "unit": "UD1",
+      "topic": "UD1 · Del dato al Data Lake",
+      "ra": "",
+      "q": "¿Qué combina la arquitectura Lambda?",
+      "options": [
+        "Una capa batch y una capa de velocidad/streaming con una capa de servido",
+        "Dos Data Warehouses sin comunicación",
+        "Solo procesamiento batch",
+        "Solo datos no estructurados"
+      ],
+      "answer": 0,
+      "explanation": "Lambda combina histórico y tiempo real."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-29",
+      "unit": "UD1",
+      "topic": "UD1 · Del dato al Data Lake",
+      "ra": "",
+      "q": "¿Qué simplificación propone la arquitectura Kappa?",
+      "options": [
+        "Utilizar un flujo centrado en streaming en lugar de mantener dos rutas de procesamiento separadas",
+        "Eliminar por completo el almacenamiento",
+        "Trabajar solo con hojas de cálculo",
+        "Separar cada dato en un servidor distinto"
+      ],
+      "answer": 0,
+      "explanation": "Kappa se centra en un único flujo de streaming."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-30",
+      "unit": "UD1",
+      "topic": "UD1 · Del dato al Data Lake",
+      "ra": "",
+      "q": "¿Qué significa desplegar una solución on-premise?",
+      "options": [
+        "Ejecutarla en infraestructura propia o controlada directamente por la organización",
+        "Ejecutarla obligatoriamente en AWS",
+        "Utilizar únicamente dispositivos móviles",
+        "Guardar los datos sin ningún servidor"
+      ],
+      "answer": 0,
+      "explanation": "On-premise implica infraestructura propia."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-31",
+      "unit": "UD1",
+      "topic": "UD1 · Del dato al Data Lake",
+      "ra": "",
+      "q": "¿Cuál es una ventaja habitual del cloud para Big Data?",
+      "options": [
+        "Elasticidad para aumentar o reducir recursos según la demanda",
+        "Coste siempre fijo e independiente del uso",
+        "Ausencia total de riesgos de seguridad",
+        "Imposibilidad de automatizar servicios"
+      ],
+      "answer": 0,
+      "explanation": "La elasticidad permite escalar recursos según la carga."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-32",
+      "unit": "UD1",
+      "topic": "UD1 · Del dato al Data Lake",
+      "ra": "",
+      "q": "¿Qué riesgo del cloud describe el término vendor lock-in?",
+      "options": [
+        "Dependencia fuerte de un proveedor que dificulta cambiar a otro",
+        "Pérdida automática de todos los datos cada noche",
+        "Uso obligatorio de CSV",
+        "Ausencia de costes"
+      ],
+      "answer": 0,
+      "explanation": "Vendor lock-in es la dependencia excesiva de un proveedor."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-33",
+      "unit": "UD1",
+      "topic": "UD1 · Del dato al Data Lake",
+      "ra": "",
+      "q": "¿Qué es un KPI?",
+      "options": [
+        "Un indicador clave utilizado para medir un objetivo o resultado relevante",
+        "Un formato de archivo",
+        "Un tipo de servidor",
+        "Un algoritmo de cifrado"
+      ],
+      "answer": 0,
+      "explanation": "Los KPI permiten medir objetivos de negocio."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-34",
+      "unit": "UD1",
+      "topic": "UD1 · Del dato al Data Lake",
+      "ra": "",
+      "q": "¿Por qué la calidad del dato es crítica?",
+      "options": [
+        "Porque datos incorrectos, incompletos o sesgados pueden producir conclusiones y decisiones erróneas",
+        "Porque solo afecta al tamaño del archivo",
+        "Porque impide usar cualquier servicio cloud",
+        "Porque hace que todos los datos sean estructurados"
+      ],
+      "answer": 0,
+      "explanation": "La calidad condiciona la fiabilidad del análisis."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-35",
+      "unit": "UD1",
+      "topic": "UD1 · Del dato al Data Lake",
+      "ra": "",
+      "q": "¿Cuál es una práctica coherente con privacidad y RGPD?",
+      "options": [
+        "Recoger únicamente los datos necesarios y proteger adecuadamente la información personal",
+        "Recopilar todos los datos posibles sin finalidad definida",
+        "Compartir datos personales sin controles",
+        "Eliminar cualquier registro de accesos"
+      ],
+      "answer": 0,
+      "explanation": "Minimización, finalidad legítima y protección son principios esenciales."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-36",
+      "unit": "UD2",
+      "topic": "UD2 · Hadoop, HDFS y computación distribuida",
+      "ra": "",
+      "q": "¿Cuál es una de las principales razones por las que aparece la necesidad de Big Data?",
+      "options": [
+        "Los sistemas tradicionales pueden quedarse cortos ante grandes volúmenes, velocidad y variedad de datos",
+        "Los ordenadores actuales ya no pueden almacenar archivos pequeños",
+        "Las bases de datos tradicionales no permiten guardar texto",
+        "Big Data sustituye siempre a cualquier base de datos"
+      ],
+      "answer": 0,
+      "explanation": "Big Data surge cuando volumen, velocidad, variedad y otras características dificultan el uso eficiente de soluciones tradicionales."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-37",
+      "unit": "UD2",
+      "topic": "UD2 · Hadoop, HDFS y computación distribuida",
+      "ra": "",
+      "q": "¿Qué significa escalado horizontal?",
+      "options": [
+        "Añadir más máquinas o nodos al sistema",
+        "Instalar más memoria RAM en una única máquina",
+        "Aumentar la frecuencia de la CPU",
+        "Cambiar un disco HDD por un SSD"
+      ],
+      "answer": 0,
+      "explanation": "El escalado horizontal aumenta capacidad añadiendo nodos; el vertical mejora una sola máquina."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-38",
+      "unit": "UD2",
+      "topic": "UD2 · Hadoop, HDFS y computación distribuida",
+      "ra": "",
+      "q": "¿Qué es un clúster?",
+      "options": [
+        "Un conjunto de máquinas que cooperan como un sistema",
+        "Una única base de datos comprimida",
+        "Un tipo de archivo de Hadoop",
+        "Un algoritmo de ordenación"
+      ],
+      "answer": 0,
+      "explanation": "Un clúster agrupa varias máquinas conectadas que colaboran para almacenar y procesar datos."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-39",
+      "unit": "UD2",
+      "topic": "UD2 · Hadoop, HDFS y computación distribuida",
+      "ra": "",
+      "q": "¿Qué ventaja aporta la tolerancia a fallos?",
+      "options": [
+        "Permite que el sistema siga funcionando aunque fallen algunos componentes",
+        "Evita que existan errores de programación",
+        "Impide que los usuarios borren archivos",
+        "Hace innecesarias las copias de datos"
+      ],
+      "answer": 0,
+      "explanation": "La tolerancia a fallos busca mantener el servicio o los datos disponibles cuando fallan nodos o tareas."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-40",
+      "unit": "UD2",
+      "topic": "UD2 · Hadoop, HDFS y computación distribuida",
+      "ra": "",
+      "q": "¿Cuál de las siguientes NO pertenece a las 5 V del Big Data trabajadas en la unidad?",
+      "options": [
+        "Velocidad",
+        "Volumen",
+        "Variedad",
+        "Virtualización"
+      ],
+      "answer": 3,
+      "explanation": "Las 5 V trabajadas son volumen, velocidad, variedad, veracidad y valor."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-41",
+      "unit": "UD2",
+      "topic": "UD2 · Hadoop, HDFS y computación distribuida",
+      "ra": "",
+      "q": "¿Cuál es el objetivo principal de Hadoop en esta unidad?",
+      "options": [
+        "Almacenar y procesar grandes conjuntos de datos de forma distribuida",
+        "Sustituir cualquier sistema operativo",
+        "Crear interfaces gráficas",
+        "Diseñar bases de datos relacionales pequeñas"
+      ],
+      "answer": 0,
+      "explanation": "Hadoop es un ecosistema orientado al almacenamiento y procesamiento distribuido de grandes volúmenes de datos."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-42",
+      "unit": "UD2",
+      "topic": "UD2 · Hadoop, HDFS y computación distribuida",
+      "ra": "",
+      "q": "¿Qué componente de Hadoop se centra principalmente en el almacenamiento distribuido?",
+      "options": [
+        "HDFS",
+        "YARN",
+        "MapReduce",
+        "JPS"
+      ],
+      "answer": 0,
+      "explanation": "HDFS es el sistema de archivos distribuido de Hadoop."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-43",
+      "unit": "UD2",
+      "topic": "UD2 · Hadoop, HDFS y computación distribuida",
+      "ra": "",
+      "q": "¿Qué componente se encarga principalmente de gestionar recursos y ejecución de aplicaciones en Hadoop?",
+      "options": [
+        "YARN",
+        "HDFS",
+        "CSV",
+        "NameNode únicamente"
+      ],
+      "answer": 0,
+      "explanation": "YARN gestiona recursos como CPU y memoria y coordina la ejecución de aplicaciones."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-44",
+      "unit": "UD2",
+      "topic": "UD2 · Hadoop, HDFS y computación distribuida",
+      "ra": "",
+      "q": "¿Qué es HDFS?",
+      "options": [
+        "El sistema de archivos distribuido de Hadoop",
+        "Un lenguaje de programación",
+        "Un gestor de bases de datos relacional",
+        "Un tipo de red local"
+      ],
+      "answer": 0,
+      "explanation": "HDFS significa Hadoop Distributed File System."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-45",
+      "unit": "UD2",
+      "topic": "UD2 · Hadoop, HDFS y computación distribuida",
+      "ra": "",
+      "q": "¿Para qué tipo de datos está especialmente pensado HDFS?",
+      "options": [
+        "Archivos grandes y acceso principalmente secuencial",
+        "Miles de millones de archivos diminutos de pocos bytes",
+        "Solo imágenes",
+        "Solo bases de datos SQL"
+      ],
+      "answer": 0,
+      "explanation": "HDFS está optimizado para grandes archivos y lectura/escritura secuencial."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-46",
+      "unit": "UD2",
+      "topic": "UD2 · Hadoop, HDFS y computación distribuida",
+      "ra": "",
+      "q": "¿Qué ocurre con un archivo grande al almacenarse en HDFS?",
+      "options": [
+        "Se divide en bloques",
+        "Se convierte siempre a JSON",
+        "Se guarda únicamente en el NameNode",
+        "Se elimina su estructura"
+      ],
+      "answer": 0,
+      "explanation": "HDFS divide los archivos en bloques para distribuirlos por distintos nodos."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-47",
+      "unit": "UD2",
+      "topic": "UD2 · Hadoop, HDFS y computación distribuida",
+      "ra": "",
+      "q": "¿Por qué HDFS utiliza bloques grandes?",
+      "options": [
+        "Para reducir metadatos y mejorar el rendimiento con grandes archivos",
+        "Para impedir el uso de varios nodos",
+        "Para aumentar el número de archivos pequeños",
+        "Para evitar la replicación"
+      ],
+      "answer": 0,
+      "explanation": "Bloques grandes reducen la sobrecarga de gestión y favorecen el procesamiento de grandes volúmenes."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-48",
+      "unit": "UD2",
+      "topic": "UD2 · Hadoop, HDFS y computación distribuida",
+      "ra": "",
+      "q": "¿Qué representa el factor de replicación en HDFS?",
+      "options": [
+        "El número de copias de cada bloque",
+        "El número de usuarios conectados",
+        "El tamaño de cada archivo",
+        "El número de carpetas del proyecto"
+      ],
+      "answer": 0,
+      "explanation": "El factor de replicación indica cuántas copias mantiene HDFS de cada bloque."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-49",
+      "unit": "UD2",
+      "topic": "UD2 · Hadoop, HDFS y computación distribuida",
+      "ra": "",
+      "q": "En los ejemplos de la unidad, ¿qué factor de replicación se considera habitual?",
+      "options": [
+        "3",
+        "1",
+        "10",
+        "100"
+      ],
+      "answer": 0,
+      "explanation": "La unidad utiliza como referencia habitual un factor de replicación 3."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-50",
+      "unit": "UD2",
+      "topic": "UD2 · Hadoop, HDFS y computación distribuida",
+      "ra": "",
+      "q": "¿Qué función realiza el NameNode?",
+      "options": [
+        "Gestiona metadatos, namespace y ubicación de bloques",
+        "Almacena todos los bloques de datos de todos los archivos",
+        "Ejecuta únicamente tareas Map",
+        "Convierte CSV en Parquet"
+      ],
+      "answer": 0,
+      "explanation": "El NameNode mantiene la información del sistema de archivos y sabe dónde están los bloques."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-51",
+      "unit": "UD2",
+      "topic": "UD2 · Hadoop, HDFS y computación distribuida",
+      "ra": "",
+      "q": "¿Dónde se almacenan físicamente los bloques de HDFS?",
+      "options": [
+        "En los DataNodes",
+        "Solo en el NameNode",
+        "En YARN",
+        "En el ResourceManager"
+      ],
+      "answer": 0,
+      "explanation": "Los DataNodes almacenan los bloques y atienden operaciones de lectura y escritura."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-52",
+      "unit": "UD2",
+      "topic": "UD2 · Hadoop, HDFS y computación distribuida",
+      "ra": "",
+      "q": "¿Qué hace un DataNode?",
+      "options": [
+        "Almacena bloques y atiende peticiones de lectura/escritura",
+        "Gestiona exclusivamente usuarios",
+        "Decide el esquema SQL de Hive",
+        "Sustituye siempre al NameNode cuando falla"
+      ],
+      "answer": 0,
+      "explanation": "El DataNode es un nodo trabajador del almacenamiento HDFS."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-53",
+      "unit": "UD2",
+      "topic": "UD2 · Hadoop, HDFS y computación distribuida",
+      "ra": "",
+      "q": "¿El Secondary NameNode es un NameNode de respaldo listo para sustituir automáticamente al principal?",
+      "options": [
+        "No",
+        "Sí, siempre",
+        "Solo si hay dos DataNodes",
+        "Solo en Spark"
+      ],
+      "answer": 0,
+      "explanation": "El Secondary NameNode realiza checkpoints y ayuda a gestionar metadatos; no es un simple NameNode de respaldo."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-54",
+      "unit": "UD2",
+      "topic": "UD2 · Hadoop, HDFS y computación distribuida",
+      "ra": "",
+      "q": "¿Qué es rack awareness?",
+      "options": [
+        "La estrategia de distribuir réplicas considerando los racks físicos",
+        "Una técnica para comprimir CSV",
+        "Una política de permisos de usuario",
+        "Un comando para apagar nodos"
+      ],
+      "answer": 0,
+      "explanation": "Rack awareness distribuye réplicas entre racks para mejorar disponibilidad y tolerancia a fallos."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-55",
+      "unit": "UD2",
+      "topic": "UD2 · Hadoop, HDFS y computación distribuida",
+      "ra": "",
+      "q": "¿Para qué sirven los heartbeats enviados por los DataNodes?",
+      "options": [
+        "Para indicar periódicamente al NameNode que el nodo sigue activo",
+        "Para calcular el tamaño de bloque",
+        "Para crear snapshots",
+        "Para convertir archivos a ORC"
+      ],
+      "answer": 0,
+      "explanation": "Los heartbeats permiten detectar DataNodes que dejan de responder."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-56",
+      "unit": "UD2",
+      "topic": "UD2 · Hadoop, HDFS y computación distribuida",
+      "ra": "",
+      "q": "¿Qué información aportan los block reports?",
+      "options": [
+        "La lista de bloques que almacena cada DataNode",
+        "Las contraseñas de los usuarios",
+        "El código fuente de MapReduce",
+        "La temperatura del aula"
+      ],
+      "answer": 0,
+      "explanation": "Los block reports permiten al NameNode mantener actualizada la ubicación de los bloques."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-57",
+      "unit": "UD2",
+      "topic": "UD2 · Hadoop, HDFS y computación distribuida",
+      "ra": "",
+      "q": "¿Qué caracteriza al Safe Mode de HDFS?",
+      "options": [
+        "El sistema está en modo protegido, normalmente solo lectura, mientras verifica el estado de los bloques",
+        "Se borran automáticamente los archivos antiguos",
+        "Se desactiva la replicación",
+        "Se ejecuta Spark en tiempo real"
+      ],
+      "answer": 0,
+      "explanation": "Durante Safe Mode HDFS verifica el estado de los bloques y limita operaciones de escritura."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-58",
+      "unit": "UD2",
+      "topic": "UD2 · Hadoop, HDFS y computación distribuida",
+      "ra": "",
+      "q": "¿Cuál es una limitación de HDFS?",
+      "options": [
+        "No es ideal para muchísimos archivos muy pequeños",
+        "No puede trabajar con varios nodos",
+        "No permite replicación",
+        "Solo admite archivos JSON"
+      ],
+      "answer": 0,
+      "explanation": "Muchos archivos pequeños aumentan metadatos y no aprovechan bien el diseño de HDFS."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-59",
+      "unit": "UD2",
+      "topic": "UD2 · Hadoop, HDFS y computación distribuida",
+      "ra": "",
+      "q": "¿Qué patrón general se utiliza para ejecutar comandos de HDFS desde terminal?",
+      "options": [
+        "hdfs dfs -comando",
+        "sql hdfs comando",
+        "python hdfs comando",
+        "yarn csv comando"
+      ],
+      "answer": 0,
+      "explanation": "La unidad trabaja con el patrón hdfs dfs -comando [opciones] [rutas]."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-60",
+      "unit": "UD2",
+      "topic": "UD2 · Hadoop, HDFS y computación distribuida",
+      "ra": "",
+      "q": "¿Qué comando se utiliza para listar el contenido de una ruta en HDFS?",
+      "options": [
+        "hdfs dfs -ls",
+        "hdfs dfs -put",
+        "hdfs dfs -rm",
+        "hdfs dfs -get"
+      ],
+      "answer": 0,
+      "explanation": "-ls lista archivos y directorios."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-61",
+      "unit": "UD2",
+      "topic": "UD2 · Hadoop, HDFS y computación distribuida",
+      "ra": "",
+      "q": "¿Qué comando se utiliza para crear un directorio en HDFS?",
+      "options": [
+        "hdfs dfs -mkdir",
+        "hdfs dfs -cat",
+        "hdfs dfs -du",
+        "hdfs dfs -count"
+      ],
+      "answer": 0,
+      "explanation": "-mkdir crea directorios."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-62",
+      "unit": "UD2",
+      "topic": "UD2 · Hadoop, HDFS y computación distribuida",
+      "ra": "",
+      "q": "¿Qué comando permite subir un archivo local a HDFS?",
+      "options": [
+        "hdfs dfs -put",
+        "hdfs dfs -get",
+        "hdfs dfs -tail",
+        "hdfs dfs -mv"
+      ],
+      "answer": 0,
+      "explanation": "-put copia datos desde el sistema local a HDFS."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-63",
+      "unit": "UD2",
+      "topic": "UD2 · Hadoop, HDFS y computación distribuida",
+      "ra": "",
+      "q": "¿Qué comando permite descargar un archivo desde HDFS al sistema local?",
+      "options": [
+        "hdfs dfs -get",
+        "hdfs dfs -put",
+        "hdfs dfs -mkdir",
+        "hdfs dfs -count"
+      ],
+      "answer": 0,
+      "explanation": "-get descarga desde HDFS al sistema local."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-64",
+      "unit": "UD2",
+      "topic": "UD2 · Hadoop, HDFS y computación distribuida",
+      "ra": "",
+      "q": "¿Para qué sirve hdfs dfs -cat?",
+      "options": [
+        "Para mostrar por pantalla el contenido de un archivo de texto",
+        "Para crear un directorio",
+        "Para cambiar permisos",
+        "Para mostrar nodos vivos"
+      ],
+      "answer": 0,
+      "explanation": "-cat muestra el contenido del archivo."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-65",
+      "unit": "UD2",
+      "topic": "UD2 · Hadoop, HDFS y computación distribuida",
+      "ra": "",
+      "q": "¿Qué comando permite consultar cuánto espacio ocupa un archivo o directorio en HDFS?",
+      "options": [
+        "hdfs dfs -du",
+        "hdfs dfs -pwd",
+        "hdfs dfs -tail",
+        "hdfs dfs -chown"
+      ],
+      "answer": 0,
+      "explanation": "-du muestra el espacio ocupado."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-66",
+      "unit": "UD2",
+      "topic": "UD2 · Hadoop, HDFS y computación distribuida",
+      "ra": "",
+      "q": "¿Qué comando se utiliza para modificar permisos en HDFS?",
+      "options": [
+        "-chmod",
+        "-chown",
+        "-count",
+        "-tail"
+      ],
+      "answer": 0,
+      "explanation": "-chmod modifica permisos; -chown cambia propietario/grupo."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-67",
+      "unit": "UD2",
+      "topic": "UD2 · Hadoop, HDFS y computación distribuida",
+      "ra": "",
+      "q": "En la estructura propuesta para un proyecto, ¿qué debe guardarse en raw?",
+      "options": [
+        "Datos originales sin procesar",
+        "Solo resultados finales",
+        "Registros de ejecución",
+        "Modelos entrenados exclusivamente"
+      ],
+      "answer": 0,
+      "explanation": "raw conserva los datos originales tal como llegan."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-68",
+      "unit": "UD2",
+      "topic": "UD2 · Hadoop, HDFS y computación distribuida",
+      "ra": "",
+      "q": "¿Qué carpeta contiene normalmente los datos ya preparados o depurados?",
+      "options": [
+        "clean",
+        "raw",
+        "logs",
+        "tmp únicamente"
+      ],
+      "answer": 0,
+      "explanation": "clean almacena los datos limpios o transformados."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-69",
+      "unit": "UD2",
+      "topic": "UD2 · Hadoop, HDFS y computación distribuida",
+      "ra": "",
+      "q": "¿Cuál de los siguientes es un formato columnar utilizado en Big Data?",
+      "options": [
+        "Parquet",
+        "TXT plano",
+        "BMP",
+        "WAV"
+      ],
+      "answer": 0,
+      "explanation": "Parquet y ORC son formatos columnares habituales en analítica Big Data."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-70",
+      "unit": "UD2",
+      "topic": "UD2 · Hadoop, HDFS y computación distribuida",
+      "ra": "",
+      "q": "¿Qué ventaja principal ofrecen formatos columnares como Parquet u ORC?",
+      "options": [
+        "Permiten leer solo las columnas necesarias y suelen comprimir mejor",
+        "Obligan a leer siempre todas las columnas",
+        "Solo pueden abrirse con Hadoop 1",
+        "No permiten consultas analíticas"
+      ],
+      "answer": 0,
+      "explanation": "El almacenamiento por columnas mejora consultas analíticas y compresión."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-71",
+      "unit": "UD2",
+      "topic": "UD2 · Hadoop, HDFS y computación distribuida",
+      "ra": "",
+      "q": "¿Qué es un checksum?",
+      "options": [
+        "Una huella calculada a partir del contenido para verificar integridad",
+        "Una copia completa del clúster",
+        "Una política de YARN",
+        "Una consulta SQL"
+      ],
+      "answer": 0,
+      "explanation": "El checksum ayuda a detectar corrupción o cambios en los datos."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-72",
+      "unit": "UD2",
+      "topic": "UD2 · Hadoop, HDFS y computación distribuida",
+      "ra": "",
+      "q": "¿Qué tipo de información son los metadatos de HDFS?",
+      "options": [
+        "Información sobre archivos, rutas, permisos, bloques y replicación",
+        "El contenido completo de todos los archivos",
+        "Solo contraseñas",
+        "Únicamente el tamaño de la RAM"
+      ],
+      "answer": 0,
+      "explanation": "Los metadatos describen los datos y su organización, pero no son el contenido."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-73",
+      "unit": "UD2",
+      "topic": "UD2 · Hadoop, HDFS y computación distribuida",
+      "ra": "",
+      "q": "¿Qué efecto tiene aumentar el factor de replicación?",
+      "options": [
+        "Aumenta tolerancia a fallos pero consume más espacio",
+        "Reduce siempre el espacio utilizado",
+        "Elimina la necesidad de DataNodes",
+        "Impide cualquier fallo de software"
+      ],
+      "answer": 0,
+      "explanation": "Más réplicas aportan redundancia, pero ocupan más almacenamiento."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-74",
+      "unit": "UD2",
+      "topic": "UD2 · Hadoop, HDFS y computación distribuida",
+      "ra": "",
+      "q": "¿Qué es un snapshot en HDFS?",
+      "options": [
+        "Una vista del estado de una carpeta en un momento determinado",
+        "Una copia obligatoriamente externa en otra nube",
+        "Un algoritmo de MapReduce",
+        "Un tipo de DataNode"
+      ],
+      "answer": 0,
+      "explanation": "Los snapshots permiten conservar estados de una carpeta y recuperar cambios."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-75",
+      "unit": "UD2",
+      "topic": "UD2 · Hadoop, HDFS y computación distribuida",
+      "ra": "",
+      "q": "¿Un snapshot sustituye completamente a un backup externo?",
+      "options": [
+        "No",
+        "Sí",
+        "Solo en CSV",
+        "Solo si hay un DataNode"
+      ],
+      "answer": 0,
+      "explanation": "Un snapshot no sustituye una copia externa ante pérdida total del clúster."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-76",
+      "unit": "UD2",
+      "topic": "UD2 · Hadoop, HDFS y computación distribuida",
+      "ra": "",
+      "q": "¿Qué componente maestro de YARN gestiona globalmente los recursos del clúster?",
+      "options": [
+        "ResourceManager",
+        "NodeManager",
+        "DataNode",
+        "Secondary NameNode"
+      ],
+      "answer": 0,
+      "explanation": "ResourceManager es el componente maestro de YARN."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-77",
+      "unit": "UD2",
+      "topic": "UD2 · Hadoop, HDFS y computación distribuida",
+      "ra": "",
+      "q": "¿Qué componente de YARN se ejecuta en cada nodo y gestiona sus recursos locales?",
+      "options": [
+        "NodeManager",
+        "ResourceManager",
+        "NameNode",
+        "Mapper"
+      ],
+      "answer": 0,
+      "explanation": "NodeManager gestiona recursos y contenedores en cada nodo."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-78",
+      "unit": "UD2",
+      "topic": "UD2 · Hadoop, HDFS y computación distribuida",
+      "ra": "",
+      "q": "¿Qué función tiene el ApplicationMaster?",
+      "options": [
+        "Coordinar la ejecución de una aplicación concreta",
+        "Almacenar físicamente todos los bloques de HDFS",
+        "Gestionar todos los metadatos del sistema de archivos",
+        "Crear archivos CSV"
+      ],
+      "answer": 0,
+      "explanation": "Cada aplicación puede tener su ApplicationMaster para negociar recursos y coordinar tareas."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-79",
+      "unit": "UD2",
+      "topic": "UD2 · Hadoop, HDFS y computación distribuida",
+      "ra": "",
+      "q": "¿Qué representa un contenedor en YARN?",
+      "options": [
+        "Una unidad de asignación de recursos donde se ejecutan tareas",
+        "Una copia de seguridad del NameNode",
+        "Un formato de archivo",
+        "Un bloque de HDFS obligatorio de 128 MB"
+      ],
+      "answer": 0,
+      "explanation": "Un contenedor encapsula recursos como CPU y memoria para ejecutar una tarea."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-80",
+      "unit": "UD2",
+      "topic": "UD2 · Hadoop, HDFS y computación distribuida",
+      "ra": "",
+      "q": "¿Qué política de planificación ejecuta los trabajos en orden de llegada?",
+      "options": [
+        "FIFO",
+        "Capacity Scheduler",
+        "Fair Scheduler",
+        "Rack Scheduler"
+      ],
+      "answer": 0,
+      "explanation": "FIFO significa First In, First Out."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-81",
+      "unit": "UD2",
+      "topic": "UD2 · Hadoop, HDFS y computación distribuida",
+      "ra": "",
+      "q": "¿Cuál es la secuencia conceptual básica de MapReduce?",
+      "options": [
+        "Map → Shuffle/Sort → Reduce",
+        "Reduce → Map → Snapshot",
+        "HDFS → SQL → HTML",
+        "NameNode → CSV → DataNode"
+      ],
+      "answer": 0,
+      "explanation": "Map genera pares intermedios, Shuffle/Sort agrupa por clave y Reduce agrega resultados."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-82",
+      "unit": "UD2",
+      "topic": "UD2 · Hadoop, HDFS y computación distribuida",
+      "ra": "",
+      "q": "En Word Count, ¿qué suele emitir la fase Map para cada palabra?",
+      "options": [
+        "Un par (palabra, 1)",
+        "Un snapshot",
+        "Un DataNode",
+        "Un bloque de 128 MB"
+      ],
+      "answer": 0,
+      "explanation": "En Word Count, Map emite pares clave-valor como (palabra, 1)."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-83",
+      "unit": "UD2",
+      "topic": "UD2 · Hadoop, HDFS y computación distribuida",
+      "ra": "",
+      "q": "¿Qué hace la fase Shuffle/Sort?",
+      "options": [
+        "Agrupa y ordena por clave los valores intermedios",
+        "Borra los archivos originales",
+        "Crea snapshots",
+        "Reinicia DataNodes"
+      ],
+      "answer": 0,
+      "explanation": "Shuffle/Sort reúne los valores de la misma clave antes de Reduce."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-84",
+      "unit": "UD2",
+      "topic": "UD2 · Hadoop, HDFS y computación distribuida",
+      "ra": "",
+      "q": "¿Qué significa localidad de datos?",
+      "options": [
+        "Intentar ejecutar el procesamiento cerca de donde están almacenados los datos",
+        "Mover siempre todos los datos a un único servidor",
+        "Guardar todos los datos en el NameNode",
+        "Ejecutar únicamente en el ordenador del usuario"
+      ],
+      "answer": 0,
+      "explanation": "La localidad de datos reduce tráfico de red y mejora eficiencia."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-85",
+      "unit": "UD2",
+      "topic": "UD2 · Hadoop, HDFS y computación distribuida",
+      "ra": "",
+      "q": "¿Cuál es la diferencia principal entre paralelismo y computación distribuida?",
+      "options": [
+        "El paralelismo puede ocurrir en una sola máquina; la computación distribuida usa varias máquinas conectadas",
+        "Son exactamente lo mismo",
+        "La computación distribuida solo funciona en un núcleo",
+        "El paralelismo requiere obligatoriamente Hadoop"
+      ],
+      "answer": 0,
+      "explanation": "El paralelismo puede usar varios núcleos locales; la computación distribuida reparte trabajo entre nodos."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-86",
+      "unit": "UD2",
+      "topic": "UD2 · Hadoop, HDFS y computación distribuida",
+      "ra": "",
+      "q": "¿Cuál es una característica típica de MapReduce frente a tecnologías más modernas?",
+      "options": [
+        "Está muy orientado al procesamiento por lotes",
+        "Solo funciona en streaming en tiempo real",
+        "No permite procesar grandes volúmenes",
+        "No puede ejecutarse en clúster"
+      ],
+      "answer": 0,
+      "explanation": "MapReduce es robusto para batch; Spark ofrece modelos más flexibles y rápidos."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-87",
+      "unit": "UD2",
+      "topic": "UD2 · Hadoop, HDFS y computación distribuida",
+      "ra": "",
+      "q": "¿Qué mecanismo puede volver a ejecutar una tarea que falla?",
+      "options": [
+        "Reintento o re-ejecución de tareas",
+        "Snapshot",
+        "Parquet",
+        "Rack awareness únicamente"
+      ],
+      "answer": 0,
+      "explanation": "El sistema puede reintentar o reprogramar tareas fallidas en otros nodos."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-88",
+      "unit": "UD2",
+      "topic": "UD2 · Hadoop, HDFS y computación distribuida",
+      "ra": "",
+      "q": "¿Qué busca el balanceo de carga?",
+      "options": [
+        "Repartir datos y tareas de forma equilibrada entre los nodos",
+        "Concentrar todo el trabajo en un único nodo",
+        "Reducir a uno el factor de replicación",
+        "Desactivar YARN"
+      ],
+      "answer": 0,
+      "explanation": "El balanceo evita cuellos de botella y mejora el uso del clúster."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-89",
+      "unit": "UD2",
+      "topic": "UD2 · Hadoop, HDFS y computación distribuida",
+      "ra": "",
+      "q": "¿Qué ocurre normalmente al añadir nodos a un clúster mediante escalado horizontal?",
+      "options": [
+        "Aumenta la capacidad de almacenamiento y procesamiento",
+        "Disminuye obligatoriamente la capacidad",
+        "El NameNode desaparece",
+        "Se desactiva la tolerancia a fallos"
+      ],
+      "answer": 0,
+      "explanation": "Más nodos aportan recursos adicionales y suelen mejorar capacidad y resiliencia."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-90",
+      "unit": "UD2",
+      "topic": "UD2 · Hadoop, HDFS y computación distribuida",
+      "ra": "",
+      "q": "¿Cuál de estos entornos puede utilizarse para desplegar un clúster de prácticas?",
+      "options": [
+        "Docker",
+        "Solo una SAN física",
+        "Solo un mainframe",
+        "Únicamente un teléfono móvil"
+      ],
+      "answer": 0,
+      "explanation": "La unidad contempla laboratorio local, Docker, on-premise y cloud."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-91",
+      "unit": "UD2",
+      "topic": "UD2 · Hadoop, HDFS y computación distribuida",
+      "ra": "",
+      "q": "¿Qué interfaz web permite observar aplicaciones y recursos gestionados por YARN?",
+      "options": [
+        "YARN UI / ResourceManager",
+        "HDFS UI únicamente",
+        "CSV Viewer",
+        "Git Bash"
+      ],
+      "answer": 0,
+      "explanation": "La interfaz del ResourceManager permite revisar jobs, recursos y contenedores."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-92",
+      "unit": "UD2",
+      "topic": "UD2 · Hadoop, HDFS y computación distribuida",
+      "ra": "",
+      "q": "¿Qué métrica NO tendría sentido como monitorización básica del clúster?",
+      "options": [
+        "Color del fondo de pantalla del usuario",
+        "CPU",
+        "Memoria",
+        "Espacio en disco"
+      ],
+      "answer": 0,
+      "explanation": "CPU, memoria, disco, red, jobs, nodos y capacidad HDFS sí son métricas relevantes."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-93",
+      "unit": "UD2",
+      "topic": "UD2 · Hadoop, HDFS y computación distribuida",
+      "ra": "",
+      "q": "Si aparece Permission denied, ¿qué conviene revisar primero?",
+      "options": [
+        "Propietario, grupo y permisos del recurso",
+        "El tamaño del bloque HDFS",
+        "La política FIFO",
+        "El formato CSV"
+      ],
+      "answer": 0,
+      "explanation": "Los errores de permisos suelen resolverse revisando owner, group y permisos."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-94",
+      "unit": "UD2",
+      "topic": "UD2 · Hadoop, HDFS y computación distribuida",
+      "ra": "",
+      "q": "Si aparece No such file or directory, ¿qué es lo primero que deberías comprobar?",
+      "options": [
+        "Que la ruta exista y esté bien escrita",
+        "El número de CPU del clúster",
+        "El factor de replicación de todos los archivos",
+        "La versión de Parquet"
+      ],
+      "answer": 0,
+      "explanation": "Una ruta incorrecta o inexistente es la causa más directa de ese mensaje."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-95",
+      "unit": "UD2",
+      "topic": "UD2 · Hadoop, HDFS y computación distribuida",
+      "ra": "",
+      "q": "Si un nodo cae durante un job, ¿qué combinación ayuda a mantener el sistema funcionando?",
+      "options": [
+        "Replicación de datos y re-ejecución/reprogramación de tareas",
+        "Cambiar CSV por TXT",
+        "Desactivar YARN",
+        "Eliminar todos los snapshots"
+      ],
+      "answer": 0,
+      "explanation": "HDFS protege datos con réplicas y YARN/Hadoop puede reprogramar tareas."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-96",
+      "unit": "UD2",
+      "topic": "UD2 · Hadoop, HDFS y computación distribuida",
+      "ra": "",
+      "q": "¿Cuál describe mejor la diferencia entre HDFS y almacenamiento de objetos en nube?",
+      "options": [
+        "HDFS es un sistema de archivos distribuido para clústeres; el almacenamiento de objetos gestiona objetos en servicios como S3",
+        "Son exactamente la misma tecnología",
+        "HDFS solo funciona como base de datos relacional",
+        "El almacenamiento de objetos no admite grandes volúmenes"
+      ],
+      "answer": 0,
+      "explanation": "Ambos pueden manejar datos masivos, pero su modelo y arquitectura son distintos."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-97",
+      "unit": "UD2",
+      "topic": "UD2 · Hadoop, HDFS y computación distribuida",
+      "ra": "",
+      "q": "En la mini misión final, ¿qué demuestra que un archivo recuperado es idéntico al original?",
+      "options": [
+        "Que el checksum coincide antes y después",
+        "Que el nombre tenga la misma longitud",
+        "Que esté en la carpeta raw",
+        "Que el archivo sea CSV"
+      ],
+      "answer": 0,
+      "explanation": "El checksum permite verificar objetivamente que el contenido recuperado coincide."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-98",
+      "unit": "UD2",
+      "topic": "UD2 · Hadoop, HDFS y computación distribuida",
+      "ra": "",
+      "q": "¿Cuál es la secuencia correcta de la mini misión final?",
+      "options": [
+        "Crear estructura → subir datos → comprobar → checksum → snapshot → borrar → recuperar → verificar checksum",
+        "Borrar → subir → snapshot → crear estructura",
+        "Checksum → borrar → crear clúster → convertir a Parquet",
+        "Snapshot → eliminar HDFS → recuperar sin copia"
+      ],
+      "answer": 0,
+      "explanation": "La misión sigue un flujo de protección y recuperación controlado."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-99",
+      "unit": "UD3",
+      "topic": "UD3 · HDFS, MapReduce, YARN, Hive y automatización",
+      "ra": "",
+      "q": "¿Cuál es la función principal de HDFS?",
+      "options": [
+        "Gestionar CPU y RAM",
+        "Almacenar datos distribuidos y tolerantes a fallos",
+        "Ejecutar SQL",
+        "Orquestar workflows"
+      ],
+      "answer": 1,
+      "explanation": "HDFS es el sistema de ficheros distribuido de Hadoop: divide los ficheros en bloques y los replica."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-100",
+      "unit": "UD3",
+      "topic": "UD3 · HDFS, MapReduce, YARN, Hive y automatización",
+      "ra": "",
+      "q": "¿Qué ventaja aporta el procesamiento distribuido?",
+      "options": [
+        "Evita todo fallo de hardware",
+        "Reparte el trabajo entre varios nodos y permite escalar",
+        "Elimina el almacenamiento",
+        "Convierte todo a Parquet"
+      ],
+      "answer": 1,
+      "explanation": "Permite dividir una tarea entre nodos, aumentando capacidad y escalabilidad."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-101",
+      "unit": "UD3",
+      "topic": "UD3 · HDFS, MapReduce, YARN, Hive y automatización",
+      "ra": "",
+      "q": "¿Qué significa data locality?",
+      "options": [
+        "Mover siempre los datos",
+        "Procesar los datos lo más cerca posible de donde están almacenados",
+        "Guardar todo en un nodo",
+        "Ejecutar solo localmente"
+      ],
+      "answer": 1,
+      "explanation": "Hadoop intenta acercar el procesamiento a los datos para reducir tráfico de red."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-102",
+      "unit": "UD3",
+      "topic": "UD3 · HDFS, MapReduce, YARN, Hive y automatización",
+      "ra": "",
+      "q": "Con factor de replicación 3, un bloque...",
+      "options": [
+        "Se divide en 3",
+        "Tiene 3 copias en el clúster",
+        "Solo lo leen 3 usuarios",
+        "Ocupa 3 MB"
+      ],
+      "answer": 1,
+      "explanation": "Replicación 3 significa tres copias del bloque en distintos nodos."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-103",
+      "unit": "UD3",
+      "topic": "UD3 · HDFS, MapReduce, YARN, Hive y automatización",
+      "ra": "",
+      "q": "¿Qué aporta la replicación de HDFS?",
+      "options": [
+        "Ahorra siempre espacio",
+        "Tolerancia a fallos",
+        "Evita YARN",
+        "Elimina permisos"
+      ],
+      "answer": 1,
+      "explanation": "Si una copia falla, otra puede seguir sirviendo el dato."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-104",
+      "unit": "UD3",
+      "topic": "UD3 · HDFS, MapReduce, YARN, Hive y automatización",
+      "ra": "",
+      "q": "¿Qué es MapReduce?",
+      "options": [
+        "Un sistema de ficheros",
+        "Un modelo de procesamiento distribuido basado en Map y Reduce",
+        "Un gestor Linux",
+        "Una BD relacional"
+      ],
+      "answer": 1,
+      "explanation": "MapReduce procesa grandes volúmenes de datos de forma distribuida."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-105",
+      "unit": "UD3",
+      "topic": "UD3 · HDFS, MapReduce, YARN, Hive y automatización",
+      "ra": "",
+      "q": "¿Qué hace normalmente Map?",
+      "options": [
+        "Suma siempre",
+        "Transforma entradas y emite pares clave-valor",
+        "Asigna CPU",
+        "Crea tablas Hive"
+      ],
+      "answer": 1,
+      "explanation": "Map procesa datos de entrada y genera pares intermedios clave-valor."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-106",
+      "unit": "UD3",
+      "topic": "UD3 · HDFS, MapReduce, YARN, Hive y automatización",
+      "ra": "",
+      "q": "¿Qué ocurre en Shuffle & Sort?",
+      "options": [
+        "Se borran claves repetidas",
+        "Se agrupan y ordenan valores por clave antes de Reduce",
+        "Se copia el clúster",
+        "Se crean usuarios"
+      ],
+      "answer": 1,
+      "explanation": "Shuffle agrupa los pares por clave y los prepara para Reduce."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-107",
+      "unit": "UD3",
+      "topic": "UD3 · HDFS, MapReduce, YARN, Hive y automatización",
+      "ra": "",
+      "q": "WordCount emite ('big',1), ('big',1), ('data',1). ¿Qué llega a Reduce?",
+      "options": [
+        "big→[1,1], data→[1]",
+        "big→2, data→1 directamente",
+        "[big,data]→3",
+        "Un único fichero"
+      ],
+      "answer": 0,
+      "explanation": "Shuffle agrupa; Reduce realiza después la suma final."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-108",
+      "unit": "UD3",
+      "topic": "UD3 · HDFS, MapReduce, YARN, Hive y automatización",
+      "ra": "",
+      "q": "¿Qué hace Reduce?",
+      "options": [
+        "Agrega/procesa los valores agrupados por clave",
+        "Replica HDFS",
+        "Asigna containers",
+        "Convierte SQL en HQL"
+      ],
+      "answer": 0,
+      "explanation": "Reduce recibe una clave con sus valores y genera resultados finales."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-109",
+      "unit": "UD3",
+      "topic": "UD3 · HDFS, MapReduce, YARN, Hive y automatización",
+      "ra": "",
+      "q": "¿Combiner y Reducer son lo mismo?",
+      "options": [
+        "Sí",
+        "No: Combiner agrega parcialmente en local y Reducer produce el resultado final",
+        "Sí, solo en Hive",
+        "No: Reduce va antes que Map"
+      ],
+      "answer": 1,
+      "explanation": "El Combiner es una optimización local y opcional; Reduce forma parte del resultado final."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-110",
+      "unit": "UD3",
+      "topic": "UD3 · HDFS, MapReduce, YARN, Hive y automatización",
+      "ra": "",
+      "q": "¿Para qué sirve el Combiner?",
+      "options": [
+        "Aumentar tráfico",
+        "Reducir datos que viajan durante Shuffle",
+        "Crear Metastore",
+        "Gestionar permisos"
+      ],
+      "answer": 1,
+      "explanation": "Resume resultados de Map localmente y puede reducir tráfico de red."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-111",
+      "unit": "UD3",
+      "topic": "UD3 · HDFS, MapReduce, YARN, Hive y automatización",
+      "ra": "",
+      "q": "¿Por qué AVG no puede resolverse ingenuamente con un Combiner?",
+      "options": [
+        "Hadoop no divide",
+        "La media de medias parciales puede ser incorrecta",
+        "Reduce no admite números",
+        "AVG solo existe en SQL"
+      ],
+      "answer": 1,
+      "explanation": "Para una media correcta hay que conservar suma y número de elementos."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-112",
+      "unit": "UD3",
+      "topic": "UD3 · HDFS, MapReduce, YARN, Hive y automatización",
+      "ra": "",
+      "q": "¿Qué hace el Partitioner?",
+      "options": [
+        "Decide a qué Reducer va cada clave",
+        "Cuenta nodos",
+        "Crea índices",
+        "Asigna permisos"
+      ],
+      "answer": 0,
+      "explanation": "El Partitioner reparte las claves entre Reducers."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-113",
+      "unit": "UD3",
+      "topic": "UD3 · HDFS, MapReduce, YARN, Hive y automatización",
+      "ra": "",
+      "q": "¿Qué es data skew?",
+      "options": [
+        "Compresión",
+        "Distribución desequilibrada de claves que sobrecarga Reducers",
+        "Error de permisos",
+        "Scheduler"
+      ],
+      "answer": 1,
+      "explanation": "Una clave muy frecuente puede concentrar demasiado trabajo en un Reducer."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-114",
+      "unit": "UD3",
+      "topic": "UD3 · HDFS, MapReduce, YARN, Hive y automatización",
+      "ra": "",
+      "q": "¿Cómo se puede reducir el skew?",
+      "options": [
+        "Mejorando el particionado o usando salting",
+        "Eliminando Reducers",
+        "Desactivando HDFS",
+        "Usando solo TXT"
+      ],
+      "answer": 0,
+      "explanation": "Un particionado más adecuado o salting puede equilibrar la carga."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-115",
+      "unit": "UD3",
+      "topic": "UD3 · HDFS, MapReduce, YARN, Hive y automatización",
+      "ra": "",
+      "q": "¿Qué aporta la serialización?",
+      "options": [
+        "Almacenar/transmitir datos de forma eficiente",
+        "Impedir lectura",
+        "Solo renombrar archivos",
+        "Sustituir YARN"
+      ],
+      "answer": 0,
+      "explanation": "Convierte estructuras en bytes para almacenarlas o transmitirlas."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-116",
+      "unit": "UD3",
+      "topic": "UD3 · HDFS, MapReduce, YARN, Hive y automatización",
+      "ra": "",
+      "q": "¿Cuál es un tipo Writable de Hadoop?",
+      "options": [
+        "IntWritable",
+        "HTMLWritable",
+        "SQLWritable",
+        "DockerWritable"
+      ],
+      "answer": 0,
+      "explanation": "IntWritable, LongWritable, DoubleWritable, Text y BytesWritable son tipos habituales."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-117",
+      "unit": "UD3",
+      "topic": "UD3 · HDFS, MapReduce, YARN, Hive y automatización",
+      "ra": "",
+      "q": "¿Cuál es la función principal de YARN?",
+      "options": [
+        "Almacenar bloques",
+        "Gestionar recursos y ejecución de aplicaciones",
+        "Crear dashboards",
+        "Definir esquemas"
+      ],
+      "answer": 1,
+      "explanation": "YARN gestiona recursos del clúster y coordina aplicaciones."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-118",
+      "unit": "UD3",
+      "topic": "UD3 · HDFS, MapReduce, YARN, Hive y automatización",
+      "ra": "",
+      "q": "¿Quién gestiona globalmente los recursos?",
+      "options": [
+        "NameNode",
+        "ResourceManager",
+        "Reducer",
+        "Metastore"
+      ],
+      "answer": 1,
+      "explanation": "ResourceManager planifica y asigna recursos globalmente."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-119",
+      "unit": "UD3",
+      "topic": "UD3 · HDFS, MapReduce, YARN, Hive y automatización",
+      "ra": "",
+      "q": "¿Qué componente vive en cada nodo trabajador?",
+      "options": [
+        "NodeManager",
+        "Metastore",
+        "Driver Hive",
+        "Mapper"
+      ],
+      "answer": 0,
+      "explanation": "NodeManager controla recursos y containers del nodo."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-120",
+      "unit": "UD3",
+      "topic": "UD3 · HDFS, MapReduce, YARN, Hive y automatización",
+      "ra": "",
+      "q": "¿Qué hace ApplicationMaster?",
+      "options": [
+        "Coordina una aplicación concreta y negocia recursos",
+        "Guarda bloques",
+        "Es FIFO",
+        "Sustituye Metastore"
+      ],
+      "answer": 0,
+      "explanation": "Cada aplicación tiene un ApplicationMaster que coordina sus tareas."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-121",
+      "unit": "UD3",
+      "topic": "UD3 · HDFS, MapReduce, YARN, Hive y automatización",
+      "ra": "",
+      "q": "¿Qué es un container?",
+      "options": [
+        "Un ZIP",
+        "Una asignación de memoria/vCores para ejecutar una tarea",
+        "Una tabla Hive",
+        "Un bloque HDFS"
+      ],
+      "answer": 1,
+      "explanation": "Un container es el paquete de recursos concedido a una tarea."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-122",
+      "unit": "UD3",
+      "topic": "UD3 · HDFS, MapReduce, YARN, Hive y automatización",
+      "ra": "",
+      "q": "Orden correcto del flujo:",
+      "options": [
+        "Cliente→ResourceManager→ApplicationMaster→NodeManagers/containers",
+        "Reducer→Hive→Docker",
+        "NameNode→SQL→Kafka",
+        "Cliente→Metastore→DataNode"
+      ],
+      "answer": 0,
+      "explanation": "Ese es el flujo simplificado habitual de una aplicación YARN."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-123",
+      "unit": "UD3",
+      "topic": "UD3 · HDFS, MapReduce, YARN, Hive y automatización",
+      "ra": "",
+      "q": "¿Para qué sirve la interfaz web de YARN?",
+      "options": [
+        "Crear usuarios",
+        "Ver jobs, estados, progreso y recursos",
+        "Editar CSV",
+        "Sustituir HDFS"
+      ],
+      "answer": 1,
+      "explanation": "Permite monitorizar aplicaciones y diagnosticar problemas."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-124",
+      "unit": "UD3",
+      "topic": "UD3 · HDFS, MapReduce, YARN, Hive y automatización",
+      "ra": "",
+      "q": "¿Qué scheduler trabaja por orden de llegada?",
+      "options": [
+        "FIFO",
+        "Capacity",
+        "Fair",
+        "Parquet"
+      ],
+      "answer": 0,
+      "explanation": "FIFO = First In, First Out."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-125",
+      "unit": "UD3",
+      "topic": "UD3 · HDFS, MapReduce, YARN, Hive y automatización",
+      "ra": "",
+      "q": "Problema típico de FIFO:",
+      "options": [
+        "No ejecuta jobs",
+        "Un job grande puede retrasar a otros pequeños",
+        "Obliga a Hive",
+        "No usa CPU"
+      ],
+      "answer": 1,
+      "explanation": "El orden estricto puede provocar esperas largas."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-126",
+      "unit": "UD3",
+      "topic": "UD3 · HDFS, MapReduce, YARN, Hive y automatización",
+      "ra": "",
+      "q": "¿Qué caracteriza a Capacity Scheduler?",
+      "options": [
+        "Colas con capacidades/cuotas para grupos",
+        "Un solo usuario",
+        "Siempre 50/50",
+        "Solo WordCount"
+      ],
+      "answer": 0,
+      "explanation": "Permite compartir el clúster entre áreas mediante colas configurables."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-127",
+      "unit": "UD3",
+      "topic": "UD3 · HDFS, MapReduce, YARN, Hive y automatización",
+      "ra": "",
+      "q": "¿Qué busca Fair Scheduler?",
+      "options": [
+        "Monopolio",
+        "Reparto razonablemente equitativo a lo largo del tiempo",
+        "Eliminar containers",
+        "Solo Reduce"
+      ],
+      "answer": 1,
+      "explanation": "Busca que usuarios o trabajos reciban una parte justa de los recursos."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-128",
+      "unit": "UD3",
+      "topic": "UD3 · HDFS, MapReduce, YARN, Hive y automatización",
+      "ra": "",
+      "q": "¿Qué problema resuelve Hive?",
+      "options": [
+        "Consultar grandes datos con un lenguaje parecido a SQL",
+        "Gestionar red",
+        "Sustituir Docker",
+        "Editar código"
+      ],
+      "answer": 0,
+      "explanation": "Hive ofrece HiveQL sobre datos del ecosistema Hadoop."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-129",
+      "unit": "UD3",
+      "topic": "UD3 · HDFS, MapReduce, YARN, Hive y automatización",
+      "ra": "",
+      "q": "¿Qué guarda el Hive Metastore?",
+      "options": [
+        "Todos los datos físicos",
+        "Metadatos de bases, tablas, columnas, particiones, ubicaciones y formatos",
+        "Solo contraseñas",
+        "Containers"
+      ],
+      "answer": 1,
+      "explanation": "El Metastore describe los datos; no contiene necesariamente los datos físicos."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-130",
+      "unit": "UD3",
+      "topic": "UD3 · HDFS, MapReduce, YARN, Hive y automatización",
+      "ra": "",
+      "q": "HiveQL está principalmente orientado a...",
+      "options": [
+        "Analítica masiva, no OLTP de baja latencia",
+        "No admite SELECT",
+        "Solo Hadoop local",
+        "Lo mismo que OLTP"
+      ],
+      "answer": 0,
+      "explanation": "Hive está diseñado para análisis sobre grandes volúmenes."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-131",
+      "unit": "UD3",
+      "topic": "UD3 · HDFS, MapReduce, YARN, Hive y automatización",
+      "ra": "",
+      "q": "En una tabla EXTERNAL, DROP TABLE normalmente...",
+      "options": [
+        "Borra siempre los datos físicos",
+        "Elimina principalmente metadatos y mantiene los datos externos",
+        "Borra HDFS",
+        "Apaga YARN"
+      ],
+      "answer": 1,
+      "explanation": "Las tablas externas separan los metadatos Hive de los datos."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-132",
+      "unit": "UD3",
+      "topic": "UD3 · HDFS, MapReduce, YARN, Hive y automatización",
+      "ra": "",
+      "q": "¿Por qué Parquet es útil en analítica?",
+      "options": [
+        "Es columnar y comprimido",
+        "Es texto puro",
+        "No comprime",
+        "Solo guarda imágenes"
+      ],
+      "answer": 0,
+      "explanation": "Parquet reduce I/O al leer columnas necesarias."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-133",
+      "unit": "UD3",
+      "topic": "UD3 · HDFS, MapReduce, YARN, Hive y automatización",
+      "ra": "",
+      "q": "¿Qué formato es binario y orientado a esquema?",
+      "options": [
+        "Avro",
+        "TXT",
+        "BMP",
+        "INI"
+      ],
+      "answer": 0,
+      "explanation": "Avro es útil para integración y evolución de esquemas."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-134",
+      "unit": "UD3",
+      "topic": "UD3 · HDFS, MapReduce, YARN, Hive y automatización",
+      "ra": "",
+      "q": "¿Para qué sirve PARTITIONED BY?",
+      "options": [
+        "Dividir datos por valores y reducir datos leídos",
+        "Crear contraseñas",
+        "Sustituir GROUP BY",
+        "Eliminar Metastore"
+      ],
+      "answer": 0,
+      "explanation": "Particionar por fecha, país, etc. puede reducir mucho el I/O."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-135",
+      "unit": "UD3",
+      "topic": "UD3 · HDFS, MapReduce, YARN, Hive y automatización",
+      "ra": "",
+      "q": "¿Qué es bucketing?",
+      "options": [
+        "Dividir filas en un número fijo de buckets según una columna",
+        "Crear una copia por usuario",
+        "Ordenar por fecha",
+        "Convertir CSV a JSON"
+      ],
+      "answer": 0,
+      "explanation": "El bucketing reparte filas entre un número definido de ficheros."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-136",
+      "unit": "UD3",
+      "topic": "UD3 · HDFS, MapReduce, YARN, Hive y automatización",
+      "ra": "",
+      "q": "¿Qué instrucción agrupa filas para COUNT/SUM/AVG?",
+      "options": [
+        "GROUP BY",
+        "LIMIT",
+        "DESCRIBE",
+        "DROP"
+      ],
+      "answer": 0,
+      "explanation": "GROUP BY crea grupos para aplicar funciones de agregación."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-137",
+      "unit": "UD3",
+      "topic": "UD3 · HDFS, MapReduce, YARN, Hive y automatización",
+      "ra": "",
+      "q": "¿Qué operación combina datos relacionados de dos tablas?",
+      "options": [
+        "JOIN",
+        "LIMIT",
+        "USE",
+        "SHOW"
+      ],
+      "answer": 0,
+      "explanation": "JOIN combina filas según una condición común."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-138",
+      "unit": "UD3",
+      "topic": "UD3 · HDFS, MapReduce, YARN, Hive y automatización",
+      "ra": "",
+      "q": "¿Por qué evitar SELECT * puede mejorar una consulta?",
+      "options": [
+        "Reduce columnas y datos innecesarios",
+        "SELECT * borra la tabla",
+        "Obliga MapReduce",
+        "Solo funciona con CSV"
+      ],
+      "answer": 0,
+      "explanation": "Leer solo lo necesario reduce I/O, especialmente con formatos columnares."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-139",
+      "unit": "UD3",
+      "topic": "UD3 · HDFS, MapReduce, YARN, Hive y automatización",
+      "ra": "",
+      "q": "¿Qué significa CBO?",
+      "options": [
+        "Cost-Based Optimizer",
+        "Cluster Backup Operator",
+        "Column Binary Output",
+        "Capacity Based Order"
+      ],
+      "answer": 0,
+      "explanation": "CBO es el optimizador basado en costes."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-140",
+      "unit": "UD3",
+      "topic": "UD3 · HDFS, MapReduce, YARN, Hive y automatización",
+      "ra": "",
+      "q": "¿Para qué usa el CBO las estadísticas?",
+      "options": [
+        "Elegir un plan de ejecución más eficiente",
+        "Cambiar contraseñas",
+        "Replicar bloques",
+        "Crear usuarios"
+      ],
+      "answer": 0,
+      "explanation": "Usa tamaños, cardinalidades y distribución para estimar estrategias."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-141",
+      "unit": "UD3",
+      "topic": "UD3 · HDFS, MapReduce, YARN, Hive y automatización",
+      "ra": "",
+      "q": "En CBO, 'coste' significa...",
+      "options": [
+        "Dinero",
+        "Estimación de I/O, CPU, memoria, movimiento de datos, cardinalidades, etc.",
+        "Licencias",
+        "Precio del servidor"
+      ],
+      "answer": 1,
+      "explanation": "Es un coste técnico estimado, no económico."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-142",
+      "unit": "UD3",
+      "topic": "UD3 · HDFS, MapReduce, YARN, Hive y automatización",
+      "ra": "",
+      "q": "¿Qué comando recopila estadísticas?",
+      "options": [
+        "ANALYZE TABLE ventas COMPUTE STATISTICS;",
+        "DELETE STATISTICS ventas;",
+        "HDFS STATS ventas;",
+        "YARN ANALYZE ventas;"
+      ],
+      "answer": 0,
+      "explanation": "ANALYZE TABLE ... COMPUTE STATISTICS ayuda al CBO."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-143",
+      "unit": "UD3",
+      "topic": "UD3 · HDFS, MapReduce, YARN, Hive y automatización",
+      "ra": "",
+      "q": "¿Qué es evolución de esquema?",
+      "options": [
+        "Modificar la estructura de datos intentando conservar compatibilidad",
+        "Duplicar HDFS",
+        "Borrar columnas",
+        "Convertir jobs en schedulers"
+      ],
+      "answer": 0,
+      "explanation": "Incluye cambios como añadir columnas o adaptar tipos."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-144",
+      "unit": "UD3",
+      "topic": "UD3 · HDFS, MapReduce, YARN, Hive y automatización",
+      "ra": "",
+      "q": "En chmod 755, el propietario tiene...",
+      "options": [
+        "rwx",
+        "r-x",
+        "rw-",
+        "r--"
+      ],
+      "answer": 0,
+      "explanation": "7=4+2+1=rwx."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-145",
+      "unit": "UD3",
+      "topic": "UD3 · HDFS, MapReduce, YARN, Hive y automatización",
+      "ra": "",
+      "q": "En chmod 755, grupo y otros tienen...",
+      "options": [
+        "rwx/rwx",
+        "r-x/r-x",
+        "rw-/rw-",
+        "r--/r--"
+      ],
+      "answer": 1,
+      "explanation": "5=4+1=r-x."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-146",
+      "unit": "UD3",
+      "topic": "UD3 · HDFS, MapReduce, YARN, Hive y automatización",
+      "ra": "",
+      "q": "¿Qué representa 6 en octal?",
+      "options": [
+        "rwx",
+        "rw-",
+        "r-x",
+        "--x"
+      ],
+      "answer": 1,
+      "explanation": "6=4+2=rw-."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-147",
+      "unit": "UD3",
+      "topic": "UD3 · HDFS, MapReduce, YARN, Hive y automatización",
+      "ra": "",
+      "q": "En un directorio, x significa...",
+      "options": [
+        "Comprimir",
+        "Poder atravesarlo/acceder a él",
+        "Borrarlo siempre",
+        "Ejecutar todos sus archivos"
+      ],
+      "answer": 1,
+      "explanation": "x permite atravesar el directorio."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-148",
+      "unit": "UD3",
+      "topic": "UD3 · HDFS, MapReduce, YARN, Hive y automatización",
+      "ra": "",
+      "q": "¿Qué era Apache Oozie?",
+      "options": [
+        "Orquestador de workflows/jobs Hadoop",
+        "Sistema de ficheros",
+        "Scheduler YARN",
+        "BD gráfica"
+      ],
+      "answer": 0,
+      "explanation": "Oozie coordinaba flujos Hadoop y hoy se considera legacy."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-149",
+      "unit": "UD3",
+      "topic": "UD3 · HDFS, MapReduce, YARN, Hive y automatización",
+      "ra": "",
+      "q": "¿Qué alternativa moderna encaja como orquestador de pipelines?",
+      "options": [
+        "Apache Airflow",
+        "Citrix Virtual Apps",
+        "VLC",
+        "GIMP"
+      ],
+      "answer": 0,
+      "explanation": "Airflow orquesta workflows/DAGs de datos."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-150",
+      "unit": "UD3",
+      "topic": "UD3 · HDFS, MapReduce, YARN, Hive y automatización",
+      "ra": "",
+      "q": "NiFi se asocia especialmente con...",
+      "options": [
+        "Flujos e ingestión de datos",
+        "Escritorios virtuales",
+        "Diseño gráfico",
+        "FIFO"
+      ],
+      "answer": 0,
+      "explanation": "NiFi gestiona movimiento e ingestión de datos."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-151",
+      "unit": "UD3",
+      "topic": "UD3 · HDFS, MapReduce, YARN, Hive y automatización",
+      "ra": "",
+      "q": "¿Citrix es alternativa directa a Oozie?",
+      "options": [
+        "Sí",
+        "No; Citrix se orienta a virtualización/apps/infraestructura",
+        "Sí, sustituye HDFS",
+        "Solo con WordCount"
+      ],
+      "answer": 1,
+      "explanation": "Citrix puede automatizar infraestructura, pero no es un orquestador de pipelines equivalente."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-152",
+      "unit": "UD3",
+      "topic": "UD3 · HDFS, MapReduce, YARN, Hive y automatización",
+      "ra": "",
+      "q": "¿Qué hace docker compose up -d?",
+      "options": [
+        "Levanta servicios en segundo plano",
+        "Borra imágenes",
+        "Ejecuta Hive",
+        "Cambia permisos"
+      ],
+      "answer": 0,
+      "explanation": "-d inicia los servicios en modo detached."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-153",
+      "unit": "UD3",
+      "topic": "UD3 · HDFS, MapReduce, YARN, Hive y automatización",
+      "ra": "",
+      "q": "¿Qué hace docker ps?",
+      "options": [
+        "Lista contenedores en ejecución",
+        "Lista tablas",
+        "Cambia permisos",
+        "Lanza Reduce"
+      ],
+      "answer": 0,
+      "explanation": "Sirve para comprobar contenedores activos."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-154",
+      "unit": "UD3",
+      "topic": "UD3 · HDFS, MapReduce, YARN, Hive y automatización",
+      "ra": "",
+      "q": "¿Qué hace hdfs dfs -mkdir -p /datos?",
+      "options": [
+        "Crea /datos en HDFS",
+        "Crea BD Hive",
+        "Borra /datos",
+        "Descarga Internet"
+      ],
+      "answer": 0,
+      "explanation": "mkdir -p crea el directorio y sus padres si hiciera falta."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-155",
+      "unit": "UD3",
+      "topic": "UD3 · HDFS, MapReduce, YARN, Hive y automatización",
+      "ra": "",
+      "q": "¿Qué hace hdfs dfs -put ventas.csv /datos/?",
+      "options": [
+        "Sube ventas.csv a HDFS",
+        "Descarga el fichero",
+        "Lo convierte a Parquet",
+        "Ejecuta YARN"
+      ],
+      "answer": 0,
+      "explanation": "-put copia desde local a HDFS."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-156",
+      "unit": "UD3",
+      "topic": "UD3 · HDFS, MapReduce, YARN, Hive y automatización",
+      "ra": "",
+      "q": "¿Qué hace yarn application -list?",
+      "options": [
+        "Lista aplicaciones YARN",
+        "Lista usuarios",
+        "Lista tablas Hive",
+        "Muestra permisos"
+      ],
+      "answer": 0,
+      "explanation": "Muestra aplicaciones gestionadas por YARN."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-157",
+      "unit": "UD3",
+      "topic": "UD3 · HDFS, MapReduce, YARN, Hive y automatización",
+      "ra": "",
+      "q": "En hadoop jar hadoop-examples.jar wordcount /datos/ /salida_wc, 'wordcount' es...",
+      "options": [
+        "El programa/clase de conteo de palabras",
+        "La salida",
+        "El scheduler",
+        "Un permiso"
+      ],
+      "answer": 0,
+      "explanation": "Selecciona el ejemplo MapReduce WordCount."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-158",
+      "unit": "UD3",
+      "topic": "UD3 · HDFS, MapReduce, YARN, Hive y automatización",
+      "ra": "",
+      "q": "En ese comando, /datos/ es...",
+      "options": [
+        "La entrada en HDFS",
+        "El JAR",
+        "ResourceManager",
+        "Número de reducers"
+      ],
+      "answer": 0,
+      "explanation": "Es el directorio de entrada que leerá el job."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-159",
+      "unit": "UD3",
+      "topic": "UD3 · HDFS, MapReduce, YARN, Hive y automatización",
+      "ra": "",
+      "q": "En ese comando, /salida_wc es...",
+      "options": [
+        "El directorio de salida HDFS",
+        "La tabla de entrada",
+        "La ruta Docker",
+        "El nodo"
+      ],
+      "answer": 0,
+      "explanation": "Ahí se escriben los resultados."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-160",
+      "unit": "UD3",
+      "topic": "UD3 · HDFS, MapReduce, YARN, Hive y automatización",
+      "ra": "",
+      "q": "Si /salida_wc ya existe, normalmente...",
+      "options": [
+        "Se sobrescribe siempre",
+        "El job puede fallar para evitar sobrescribir",
+        "YARN elimina HDFS",
+        "Se cambia automáticamente"
+      ],
+      "answer": 1,
+      "explanation": "MapReduce suele exigir una ruta de salida inexistente."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-161",
+      "unit": "UD3",
+      "topic": "UD3 · HDFS, MapReduce, YARN, Hive y automatización",
+      "ra": "",
+      "q": "¿Cómo ver el resultado típico de WordCount?",
+      "options": [
+        "hdfs dfs -cat /salida_wc/part-r-00000",
+        "docker ps /salida_wc",
+        "hive -drop /salida_wc",
+        "chmod 755 wordcount"
+      ],
+      "answer": 0,
+      "explanation": "-cat muestra el contenido de un fichero HDFS."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-162",
+      "unit": "UD3",
+      "topic": "UD3 · HDFS, MapReduce, YARN, Hive y automatización",
+      "ra": "",
+      "q": "¿Qué indica normalmente _SUCCESS?",
+      "options": [
+        "Job finalizado correctamente",
+        "Fallo NameNode",
+        "Sin datos",
+        "Hive borró tabla"
+      ],
+      "answer": 0,
+      "explanation": "Es un marcador de finalización correcta."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-163",
+      "unit": "UD3",
+      "topic": "UD3 · HDFS, MapReduce, YARN, Hive y automatización",
+      "ra": "",
+      "q": "¿Para qué sirven los logs cuando falla un job?",
+      "options": [
+        "Diagnosticar errores y causas",
+        "Cambiar colores",
+        "Borrar Metastore",
+        "Calcular permisos"
+      ],
+      "answer": 0,
+      "explanation": "Los logs ayudan a localizar fallos de código, recursos, rutas o permisos."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-164",
+      "unit": "UD3",
+      "topic": "UD3 · HDFS, MapReduce, YARN, Hive y automatización",
+      "ra": "",
+      "q": "¿Qué puede mejorar una consulta Hive lenta?",
+      "options": [
+        "Particionado, Parquet/ORC, estadísticas y revisar joins",
+        "SELECT * siempre",
+        "Eliminar Metastore",
+        "Desactivar YARN"
+      ],
+      "answer": 0,
+      "explanation": "Estas técnicas reducen I/O y ayudan al planificador."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-165",
+      "unit": "UD3",
+      "topic": "UD3 · HDFS, MapReduce, YARN, Hive y automatización",
+      "ra": "",
+      "q": "Relación correcta:",
+      "options": [
+        "HDFS almacena, MapReduce procesa, YARN gestiona recursos, Hive consulta",
+        "Todos hacen lo mismo",
+        "Hive almacena y YARN consulta",
+        "Solo Hive pertenece a Hadoop"
+      ],
+      "answer": 0,
+      "explanation": "Cada componente resuelve una capa diferente."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-166",
+      "unit": "UD3",
+      "topic": "UD3 · HDFS, MapReduce, YARN, Hive y automatización",
+      "ra": "",
+      "q": "Pipeline coherente de la UD3:",
+      "options": [
+        "Datos→HDFS→MapReduce/YARN→Hive→resultados",
+        "Hive→teclado→HDFS→imagen",
+        "YARN→contraseña→CSV",
+        "Reducer→NameNode→Map"
+      ],
+      "answer": 0,
+      "explanation": "La unidad integra almacenamiento, procesamiento, recursos y análisis."
+    },
+    {
+      "id": "big-data-aplicado-t1-q-167",
+      "unit": "UD3",
+      "topic": "UD3 · HDFS, MapReduce, YARN, Hive y automatización",
+      "ra": "",
+      "q": "¿Qué demuestra mejor Big Data aplicado?",
+      "options": [
+        "Elegir y justificar herramientas según el problema",
+        "Usar siempre MapReduce",
+        "Usar siempre FIFO",
+        "Convertir todo a TXT"
+      ],
+      "answer": 0,
+      "explanation": "La competencia real es seleccionar la tecnología adecuada al caso."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "big-data-aplicado-t1-fc-1",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es Big Data?",
+      "a": "Es el tratamiento de grandes cantidades de datos, variados y generados rápidamente, para obtener información útil y generar valor."
+    },
+    {
+      "id": "big-data-aplicado-t1-fc-2",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Cuáles son las 5V del Big Data?",
+      "a": "Volumen, velocidad, variedad, veracidad y valor. Describen cantidad, rapidez, diversidad, calidad y utilidad de los datos."
+    },
+    {
+      "id": "big-data-aplicado-t1-fc-3",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué diferencia hay entre datos estructurados y no estructurados?",
+      "a": "Los estructurados siguen un formato fijo, como una tabla; los no estructurados no tienen una estructura rígida, como imágenes o textos libres."
+    },
+    {
+      "id": "big-data-aplicado-t1-fc-4",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué son los datos semiestructurados?",
+      "a": "Son datos con cierta organización pero sin una estructura tabular rígida. Ejemplos habituales son JSON, XML y algunos logs."
+    },
+    {
+      "id": "big-data-aplicado-t1-fc-5",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es una fuente de datos?",
+      "a": "Es el origen desde el que obtenemos información, como una API, una aplicación, sensores, logs, formularios o transacciones."
+    },
+    {
+      "id": "big-data-aplicado-t1-fc-6",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué diferencia existe entre datos internos y externos?",
+      "a": "Los internos se generan dentro de la organización; los externos proceden de otras fuentes, como APIs, redes sociales u open data."
+    },
+    {
+      "id": "big-data-aplicado-t1-fc-7",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es un pipeline de datos?",
+      "a": "Es el conjunto de pasos que permiten captar, almacenar, procesar, analizar y utilizar los datos."
+    },
+    {
+      "id": "big-data-aplicado-t1-fc-8",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué significa ingestión de datos?",
+      "a": "Es el proceso de capturar datos desde diferentes fuentes e introducirlos en un sistema donde puedan almacenarse y procesarse."
+    },
+    {
+      "id": "big-data-aplicado-t1-fc-9",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué diferencia hay entre ingestión batch y en tiempo real?",
+      "a": "Batch procesa datos agrupados en lotes; la ingestión en tiempo real procesa los datos prácticamente según van llegando."
+    },
+    {
+      "id": "big-data-aplicado-t1-fc-10",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es un archivo CSV?",
+      "a": "Es un archivo de texto que representa datos en filas y columnas separados normalmente por comas o punto y coma."
+    },
+    {
+      "id": "big-data-aplicado-t1-fc-11",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Para qué se utiliza habitualmente JSON?",
+      "a": "Se utiliza para representar datos estructurados o jerárquicos y es muy habitual en APIs, aplicaciones web y eventos."
+    },
+    {
+      "id": "big-data-aplicado-t1-fc-12",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Por qué Parquet resulta adecuado para Big Data?",
+      "a": "Porque utiliza almacenamiento columnar, comprime bien los datos y permite leer únicamente las columnas necesarias."
+    },
+    {
+      "id": "big-data-aplicado-t1-fc-13",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué característica importante tiene Avro?",
+      "a": "Es un formato de serialización que incluye un esquema, permitiendo representar datos de forma compacta y evolucionar su estructura."
+    },
+    {
+      "id": "big-data-aplicado-t1-fc-14",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué significa ETL?",
+      "a": "Extraer, Transformar y Cargar. Los datos se transforman antes de introducirse definitivamente en el sistema de destino."
+    },
+    {
+      "id": "big-data-aplicado-t1-fc-15",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué diferencia principal existe entre ETL y ELT?",
+      "a": "En ETL se transforma antes de cargar; en ELT se carga primero y se transforma después dentro del sistema de destino."
+    },
+    {
+      "id": "big-data-aplicado-t1-fc-16",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es un Data Lake?",
+      "a": "Es un repositorio capaz de almacenar grandes cantidades de datos de distintos tipos, incluso en su formato original."
+    },
+    {
+      "id": "big-data-aplicado-t1-fc-17",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Cuál es una diferencia fundamental entre Data Lake y Data Warehouse?",
+      "a": "El Data Lake admite datos variados y en bruto; el Data Warehouse contiene normalmente datos más estructurados, limpios y preparados."
+    },
+    {
+      "id": "big-data-aplicado-t1-fc-18",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es un Lakehouse?",
+      "a": "Es una arquitectura que intenta combinar la flexibilidad del Data Lake con la organización y capacidad analítica del Data Warehouse."
+    },
+    {
+      "id": "big-data-aplicado-t1-fc-19",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué suele almacenarse en la zona RAW de un Data Lake?",
+      "a": "Los datos tal y como llegan desde su fuente, antes de realizar transformaciones importantes sobre ellos."
+    },
+    {
+      "id": "big-data-aplicado-t1-fc-20",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué diferencia hay entre las zonas RAW y REFINED?",
+      "a": "RAW contiene datos crudos; REFINED contiene datos ya transformados y preparados para facilitar su análisis."
+    },
+    {
+      "id": "big-data-aplicado-t1-fc-21",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es el particionado de datos?",
+      "a": "Consiste en dividir los datos según criterios como fecha, país o categoría para facilitar su organización y acelerar las consultas."
+    },
+    {
+      "id": "big-data-aplicado-t1-fc-22",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué son los metadatos?",
+      "a": "Son información que describe otros datos, por ejemplo su formato, origen, propietario, fecha de actualización o significado."
+    },
+    {
+      "id": "big-data-aplicado-t1-fc-23",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Por qué son importantes los catálogos de datos?",
+      "a": "Permiten saber qué datos existen, dónde están y qué significan, facilitando su búsqueda, gestión y reutilización."
+    },
+    {
+      "id": "big-data-aplicado-t1-fc-24",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué significa que un almacenamiento sea distribuido?",
+      "a": "Significa que los datos se reparten entre varios nodos o máquinas en lugar de almacenarse únicamente en un servidor."
+    },
+    {
+      "id": "big-data-aplicado-t1-fc-25",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Para qué sirve la replicación de datos?",
+      "a": "Mantiene varias copias de los datos en distintos nodos para mejorar la disponibilidad y permitir recuperarse ante fallos."
+    },
+    {
+      "id": "big-data-aplicado-t1-fc-26",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es HDFS?",
+      "a": "Hadoop Distributed File System es un sistema de archivos distribuido diseñado para almacenar grandes volúmenes de datos entre varios nodos."
+    },
+    {
+      "id": "big-data-aplicado-t1-fc-27",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Cómo almacena HDFS los archivos?",
+      "a": "Divide los archivos en bloques que se distribuyen entre diferentes nodos del clúster y pueden mantenerse replicados."
+    },
+    {
+      "id": "big-data-aplicado-t1-fc-28",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué diferencia existe entre una arquitectura batch y una arquitectura streaming?",
+      "a": "Batch procesa grandes lotes de datos de forma diferida; streaming procesa continuamente datos recientes con baja latencia."
+    },
+    {
+      "id": "big-data-aplicado-t1-fc-29",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué combina una arquitectura Lambda?",
+      "a": "Combina una capa batch para datos históricos y una capa de streaming para datos recientes, ofreciendo después los resultados."
+    },
+    {
+      "id": "big-data-aplicado-t1-fc-30",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué ventaja principal aporta el cloud a una solución Big Data?",
+      "a": "Permite disponer de almacenamiento y procesamiento escalables y elásticos, aumentando o reduciendo recursos según las necesidades."
+    },
+    {
+      "id": "big-data-aplicado-t1-fc-1-2",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "RA2",
+      "q": "¿Qué es un clúster y qué ventaja aporta frente a trabajar con una única máquina?",
+      "a": "Es un conjunto de máquinas conectadas que trabajan de forma coordinada. Permite repartir almacenamiento y procesamiento, escalar y tolerar mejor los fallos."
+    },
+    {
+      "id": "big-data-aplicado-t1-fc-2-2",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "RA2",
+      "q": "¿Cuál es la diferencia entre escalado vertical y escalado horizontal?",
+      "a": "El escalado vertical mejora una máquina añadiendo más CPU, RAM o disco; el horizontal aumenta la capacidad añadiendo nuevos nodos al clúster."
+    },
+    {
+      "id": "big-data-aplicado-t1-fc-3-2",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "RA2",
+      "q": "¿Por qué el escalado horizontal es especialmente importante en Big Data?",
+      "a": "Porque permite aumentar progresivamente la capacidad de almacenamiento y procesamiento añadiendo máquinas, sin depender de un único servidor muy potente."
+    },
+    {
+      "id": "big-data-aplicado-t1-fc-4-2",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "RA2",
+      "q": "¿Qué significa que un sistema distribuido sea tolerante a fallos?",
+      "a": "Significa que puede continuar funcionando aunque falle alguno de sus nodos o tareas, utilizando redundancia, replicación y reejecución."
+    },
+    {
+      "id": "big-data-aplicado-t1-fc-5-2",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "RA2",
+      "q": "¿Qué es Hadoop y qué problema principal pretende resolver?",
+      "a": "Hadoop es un ecosistema para almacenar y procesar grandes volúmenes de datos de forma distribuida utilizando un clúster de máquinas."
+    },
+    {
+      "id": "big-data-aplicado-t1-fc-6-2",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "RA2",
+      "q": "¿Cuáles son las funciones principales de HDFS y YARN dentro de Hadoop?",
+      "a": "HDFS se encarga del almacenamiento distribuido de los datos; YARN administra los recursos del clúster y coordina la ejecución de aplicaciones."
+    },
+    {
+      "id": "big-data-aplicado-t1-fc-7-2",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "RA2",
+      "q": "¿Qué es HDFS?",
+      "a": "HDFS es el sistema de archivos distribuido de Hadoop, diseñado para almacenar archivos grandes repartidos entre varios nodos del clúster."
+    },
+    {
+      "id": "big-data-aplicado-t1-fc-8-2",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "RA2",
+      "q": "¿Por qué HDFS divide los archivos en bloques?",
+      "a": "Para poder distribuir un archivo entre varios nodos y facilitar tanto su almacenamiento como su procesamiento paralelo."
+    },
+    {
+      "id": "big-data-aplicado-t1-fc-9-2",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "RA2",
+      "q": "¿Por qué HDFS utiliza normalmente bloques de gran tamaño?",
+      "a": "Porque reduce la cantidad de metadatos que debe gestionar el NameNode y mejora el rendimiento al trabajar con archivos grandes."
+    },
+    {
+      "id": "big-data-aplicado-t1-fc-10-2",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "RA2",
+      "q": "¿Qué es el factor de replicación de HDFS?",
+      "a": "Es el número de copias que HDFS mantiene de cada bloque. Permite que los datos sigan disponibles aunque falle algún nodo."
+    },
+    {
+      "id": "big-data-aplicado-t1-fc-11-2",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "RA2",
+      "q": "¿Qué ventaja y qué inconveniente tiene aumentar el factor de replicación?",
+      "a": "Aumenta la disponibilidad y tolerancia a fallos, pero también incrementa el espacio de almacenamiento consumido."
+    },
+    {
+      "id": "big-data-aplicado-t1-fc-12-2",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "RA2",
+      "q": "¿Cuál es la función principal del NameNode?",
+      "a": "Gestiona los metadatos de HDFS: estructura de directorios, permisos, bloques de cada archivo y DataNodes donde están almacenados."
+    },
+    {
+      "id": "big-data-aplicado-t1-fc-13-2",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "RA2",
+      "q": "¿Cuál es la función de un DataNode?",
+      "a": "Almacena físicamente los bloques de datos y atiende las operaciones de lectura y escritura solicitadas por los clientes."
+    },
+    {
+      "id": "big-data-aplicado-t1-fc-14-2",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "RA2",
+      "q": "¿El NameNode almacena normalmente los bloques de los archivos?",
+      "a": "No. El NameNode gestiona los metadatos y conoce dónde están los bloques; los bloques se almacenan en los DataNodes."
+    },
+    {
+      "id": "big-data-aplicado-t1-fc-15-2",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "RA2",
+      "q": "¿Para qué sirven los heartbeats de los DataNodes?",
+      "a": "Son mensajes periódicos que indican al NameNode que un DataNode sigue activo. Si dejan de llegar, el nodo puede considerarse caído."
+    },
+    {
+      "id": "big-data-aplicado-t1-fc-16-2",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "RA2",
+      "q": "¿Qué información proporciona un block report?",
+      "a": "Informa al NameNode de los bloques que almacena un DataNode, permitiendo mantener actualizado el mapa de distribución de datos."
+    },
+    {
+      "id": "big-data-aplicado-t1-fc-17-2",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "RA2",
+      "q": "¿Qué es el rack awareness y por qué mejora la tolerancia a fallos?",
+      "a": "Es la distribución de réplicas teniendo en cuenta los racks físicos. Evita que todas las copias desaparezcan si falla un rack completo."
+    },
+    {
+      "id": "big-data-aplicado-t1-fc-18-2",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "RA2",
+      "q": "¿Qué ocurre normalmente en HDFS si falla un DataNode que contiene bloques de un archivo?",
+      "a": "Las demás réplicas mantienen los datos disponibles y HDFS puede crear nuevas copias para recuperar el factor de replicación previsto."
+    },
+    {
+      "id": "big-data-aplicado-t1-fc-19-2",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "RA2",
+      "q": "¿Qué es el Safe Mode de HDFS?",
+      "a": "Es un estado protegido, normalmente de solo lectura, usado especialmente al arrancar mientras HDFS comprueba el estado y replicación de sus bloques."
+    },
+    {
+      "id": "big-data-aplicado-t1-fc-20-2",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "RA2",
+      "q": "¿Por qué HDFS no es la mejor opción para almacenar millones de archivos muy pequeños?",
+      "a": "Porque cada archivo y bloque genera metadatos que debe mantener el NameNode, aumentando mucho la sobrecarga de gestión."
+    },
+    {
+      "id": "big-data-aplicado-t1-fc-21-2",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "RA2",
+      "q": "¿Para qué sirve YARN dentro de un clúster Hadoop?",
+      "a": "Para gestionar recursos como CPU y memoria y repartirlos entre las diferentes aplicaciones y trabajos que se ejecutan en el clúster."
+    },
+    {
+      "id": "big-data-aplicado-t1-fc-22-2",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "RA2",
+      "q": "¿Qué diferencia existe entre ResourceManager y NodeManager?",
+      "a": "ResourceManager gestiona globalmente los recursos del clúster; NodeManager controla los recursos y contenedores de cada nodo concreto."
+    },
+    {
+      "id": "big-data-aplicado-t1-fc-23-2",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "RA2",
+      "q": "¿Qué función desempeña el ApplicationMaster en YARN?",
+      "a": "Coordina una aplicación concreta, solicita recursos al ResourceManager y supervisa las tareas que se ejecutan en los nodos."
+    },
+    {
+      "id": "big-data-aplicado-t1-fc-24-2",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "RA2",
+      "q": "¿Qué es un contenedor de YARN?",
+      "a": "Es una asignación de recursos, como CPU y memoria, dentro de la cual se ejecuta una tarea de una aplicación."
+    },
+    {
+      "id": "big-data-aplicado-t1-fc-25-2",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "RA2",
+      "q": "¿Qué es MapReduce y para qué tipo de procesamiento resulta adecuado?",
+      "a": "Es un modelo de procesamiento distribuido que divide el trabajo entre muchos nodos. Resulta especialmente adecuado para grandes procesos por lotes."
+    },
+    {
+      "id": "big-data-aplicado-t1-fc-26-2",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "RA2",
+      "q": "¿Cuáles son las tres fases fundamentales de MapReduce?",
+      "a": "Map procesa y genera pares clave-valor; Shuffle/Sort agrupa por clave; Reduce combina o agrega los valores para producir el resultado."
+    },
+    {
+      "id": "big-data-aplicado-t1-fc-27-2",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "RA2",
+      "q": "¿Qué significa localidad de los datos en un sistema distribuido?",
+      "a": "Significa intentar ejecutar el procesamiento cerca del nodo donde están almacenados los datos, reduciendo tráfico de red y mejorando el rendimiento."
+    },
+    {
+      "id": "big-data-aplicado-t1-fc-28-2",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "RA3",
+      "q": "¿Qué es un checksum y por qué es importante para la integridad de los datos?",
+      "a": "Es una huella calculada a partir del contenido. Permite detectar corrupción o cambios y comprobar que los datos recuperados son correctos."
+    },
+    {
+      "id": "big-data-aplicado-t1-fc-29-2",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "RA3",
+      "q": "¿Qué diferencia existe entre replicación, snapshot y backup?",
+      "a": "La replicación protege frente a fallos de nodos; un snapshot conserva un estado anterior; un backup mantiene una copia independiente para recuperación."
+    },
+    {
+      "id": "big-data-aplicado-t1-fc-30-2",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "RA4",
+      "q": "¿Qué aspectos básicos debería monitorizar un profesional en un clúster Hadoop?",
+      "a": "CPU, memoria, disco, red, nodos activos/caídos, capacidad de HDFS, replicación y estado o duración de los jobs."
+    },
+    {
+      "id": "big-data-aplicado-t1-fc-1-3",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué función cumple HDFS dentro de una solución Big Data?",
+      "a": "Almacena grandes volúmenes de datos de forma distribuida, dividiendo los ficheros en bloques que se reparten entre distintos nodos."
+    },
+    {
+      "id": "big-data-aplicado-t1-fc-2-3",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué significa ingerir datos en una plataforma Big Data?",
+      "a": "Es introducir datos procedentes de una o varias fuentes en el sistema para almacenarlos y procesarlos posteriormente."
+    },
+    {
+      "id": "big-data-aplicado-t1-fc-3-3",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Por qué es importante elegir correctamente el formato de almacenamiento?",
+      "a": "Porque afecta al espacio ocupado, velocidad de lectura, procesamiento y tipo de análisis que podremos realizar."
+    },
+    {
+      "id": "big-data-aplicado-t1-fc-4-3",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué diferencia básica existe entre CSV y Parquet?",
+      "a": "CSV almacena texto por filas y es sencillo; Parquet es columnar, comprimido y más eficiente para consultas analíticas."
+    },
+    {
+      "id": "big-data-aplicado-t1-fc-5-3",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Para qué resulta especialmente útil Avro?",
+      "a": "Para almacenar o intercambiar datos binarios con esquema, facilitando la evolución de la estructura de los datos."
+    },
+    {
+      "id": "big-data-aplicado-t1-fc-6-3",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es un pipeline de datos?",
+      "a": "Es el conjunto ordenado de etapas por las que pasan los datos: ingestión, almacenamiento, procesamiento, análisis y presentación."
+    },
+    {
+      "id": "big-data-aplicado-t1-fc-7-3",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué problema resuelve MapReduce?",
+      "a": "Permite procesar grandes cantidades de datos distribuyendo el trabajo entre varios nodos y combinando después sus resultados."
+    },
+    {
+      "id": "big-data-aplicado-t1-fc-8-3",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué hace la fase Map de MapReduce?",
+      "a": "Lee y transforma los datos de entrada, generando normalmente pares intermedios de tipo clave–valor."
+    },
+    {
+      "id": "big-data-aplicado-t1-fc-9-3",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué ocurre durante Shuffle & Sort?",
+      "a": "Hadoop agrupa y ordena los resultados de Map por clave para que los valores de una misma clave lleguen juntos al Reducer."
+    },
+    {
+      "id": "big-data-aplicado-t1-fc-10-3",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué hace la fase Reduce?",
+      "a": "Procesa todos los valores asociados a una clave y genera un resultado final, por ejemplo una suma, conteo o agregación."
+    },
+    {
+      "id": "big-data-aplicado-t1-fc-11-3",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Para qué sirve Hive?",
+      "a": "Permite consultar y analizar grandes volúmenes de datos mediante HiveQL, un lenguaje similar a SQL, evitando programar directamente MapReduce."
+    },
+    {
+      "id": "big-data-aplicado-t1-fc-12-3",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué función tiene el Hive Metastore?",
+      "a": "Guarda los metadatos de Hive: bases de datos, tablas, columnas, tipos, particiones, formatos y ubicación de los datos."
+    },
+    {
+      "id": "big-data-aplicado-t1-fc-13-3",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué ventaja aporta particionar una tabla Hive?",
+      "a": "Permite leer solo las partes necesarias de los datos, reduciendo el volumen procesado y acelerando determinadas consultas."
+    },
+    {
+      "id": "big-data-aplicado-t1-fc-14-3",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es el CBO de Hive y para qué utiliza las estadísticas?",
+      "a": "El Cost-Based Optimizer usa estadísticas sobre tamaño y distribución de los datos para elegir un plan de ejecución más eficiente."
+    },
+    {
+      "id": "big-data-aplicado-t1-fc-15-3",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Por qué es importante presentar correctamente los resultados de un procesamiento Big Data?",
+      "a": "Porque los datos procesados deben convertirse en información comprensible que permita interpretar resultados y tomar decisiones."
+    },
+    {
+      "id": "big-data-aplicado-t1-fc-16-3",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué diferencia existe entre computación paralela y computación distribuida?",
+      "a": "La paralela ejecuta varias tareas simultáneamente; la distribuida reparte el procesamiento entre diferentes máquinas conectadas."
+    },
+    {
+      "id": "big-data-aplicado-t1-fc-17-3",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Por qué Hadoop divide los ficheros en bloques?",
+      "a": "Para repartirlos entre varios nodos y permitir que distintas partes del fichero puedan almacenarse y procesarse en paralelo."
+    },
+    {
+      "id": "big-data-aplicado-t1-fc-18-3",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué significa que HDFS utiliza replicación?",
+      "a": "Mantiene varias copias de un mismo bloque en diferentes nodos para evitar perder datos cuando alguno falla."
+    },
+    {
+      "id": "big-data-aplicado-t1-fc-19-3",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué aporta la tolerancia a fallos en un sistema Big Data?",
+      "a": "Permite que el sistema continúe funcionando o recupere tareas aunque fallen nodos, discos o procesos individuales."
+    },
+    {
+      "id": "big-data-aplicado-t1-fc-20-3",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué significa localidad de los datos o data locality?",
+      "a": "Consiste en intentar ejecutar el procesamiento cerca del nodo donde se encuentran los datos para reducir transferencias por red."
+    },
+    {
+      "id": "big-data-aplicado-t1-fc-21-3",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué función cumple YARN dentro de Hadoop?",
+      "a": "Gestiona los recursos del clúster y coordina dónde y con qué recursos se ejecutan las diferentes aplicaciones."
+    },
+    {
+      "id": "big-data-aplicado-t1-fc-22-3",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué función tiene el ResourceManager de YARN?",
+      "a": "Gestiona globalmente los recursos disponibles y participa en la planificación y asignación de recursos a las aplicaciones."
+    },
+    {
+      "id": "big-data-aplicado-t1-fc-23-3",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué función tiene un NodeManager?",
+      "a": "Se ejecuta en cada nodo trabajador y controla los recursos y contenedores que se ejecutan en esa máquina."
+    },
+    {
+      "id": "big-data-aplicado-t1-fc-24-3",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es un container de YARN?",
+      "a": "Es una asignación concreta de recursos, como memoria y CPU, que YARN concede para ejecutar una tarea."
+    },
+    {
+      "id": "big-data-aplicado-t1-fc-25-3",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué función tiene el ApplicationMaster?",
+      "a": "Coordina una aplicación concreta, solicita recursos al ResourceManager y supervisa la ejecución de sus tareas."
+    },
+    {
+      "id": "big-data-aplicado-t1-fc-26-3",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué diferencia principal existe entre FIFO, Capacity y Fair Scheduler?",
+      "a": "FIFO prioriza llegada; Capacity reparte recursos mediante colas y cuotas; Fair busca un reparto equilibrado entre trabajos o usuarios."
+    },
+    {
+      "id": "big-data-aplicado-t1-fc-27-3",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es un Combiner y en qué se diferencia de un Reducer?",
+      "a": "El Combiner realiza una agregación parcial y opcional cerca del Mapper; el Reducer genera el resultado final del procesamiento."
+    },
+    {
+      "id": "big-data-aplicado-t1-fc-28-3",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué función tiene el Partitioner en MapReduce?",
+      "a": "Decide qué Reducer recibirá cada clave, procurando distribuir correctamente el trabajo entre los distintos Reducers."
+    },
+    {
+      "id": "big-data-aplicado-t1-fc-29-3",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es el data skew y por qué supone un problema?",
+      "a": "Es una distribución desequilibrada de los datos que hace que algunos nodos o Reducers tengan mucho más trabajo que otros."
+    },
+    {
+      "id": "big-data-aplicado-t1-fc-30-3",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué significa que un sistema Big Data sea escalable horizontalmente?",
+      "a": "Que puede aumentar su capacidad añadiendo nuevos nodos al clúster en lugar de depender únicamente de una máquina más potente."
+    }
+  ]
+}

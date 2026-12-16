@@ -1,0 +1,117 @@
+---
+---
+
+<button
+  id="theme-toggle"
+  type="button"
+  class="theme-toggle"
+  aria-label="Cambiar a modo claro"
+  title="Cambiar tema claro / oscuro"
+>
+  <svg
+    class="icon-sun"
+    width="18"
+    height="18"
+    viewBox="0 0 24 24"
+    fill="none"
+    stroke="currentColor"
+    stroke-width="2"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    aria-hidden="true"
+  >
+    <circle cx="12" cy="12" r="4" />
+    <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+  </svg>
+
+  <svg
+    class="icon-moon"
+    width="18"
+    height="18"
+    viewBox="0 0 24 24"
+    fill="none"
+    stroke="currentColor"
+    stroke-width="2"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    aria-hidden="true"
+  >
+    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+  </svg>
+</button>
+
+<script>
+  function initThemeToggle() {
+    const btn = document.getElementById('theme-toggle');
+    if (!btn || btn.dataset.bound === '1') return;
+    btn.dataset.bound = '1';
+
+    const syncLabel = (theme: string) => {
+      btn.setAttribute(
+        'aria-label',
+        theme === 'dark' ? 'Cambiar a modo claro' : 'Cambiar a modo oscuro'
+      );
+    };
+
+    const current = document.documentElement.getAttribute('data-theme') || 'dark';
+    syncLabel(current);
+
+    btn.addEventListener('click', () => {
+      const html = document.documentElement;
+      const now = html.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+      html.classList.add('no-theme-transition');
+      html.setAttribute('data-theme', now);
+      try {
+        localStorage.setItem('wyforce-theme', now);
+      } catch {}
+      void html.offsetHeight;
+      html.classList.remove('no-theme-transition');
+      syncLabel(now);
+    });
+  }
+
+  initThemeToggle();
+  document.addEventListener('astro:page-load', initThemeToggle);
+</script>
+
+<style>
+  .theme-toggle {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.35rem;
+    height: 2.35rem;
+    padding: 0;
+    background: var(--color-surface);
+    border: 1.5px solid var(--color-border);
+    border-radius: var(--radius-full);
+    color: var(--color-text-muted);
+    cursor: pointer;
+    overflow: hidden;
+    transition:
+      color var(--transition-fast),
+      border-color var(--transition-fast),
+      transform var(--transition-fast);
+  }
+
+  .theme-toggle:hover {
+    color: var(--color-primary);
+    border-color: var(--color-primary);
+    transform: translateY(-1px);
+  }
+
+  .icon-sun,
+  .icon-moon {
+    position: absolute;
+    inset: 0;
+    margin: auto;
+    transition: opacity 0.22s ease, transform 0.28s ease;
+  }
+
+  :global([data-theme="dark"]) .icon-sun { opacity: 1; transform: rotate(0deg) scale(1); }
+  :global([data-theme="dark"]) .icon-moon { opacity: 0; transform: rotate(-70deg) scale(0.5); }
+
+  :global([data-theme="light"]) .icon-sun { opacity: 0; transform: rotate(70deg) scale(0.5); }
+  :global([data-theme="light"]) .icon-moon { opacity: 1; transform: rotate(0deg) scale(1); }
+</style>

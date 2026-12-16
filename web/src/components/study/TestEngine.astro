@@ -1,0 +1,1618 @@
+---
+import type { SubjectDefinition } from '@lib/schemas-data';
+import { SITE } from '@config/site';
+
+interface Props {
+  subject: SubjectDefinition;
+}
+
+const { subject } = Astro.props;
+
+const bankPayload = {
+  slug: subject.slug,
+  code: subject.code,
+  name: subject.name,
+  watermark: SITE.watermark,
+  trimesters: subject.trimesters.map((t) => ({
+    id: t.trimesterId,
+    label: t.trimesterLabel,
+    units: t.units,
+    questions: t.questions,
+  })),
+};
+
+const totalQuestions = subject.trimesters.reduce((a, t) => a + t.questions.length, 0);
+---
+
+<section class="container test-shell" id="test-engine-root">
+  <script id="test-bank-data" type="application/json" set:html={JSON.stringify(bankPayload)} />
+
+  <div class="print-only-watermark">
+    <span><strong>{subject.name}</strong> · Informe Tipo Test</span>
+    <span>{SITE.watermark}</span>
+  </div>
+
+  <!-- SETUP PANEL -->
+  <div id="setup-panel" class="panel setup-panel no-print">
+    <div class="setup-header">
+      <div>
+        <span class="eyebrow mono">{subject.code} · TIPO TEST INTERACTIVO</span>
+        <h1>Configura tu entrenamiento</h1>
+        <p class="muted">
+          {totalQuestions} preguntas disponibles. Selecciona temas, cantidad y el modo de corrección que prefieras.
+        </p>
+      </div>
+      <div class="setup-quick-stats" id="setup-stats">
+        <div class="mini-stat"><b class="mono" id="stat-known">0</b><span>Me las sé</span></div>
+        <div class="mini-stat"><b class="mono" id="stat-doubt">0</b><span>Dudas</span></div>
+        <div class="mini-stat"><b class="mono" id="stat-unknown">0</b><span>Fallos / No sé</span></div>
+      </div>
+    </div>
+
+    <div class="setup-grid-2">
+      <label class="field">
+        <span>Nombre y apellidos (para descargar informe / PDF)</span>
+        <input id="student-name" type="text" maxlength="80" placeholder="Opcional — aparece en tus resultados descargados" />
+      </label>
+      <label class="field">
+        <span>Grupo / Curso</span>
+        <input id="student-group" type="text" maxlength="60" placeholder="IA y Big Data" />
+      </label>
+    </div>
+
+    <div class="config-block">
+      <div class="block-head">
+        <h2>1. Trimestres y temas incluidos</h2>
+        <div class="block-tools">
+          <button type="button" class="wf-btn wf-btn--ghost btn-xs" id="select-all-units">Todos</button>
+          <button type="button" class="wf-btn wf-btn--ghost btn-xs" id="select-none-units">Ninguno</button>
+        </div>
+      </div>
+
+      <div id="trimester-pills" class="chip-row"></div>
+      <div id="units-checklist" class="units-checklist"></div>
+      <div id="ra-checklist" class="chip-row"></div>
+    </div>
+
+    <div class="config-block">
+      <h2>2. Modo de corrección</h2>
+      <div class="mode-cards" role="radiogroup" aria-label="Modo de corrección">
+        <label class="mode-card">
+          <input type="radio" name="check-mode" value="instant" checked />
+          <strong>Instantánea al tocar</strong>
+          <span>Acierta o falla nada más tocar una opción y muestra su explicación al momento.</span>
+        </label>
+        <label class="mode-card">
+          <input type="radio" name="check-mode" value="manual" />
+          <strong>Comprobar una a una</strong>
+          <span>Elige tu respuesta y pulsa «Comprobar pregunta» cuando quieras validarla o salta a otra.</span>
+        </label>
+        <label class="mode-card">
+          <input type="radio" name="check-mode" value="exam" />
+          <strong>Examen (al final)</strong>
+          <span>Responde todo sin pistas ni colores y corrige el test completo al finalizar.</span>
+        </label>
+      </div>
+    </div>
+
+    <div class="setup-grid-3">
+      <label class="field">
+        <span>Filtro de preguntas</span>
+        <select id="filter-state">
+          <option value="all">Todas las preguntas seleccionadas</option>
+          <option value="review">Solo dudas, falladas o «No me la sé»</option>
+          <option value="unknown">Solo «No me la sé» / Falladas</option>
+          <option value="unclassified">Solo sin clasificar</option>
+          <option value="known">Solo dominadas («Me la sé»)</option>
+        </select>
+      </label>
+
+      <label class="field">
+        <span>Número de preguntas</span>
+        <select id="question-limit">
+          <option value="10">10 preguntas</option>
+          <option value="20">20 preguntas</option>
+          <option value="30" selected>30 preguntas</option>
+          <option value="45">45 preguntas</option>
+          <option value="60">60 preguntas</option>
+          <option value="all">Todas las disponibles</option>
+        </select>
+      </label>
+
+      <label class="field">
+        <span>Visualización</span>
+        <select id="view-layout">
+          <option value="single">Una a una (enfoque + rejilla)</option>
+          <option value="list">Lista completa (scroll continuo)</option>
+        </select>
+      </label>
+    </div>
+
+    <div class="toggles-row">
+      <label class="check-pill">
+        <input type="checkbox" id="opt-balanced" checked />
+        <span>Reparto equilibrado entre temas</span>
+      </label>
+      <label class="check-pill">
+        <input type="checkbox" id="opt-shuffle" checked />
+        <span>Barajar preguntas y opciones</span>
+      </label>
+      <label class="check-pill">
+        <input type="checkbox" id="opt-penalty" checked />
+        <span>Penalizar 3 fallos = −1 acierto</span>
+      </label>
+    </div>
+
+    <div class="setup-footer">
+      <p class="mono available-count" id="available-count">0 preguntas disponibles con esta selección</p>
+      <div class="setup-actions">
+        <button type="button" id="start-quiz-btn" class="wf-btn wf-btn--primary">Comenzar test</button>
+        <button type="button" id="resume-quiz-btn" class="wf-btn wf-btn--secondary" hidden>Continuar sesión anterior</button>
+        <button type="button" id="clear-marks-btn" class="wf-btn wf-btn--ghost">Reiniciar marcas</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ACTIVE QUIZ PANEL -->
+  <div id="quiz-panel" hidden>
+    <div class="progress-shell no-print">
+      <div class="prog-left">
+        <strong class="mono" id="quiz-counter">0 / 0</strong>
+        <span class="mono timer-pill" id="quiz-timer">00:00</span>
+      </div>
+      <div class="prog-bar-bg">
+        <div class="prog-bar-fill" id="quiz-bar" style="width: 0%"></div>
+      </div>
+      <div class="prog-actions">
+        <button type="button" id="toggle-layout-btn" class="wf-btn wf-btn--ghost btn-xs">Cambiar vista</button>
+        <button type="button" id="finish-quiz-top" class="wf-btn wf-btn--primary btn-xs">Finalizar</button>
+        <button type="button" id="abort-quiz-btn" class="wf-btn wf-btn--ghost btn-xs">Salir</button>
+      </div>
+    </div>
+
+    <div id="quiz-nav-shell" class="panel nav-shell no-print">
+      <div class="nav-head">
+        <span class="mono">Navegador de preguntas</span>
+        <span class="nav-legend mono">Respondida · Revisión</span>
+      </div>
+      <div id="quiz-nav-grid" class="nav-grid"></div>
+    </div>
+
+    <div id="questions-container" class="questions-container"></div>
+
+    <div id="quiz-bottom-bar" class="panel bottom-bar no-print">
+      <div class="bottom-nav-btns" id="single-nav-controls">
+        <button type="button" id="prev-q-btn" class="wf-btn wf-btn--ghost">Anterior</button>
+        <button type="button" id="next-q-btn" class="wf-btn wf-btn--secondary">Siguiente</button>
+      </div>
+      <button type="button" id="finish-quiz-btn" class="wf-btn wf-btn--primary">Finalizar y corregir test</button>
+    </div>
+  </div>
+
+  <!-- RESULTS & DOWNLOAD PANEL -->
+  <div id="results-panel" hidden>
+    <div class="panel results-card">
+      <div class="results-head">
+        <div>
+          <span class="eyebrow mono">{subject.code} · INFORME FINAL</span>
+          <h2 id="res-student-line">Resultados del cuestionario</h2>
+          <p class="muted" id="res-meta-line"></p>
+        </div>
+        <div class="score-badge">
+          <strong class="living-title mono" id="res-score">0.00</strong>
+          <span class="mono">NOTA / 10</span>
+        </div>
+      </div>
+
+      <div class="results-stats">
+        <div class="res-stat is-ok"><b class="mono" id="res-correct">0</b><span>Aciertos</span></div>
+        <div class="res-stat is-bad"><b class="mono" id="res-wrong">0</b><span>Fallos</span></div>
+        <div class="res-stat"><b class="mono" id="res-blank">0</b><span>En blanco</span></div>
+        <div class="res-stat"><b class="mono" id="res-net">0</b><span>Puntuación neta</span></div>
+        <div class="res-stat"><b class="mono" id="res-time">00:00</b><span>Tiempo</span></div>
+      </div>
+
+      <div id="res-breakdown" class="breakdown-grid"></div>
+
+      <div class="download-bar no-print">
+        <span class="mono download-label">Descargar resultados ({SITE.watermark}):</span>
+        <div class="download-actions">
+          <button type="button" id="dl-pdf-btn" class="wf-btn wf-btn--primary btn-sm">Imprimir / PDF</button>
+          <button type="button" id="dl-txt-btn" class="wf-btn wf-btn--secondary btn-sm">Descargar Informe (.txt)</button>
+          <button type="button" id="dl-csv-btn" class="wf-btn wf-btn--ghost btn-sm">Descargar Excel (.csv)</button>
+          <button type="button" id="dl-json-btn" class="wf-btn wf-btn--ghost btn-sm">Descargar JSON</button>
+        </div>
+      </div>
+
+      <div class="retry-actions no-print">
+        <button type="button" id="retry-wrong-btn" class="wf-btn wf-btn--secondary">Repasar falladas y en blanco</button>
+        <button type="button" id="retry-same-btn" class="wf-btn wf-btn--ghost">Nuevo intento (misma config)</button>
+        <button type="button" id="back-setup-btn" class="wf-btn wf-btn--ghost">Cambiar temas / modo</button>
+      </div>
+    </div>
+
+    <div class="panel review-panel">
+      <div class="review-head">
+        <h3>Revisión completa</h3>
+        <div class="review-filters no-print">
+          <button type="button" class="wf-btn wf-btn--ghost btn-xs is-active" data-rev-filter="all">Todas</button>
+          <button type="button" class="wf-btn wf-btn--ghost btn-xs" data-rev-filter="wrong">Solo fallos</button>
+          <button type="button" class="wf-btn wf-btn--ghost btn-xs" data-rev-filter="blank">Solo blanco</button>
+        </div>
+      </div>
+      <div id="review-list" class="review-list"></div>
+    </div>
+  </div>
+</section>
+
+<script>
+  interface RawQuestion {
+    id: string;
+    unit: string;
+    topic: string;
+    ra: string;
+    q: string;
+    options: string[];
+    answer: number;
+    explanation: string;
+  }
+  interface TrimesterData {
+    id: string;
+    label: string;
+    units: Array<{ id: string; title: string }>;
+    questions: RawQuestion[];
+  }
+  interface BankPayload {
+    slug: string;
+    code: string;
+    name: string;
+    watermark: string;
+    trimesters: TrimesterData[];
+  }
+  type CheckMode = 'instant' | 'manual' | 'exam';
+  type ViewLayout = 'single' | 'list';
+  type MarkState = 'known' | 'doubt' | 'unknown';
+
+  interface EnrichedQuestion extends RawQuestion {
+    trimesterId: string;
+    trimesterLabel: string;
+    unitTitle: string;
+  }
+
+  interface QuizSession {
+    ids: string[];
+    orders: Record<string, number[]>;
+    answers: Record<string, number>;
+    checked: Record<string, boolean>;
+    flags: Record<string, boolean>;
+    pos: number;
+    mode: CheckMode;
+    layout: ViewLayout;
+    penalty: boolean;
+    startedAt: number;
+    finished: boolean;
+    elapsedSec: number;
+    studentName: string;
+    studentGroup: string;
+  }
+
+  function shuffle<T>(arr: T[]): T[] {
+    const a = [...arr];
+    for (let i = a.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [a[i], a[j]] = [a[j], a[i]];
+    }
+    return a;
+  }
+
+  function fmtTime(sec: number): string {
+    const s = Math.max(0, Math.floor(sec));
+    const m = Math.floor(s / 60);
+    const r = s % 60;
+    return `${String(m).padStart(2, '0')}:${String(r).padStart(2, '0')}`;
+  }
+
+  function csvCell(val: unknown): string {
+    const s = String(val ?? '').replace(/\r?\n/g, ' ');
+    return `"${s.replace(/"/g, '""')}"`;
+  }
+
+  function triggerDownload(filename: string, content: string, mime: string) {
+    const blob = new Blob([content], { type: mime });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = filename;
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+  }
+
+  let activeTimer: number | null = null;
+
+  function initTestEngine() {
+    const root = document.getElementById('test-engine-root');
+    const dataEl = document.getElementById('test-bank-data');
+    if (!root || !dataEl || root.dataset.bound === '1') return;
+    root.dataset.bound = '1';
+
+    if (activeTimer !== null) {
+      clearInterval(activeTimer);
+      activeTimer = null;
+    }
+
+    const payload: BankPayload = JSON.parse(dataEl.textContent || '{}');
+    const MARKS_KEY = `testbitdataia_v1_qmarks_${payload.slug}`;
+    const SESSION_KEY = `testbitdataia_v1_qsession_${payload.slug}`;
+
+    const allQuestions: EnrichedQuestion[] = [];
+    const unitTitleMap = new Map<string, string>();
+    const rasFound = new Set<string>();
+
+    for (const trim of payload.trimesters) {
+      for (const u of trim.units) {
+        unitTitleMap.set(`${trim.id}:${u.id}`, u.title);
+      }
+      for (const q of trim.questions) {
+        if (q.ra) rasFound.add(q.ra);
+        allQuestions.push({
+          ...q,
+          trimesterId: trim.id,
+          trimesterLabel: trim.label,
+          unitTitle: unitTitleMap.get(`${trim.id}:${q.unit}`) || q.topic || q.unit,
+        });
+      }
+    }
+
+    const byId = new Map(allQuestions.map((q) => [q.id, q]));
+
+    let marks: Record<string, MarkState> = {};
+    try {
+      marks = JSON.parse(localStorage.getItem(MARKS_KEY) || '{}') || {};
+    } catch {}
+
+    let session: QuizSession | null = null;
+    try {
+      const saved = JSON.parse(localStorage.getItem(SESSION_KEY) || 'null');
+      if (saved && Array.isArray(saved.ids) && saved.ids.length && saved.ids.every((id: string) => byId.has(id))) {
+        session = saved;
+      }
+    } catch {}
+
+    const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
+
+    const setupPanel = $('setup-panel');
+    const quizPanel = $('quiz-panel');
+    const resultsPanel = $('results-panel');
+    const trimPillsEl = $('trimester-pills');
+    const unitsChecklistEl = $('units-checklist');
+    const raChecklistEl = $('ra-checklist');
+
+    const params = new URLSearchParams(window.location.search);
+    const paramTrim = params.get('trim');
+    const paramUnit = params.get('unit');
+
+    // Render trimester toggles
+    const selectedTrims = new Set<string>(
+      paramTrim && payload.trimesters.some((t) => t.id === paramTrim)
+        ? [paramTrim]
+        : payload.trimesters.map((t) => t.id)
+    );
+
+    const selectedUnits = new Set<string>();
+    const selectedRas = new Set<string>();
+
+    function rebuildUnitCheckboxes() {
+      unitsChecklistEl.replaceChildren();
+      const visibleUnits = new Map<string, { trimId: string; unitId: string; title: string; count: number }>();
+
+      for (const trim of payload.trimesters) {
+        if (!selectedTrims.has(trim.id)) continue;
+        for (const u of trim.units) {
+          const key = `${trim.id}:${u.id}`;
+          const cnt = trim.questions.filter((q) => q.unit === u.id).length;
+          if (cnt > 0) {
+            visibleUnits.set(key, { trimId: trim.id, unitId: u.id, title: u.title, count: cnt });
+          }
+        }
+      }
+
+      if (selectedUnits.size === 0) {
+        for (const [key, meta] of visibleUnits.entries()) {
+          if (!paramUnit || meta.unitId === paramUnit) {
+            selectedUnits.add(key);
+          }
+        }
+      }
+
+      for (const [key, meta] of visibleUnits.entries()) {
+        const label = document.createElement('label');
+        label.className = 'unit-check';
+        const cb = document.createElement('input');
+        cb.type = 'checkbox';
+        cb.value = key;
+        cb.checked = selectedUnits.has(key);
+        cb.addEventListener('change', () => {
+          if (cb.checked) selectedUnits.add(key);
+          else selectedUnits.delete(key);
+          updateSetupStats();
+        });
+        const span = document.createElement('span');
+        span.innerHTML = `<strong class="mono">${meta.unitId}</strong> · ${meta.title} <small class="mono">(${meta.count})</small>`;
+        label.append(cb, span);
+        unitsChecklistEl.appendChild(label);
+      }
+    }
+
+    function renderTrimesterPills() {
+      trimPillsEl.replaceChildren();
+      for (const trim of payload.trimesters) {
+        const label = document.createElement('label');
+        label.className = 'check-pill';
+        const cb = document.createElement('input');
+        cb.type = 'checkbox';
+        cb.checked = selectedTrims.has(trim.id);
+        cb.addEventListener('change', () => {
+          if (cb.checked) selectedTrims.add(trim.id);
+          else selectedTrims.delete(trim.id);
+          selectedUnits.clear();
+          rebuildUnitCheckboxes();
+          updateSetupStats();
+        });
+        const txt = document.createElement('span');
+        txt.textContent = `${trim.label} (${trim.questions.length})`;
+        label.append(cb, txt);
+        trimPillsEl.appendChild(label);
+      }
+    }
+
+    function renderRaPills() {
+      raChecklistEl.replaceChildren();
+      if (rasFound.size === 0) return;
+      const hint = document.createElement('span');
+      hint.className = 'mono ra-hint';
+      hint.textContent = 'Filtrar RA opcional:';
+      raChecklistEl.appendChild(hint);
+
+      for (const ra of Array.from(rasFound).sort()) {
+        const label = document.createElement('label');
+        label.className = 'check-pill';
+        const cb = document.createElement('input');
+        cb.type = 'checkbox';
+        cb.checked = selectedRas.has(ra);
+        cb.addEventListener('change', () => {
+          if (cb.checked) selectedRas.add(ra);
+          else selectedRas.delete(ra);
+          updateSetupStats();
+        });
+        const txt = document.createElement('span');
+        txt.textContent = ra;
+        label.append(cb, txt);
+        raChecklistEl.appendChild(label);
+      }
+    }
+
+    function getFilteredPool(): EnrichedQuestion[] {
+      const stateFilter = $<HTMLSelectElement>('filter-state').value;
+      return allQuestions.filter((q) => {
+        if (!selectedTrims.has(q.trimesterId)) return false;
+        if (!selectedUnits.has(`${q.trimesterId}:${q.unit}`)) return false;
+        if (selectedRas.size > 0 && !selectedRas.has(q.ra)) return false;
+
+        const m = marks[q.id];
+        if (stateFilter === 'review') return m === 'doubt' || m === 'unknown';
+        if (stateFilter === 'unknown') return m === 'unknown';
+        if (stateFilter === 'unclassified') return !m;
+        if (stateFilter === 'known') return m === 'known';
+        return true;
+      });
+    }
+
+    function updateSetupStats() {
+      const k = allQuestions.filter((q) => marks[q.id] === 'known').length;
+      const d = allQuestions.filter((q) => marks[q.id] === 'doubt').length;
+      const u = allQuestions.filter((q) => marks[q.id] === 'unknown').length;
+      $('stat-known').textContent = String(k);
+      $('stat-doubt').textContent = String(d);
+      $('stat-unknown').textContent = String(u);
+
+      const pool = getFilteredPool();
+      $('available-count').textContent = `${pool.length} preguntas disponibles con esta selección`;
+      ($<HTMLButtonElement>('start-quiz-btn')).disabled = pool.length === 0;
+      $('resume-quiz-btn').hidden = !session || session.finished;
+    }
+
+    function saveMarks() {
+      try { localStorage.setItem(MARKS_KEY, JSON.stringify(marks)); } catch {}
+    }
+    function saveSession() {
+      try {
+        if (session) localStorage.setItem(SESSION_KEY, JSON.stringify(session));
+      } catch {}
+    }
+
+    function pickQuestions(pool: EnrichedQuestion[], limitVal: string, balanced: boolean, doShuffle: boolean): EnrichedQuestion[] {
+      const totalWanted = limitVal === 'all' ? pool.length : Math.min(pool.length, Number(limitVal));
+      if (!balanced || totalWanted >= pool.length) {
+        const list = doShuffle ? shuffle(pool) : [...pool];
+        return list.slice(0, totalWanted);
+      }
+
+      // Reparto equitativo por (trimesterId:unit)
+      const buckets = new Map<string, EnrichedQuestion[]>();
+      for (const q of pool) {
+        const key = `${q.trimesterId}:${q.unit}`;
+        if (!buckets.has(key)) buckets.set(key, []);
+        buckets.get(key)!.push(q);
+      }
+      const bucketArrays = Array.from(buckets.values()).map((arr) => (doShuffle ? shuffle(arr) : [...arr]));
+      const chosen: EnrichedQuestion[] = [];
+      let round = 0;
+      while (chosen.length < totalWanted) {
+        let addedAny = false;
+        for (const arr of bucketArrays) {
+          if (round < arr.length && chosen.length < totalWanted) {
+            chosen.push(arr[round]);
+            addedAny = true;
+          }
+        }
+        if (!addedAny) break;
+        round++;
+      }
+      return doShuffle ? shuffle(chosen) : chosen;
+    }
+
+    function showView(view: 'setup' | 'quiz' | 'results') {
+      setupPanel.hidden = view !== 'setup';
+      quizPanel.hidden = view !== 'quiz';
+      resultsPanel.hidden = view !== 'results';
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function startNewSession(customIds?: string[]) {
+      const mode = (document.querySelector<HTMLInputElement>('input[name="check-mode"]:checked')?.value || 'instant') as CheckMode;
+      const layout = $<HTMLSelectElement>('view-layout').value as ViewLayout;
+      const penalty = $<HTMLInputElement>('opt-penalty').checked;
+      const doShuffle = $<HTMLInputElement>('opt-shuffle').checked;
+      const balanced = $<HTMLInputElement>('opt-balanced').checked;
+      const limitVal = $<HTMLSelectElement>('question-limit').value;
+
+      let chosen: EnrichedQuestion[];
+      if (customIds && customIds.length) {
+        chosen = (doShuffle ? shuffle(customIds) : customIds).map((id) => byId.get(id)!).filter(Boolean);
+      } else {
+        chosen = pickQuestions(getFilteredPool(), limitVal, balanced, doShuffle);
+      }
+      if (!chosen.length) return;
+
+      const orders: Record<string, number[]> = {};
+      for (const q of chosen) {
+        const indices = q.options.map((_, idx) => idx);
+        orders[q.id] = doShuffle ? shuffle(indices) : indices;
+      }
+
+      session = {
+        ids: chosen.map((q) => q.id),
+        orders,
+        answers: {},
+        checked: {},
+        flags: {},
+        pos: 0,
+        mode,
+        layout,
+        penalty,
+        startedAt: Date.now(),
+        finished: false,
+        elapsedSec: 0,
+        studentName: $<HTMLInputElement>('student-name').value.trim(),
+        studentGroup: $<HTMLInputElement>('student-group').value.trim(),
+      };
+      saveSession();
+      openQuiz();
+    }
+
+    function startTimerLoop() {
+      if (activeTimer !== null) clearInterval(activeTimer);
+      activeTimer = window.setInterval(() => {
+        if (!session || session.finished) return;
+        session.elapsedSec += 1;
+        $('quiz-timer').textContent = fmtTime(session.elapsedSec);
+        if (session.elapsedSec % 5 === 0) saveSession();
+      }, 1000);
+    }
+
+    function buildQuestionCard(q: EnrichedQuestion, qIndex: number, total: number): HTMLElement {
+      if (!session) throw new Error('No active session');
+      const card = document.createElement('article');
+      card.className = 'panel qcard';
+      card.id = `qcard-${q.id}`;
+
+      const top = document.createElement('div');
+      top.className = 'qtop';
+      const numEl = document.createElement('span');
+      numEl.className = 'qnum mono';
+      numEl.textContent = `PREGUNTA ${qIndex + 1} / ${total}`;
+
+      const tagsEl = document.createElement('div');
+      tagsEl.className = 'qtags';
+      const uTag = document.createElement('span');
+      uTag.className = 'qtag mono is-unit';
+      uTag.textContent = q.unit;
+      tagsEl.appendChild(uTag);
+      if (q.topic) {
+        const tTag = document.createElement('span');
+        tTag.className = 'qtag';
+        tTag.textContent = q.topic;
+        tagsEl.appendChild(tTag);
+      }
+      if (q.ra) {
+        const rTag = document.createElement('span');
+        rTag.className = 'qtag mono is-ra';
+        rTag.textContent = q.ra;
+        tagsEl.appendChild(rTag);
+      }
+      top.append(numEl, tagsEl);
+
+      const qTitle = document.createElement('h2');
+      qTitle.className = 'qtitle';
+      qTitle.textContent = q.q;
+
+      const userAns = session.answers[q.id];
+      const isChecked = !!session.checked[q.id];
+
+      const optsWrap = document.createElement('div');
+      optsWrap.className = 'options-list';
+
+      const order = session.orders[q.id] || q.options.map((_, i) => i);
+      order.forEach((optIdx, visualIdx) => {
+        const letter = String.fromCharCode(65 + visualIdx);
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'option-btn';
+
+        const isSelected = userAns === optIdx;
+        if (isSelected) btn.classList.add('is-selected');
+
+        if (isChecked) {
+          btn.disabled = true;
+          if (optIdx === q.answer) btn.classList.add('is-correct');
+          else if (isSelected) btn.classList.add('is-wrong');
+        }
+
+        const badge = document.createElement('span');
+        badge.className = 'opt-letter mono';
+        badge.textContent = letter;
+
+        const txt = document.createElement('span');
+        txt.className = 'opt-text';
+        txt.textContent = q.options[optIdx];
+
+        btn.append(badge, txt);
+        btn.addEventListener('click', () => {
+          if (!session || session.checked[q.id]) return;
+          session.answers[q.id] = optIdx;
+          if (session.mode === 'instant') {
+            session.checked[q.id] = true;
+            if (optIdx !== q.answer && !marks[q.id]) {
+              marks[q.id] = 'unknown';
+              saveMarks();
+            }
+          }
+          saveSession();
+          renderQuiz();
+        });
+        optsWrap.appendChild(btn);
+      });
+
+      card.append(top, qTitle, optsWrap);
+
+      // Manual check button
+      if (session.mode === 'manual' && userAns !== undefined && !isChecked) {
+        const checkRow = document.createElement('div');
+        checkRow.className = 'manual-check-row';
+        const checkBtn = document.createElement('button');
+        checkBtn.type = 'button';
+        checkBtn.className = 'wf-btn wf-btn--primary btn-sm';
+        checkBtn.textContent = 'Comprobar pregunta';
+        checkBtn.addEventListener('click', () => {
+          if (!session) return;
+          session.checked[q.id] = true;
+          if (session.answers[q.id] !== q.answer && !marks[q.id]) {
+            marks[q.id] = 'unknown';
+            saveMarks();
+          }
+          saveSession();
+          renderQuiz();
+        });
+        checkRow.appendChild(checkBtn);
+        card.appendChild(checkRow);
+      }
+
+      // Explanation box
+      if (isChecked) {
+        const expBox = document.createElement('div');
+        const ok = userAns === q.answer;
+        expBox.className = `explain-box ${ok ? 'is-ok' : 'is-bad'}`;
+        const head = document.createElement('strong');
+        head.textContent = ok
+          ? 'Correcto'
+          : `Incorrecto · Respuesta correcta: ${q.options[q.answer]}`;
+        const body = document.createElement('p');
+        body.textContent = q.explanation || 'Sin explicación adicional.';
+        expBox.append(head, body);
+        card.appendChild(expBox);
+      }
+
+      // Footer controls: Flag + Mastery marks
+      const qFoot = document.createElement('div');
+      qFoot.className = 'qfoot';
+
+      const flagLabel = document.createElement('label');
+      flagLabel.className = 'flag-check';
+      const flagCb = document.createElement('input');
+      flagCb.type = 'checkbox';
+      flagCb.checked = !!session.flags[q.id];
+      flagCb.addEventListener('change', () => {
+        if (!session) return;
+        session.flags[q.id] = flagCb.checked;
+        saveSession();
+        renderNavGrid();
+      });
+      const flagTxt = document.createElement('span');
+      flagTxt.textContent = 'Marcar para revisar';
+      flagLabel.append(flagCb, flagTxt);
+
+      const marksGroup = document.createElement('div');
+      marksGroup.className = 'marks-group';
+      const states: Array<[MarkState, string]> = [
+        ['known', 'Me la sé'],
+        ['doubt', 'Dudas'],
+        ['unknown', 'No me la sé'],
+      ];
+      for (const [st, lbl] of states) {
+        const mb = document.createElement('button');
+        mb.type = 'button';
+        mb.className = `mark-pill is-${st}${marks[q.id] === st ? ' is-active' : ''}`;
+        mb.textContent = lbl;
+        mb.addEventListener('click', () => {
+          if (marks[q.id] === st) delete marks[q.id];
+          else marks[q.id] = st;
+          saveMarks();
+          renderQuiz();
+        });
+        marksGroup.appendChild(mb);
+      }
+
+      qFoot.append(flagLabel, marksGroup);
+      card.appendChild(qFoot);
+
+      return card;
+    }
+
+    function renderNavGrid() {
+      const grid = $('quiz-nav-grid');
+      grid.replaceChildren();
+      if (!session) return;
+
+      session.ids.forEach((id, idx) => {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'nav-dot mono';
+        b.textContent = String(idx + 1);
+
+        if (session!.layout === 'single' && idx === session!.pos) b.classList.add('is-current');
+        if (session!.answers[id] !== undefined) b.classList.add('is-answered');
+        if (session!.flags[id]) b.classList.add('is-flagged');
+
+        if (session!.checked[id]) {
+          const q = byId.get(id);
+          if (q && session!.answers[id] === q.answer) b.classList.add('is-ok');
+          else b.classList.add('is-bad');
+        }
+
+        b.addEventListener('click', () => {
+          if (!session) return;
+          if (session.layout === 'single') {
+            session.pos = idx;
+            saveSession();
+            renderQuiz();
+          } else {
+            document.getElementById(`qcard-${id}`)?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          }
+        });
+        grid.appendChild(b);
+      });
+    }
+
+    function renderQuiz() {
+      if (!session) return;
+      const total = session.ids.length;
+      const answeredCount = Object.keys(session.answers).length;
+      $('quiz-counter').textContent = `${answeredCount} / ${total} respondidas`;
+      $('quiz-bar').style.width = `${Math.round((answeredCount / total) * 100)}%`;
+      $('quiz-timer').textContent = fmtTime(session.elapsedSec);
+
+      const container = $('questions-container');
+      container.replaceChildren();
+
+      const singleControls = $('single-nav-controls');
+      if (session.layout === 'single') {
+        singleControls.hidden = false;
+        const id = session.ids[session.pos];
+        const q = byId.get(id)!;
+        container.appendChild(buildQuestionCard(q, session.pos, total));
+        ($<HTMLButtonElement>('prev-q-btn')).disabled = session.pos === 0;
+        ($<HTMLButtonElement>('next-q-btn')).disabled = session.pos >= total - 1;
+      } else {
+        singleControls.hidden = true;
+        session.ids.forEach((id, idx) => {
+          const q = byId.get(id)!;
+          container.appendChild(buildQuestionCard(q, idx, total));
+        });
+      }
+
+      renderNavGrid();
+    }
+
+    function openQuiz() {
+      showView('quiz');
+      renderQuiz();
+      startTimerLoop();
+    }
+
+    function finishQuiz() {
+      if (!session) return;
+      const blanks = session.ids.filter((id) => session!.answers[id] === undefined).length;
+      if (blanks > 0 && !confirm(`Quedan ${blanks} preguntas sin responder. ¿Finalizar y corregir ahora?`)) {
+        return;
+      }
+      session.finished = true;
+      for (const id of session.ids) {
+        session.checked[id] = true;
+        const q = byId.get(id);
+        const ans = session.answers[id];
+        if (q && ans !== undefined && ans !== q.answer) {
+          marks[id] = 'unknown';
+        }
+      }
+      saveMarks();
+      saveSession();
+      if (activeTimer !== null) {
+        clearInterval(activeTimer);
+        activeTimer = null;
+      }
+      renderResults();
+    }
+
+    let currentRevFilter: 'all' | 'wrong' | 'blank' = 'all';
+
+    function computeStats() {
+      if (!session) return null;
+      const qs = session.ids.map((id) => byId.get(id)!);
+      let correct = 0;
+      let wrong = 0;
+      let blank = 0;
+      const byUnit = new Map<string, { title: string; ok: number; total: number }>();
+
+      for (const q of qs) {
+        if (!byUnit.has(q.unit)) byUnit.set(q.unit, { title: q.unitTitle, ok: 0, total: 0 });
+        const bucket = byUnit.get(q.unit)!;
+        bucket.total += 1;
+
+        const ans = session.answers[q.id];
+        if (ans === undefined) {
+          blank += 1;
+        } else if (ans === q.answer) {
+          correct += 1;
+          bucket.ok += 1;
+        } else {
+          wrong += 1;
+        }
+      }
+
+      const net = Math.max(0, correct - (session.penalty ? wrong / 3 : 0));
+      const score = qs.length ? (10 * net) / qs.length : 0;
+      return { qs, correct, wrong, blank, net, score, byUnit };
+    }
+
+    function renderReviewList(qs: EnrichedQuestion[]) {
+      const list = $('review-list');
+      list.replaceChildren();
+      if (!session) return;
+
+      const filtered = qs.filter((q) => {
+        const ans = session!.answers[q.id];
+        if (currentRevFilter === 'wrong') return ans !== undefined && ans !== q.answer;
+        if (currentRevFilter === 'blank') return ans === undefined;
+        return true;
+      });
+
+      if (!filtered.length) {
+        const p = document.createElement('p');
+        p.className = 'muted';
+        p.textContent = 'No hay preguntas en esta categoría.';
+        list.appendChild(p);
+        return;
+      }
+
+      filtered.forEach((q, idx) => {
+        const ans = session!.answers[q.id];
+        const status = ans === undefined ? 'blank' : ans === q.answer ? 'ok' : 'wrong';
+        const row = document.createElement('div');
+        row.className = `review-item is-${status}`;
+        row.innerHTML = `
+          <div class="rev-top">
+            <span class="qtag mono is-unit">${q.unit}</span>
+            <span class="rev-status mono">${status === 'ok' ? 'ACIERTO' : status === 'wrong' ? 'FALLO' : 'EN BLANCO'}</span>
+          </div>
+          <h4>${idx + 1}. ${q.q}</h4>
+          <p><strong>Tu respuesta:</strong> ${ans === undefined ? 'Sin responder' : q.options[ans]}</p>
+          <p><strong>Correcta:</strong> ${q.options[q.answer]}</p>
+          <p class="muted">${q.explanation || ''}</p>
+        `;
+        list.appendChild(row);
+      });
+    }
+
+    function renderResults() {
+      const stats = computeStats();
+      if (!stats || !session) return;
+      showView('results');
+
+      const { qs, correct, wrong, blank, net, score, byUnit } = stats;
+      const who = session.studentName
+        ? `${session.studentName}${session.studentGroup ? ` (${session.studentGroup})` : ''}`
+        : 'Resultados del cuestionario';
+
+      $('res-student-line').textContent = who;
+      $('res-meta-line').textContent = `${payload.name} · ${qs.length} preguntas · ${session.penalty ? 'Penalización 3 fallos = -1' : 'Sin penalización'}`;
+      $('res-score').textContent = score.toFixed(2);
+      $('res-correct').textContent = String(correct);
+      $('res-wrong').textContent = String(wrong);
+      $('res-blank').textContent = String(blank);
+      $('res-net').textContent = net.toFixed(2);
+      $('res-time').textContent = fmtTime(session.elapsedSec);
+
+      const bd = $('res-breakdown');
+      bd.replaceChildren();
+      for (const [unitId, info] of Array.from(byUnit.entries()).sort(([a], [b]) => a.localeCompare(b))) {
+        const pct = Math.round((info.ok / info.total) * 100);
+        const box = document.createElement('div');
+        box.className = 'breakdown-box';
+        box.innerHTML = `
+          <span class="mono">${unitId}</span>
+          <strong>${info.ok} / ${info.total} (${pct}%)</strong>
+          <small>${info.title}</small>
+        `;
+        bd.appendChild(box);
+      }
+
+      const retryWrongBtn = $<HTMLButtonElement>('retry-wrong-btn');
+      retryWrongBtn.disabled = wrong + blank === 0;
+
+      renderReviewList(qs);
+    }
+
+    // Bind setup controls
+    $('select-all-units').addEventListener('click', () => {
+      unitsChecklistEl.querySelectorAll<HTMLInputElement>('input[type="checkbox"]').forEach((cb) => {
+        cb.checked = true;
+        selectedUnits.add(cb.value);
+      });
+      updateSetupStats();
+    });
+    $('select-none-units').addEventListener('click', () => {
+      unitsChecklistEl.querySelectorAll<HTMLInputElement>('input[type="checkbox"]').forEach((cb) => {
+        cb.checked = false;
+        selectedUnits.delete(cb.value);
+      });
+      updateSetupStats();
+    });
+    $('filter-state').addEventListener('change', updateSetupStats);
+
+    $('start-quiz-btn').addEventListener('click', () => startNewSession());
+    $('resume-quiz-btn').addEventListener('click', () => {
+      if (session && !session.finished) openQuiz();
+    });
+    $('clear-marks-btn').addEventListener('click', () => {
+      if (!confirm('¿Reiniciar tus marcas guardadas de esta asignatura?')) return;
+      marks = {};
+      session = null;
+      try {
+        localStorage.removeItem(MARKS_KEY);
+        localStorage.removeItem(SESSION_KEY);
+      } catch {}
+      updateSetupStats();
+    });
+
+    // Quiz controls
+    $('prev-q-btn').addEventListener('click', () => {
+      if (session && session.pos > 0) {
+        session.pos -= 1;
+        saveSession();
+        renderQuiz();
+      }
+    });
+    $('next-q-btn').addEventListener('click', () => {
+      if (session && session.pos < session.ids.length - 1) {
+        session.pos += 1;
+        saveSession();
+        renderQuiz();
+      }
+    });
+    $('toggle-layout-btn').addEventListener('click', () => {
+      if (!session) return;
+      session.layout = session.layout === 'single' ? 'list' : 'single';
+      saveSession();
+      renderQuiz();
+    });
+    $('finish-quiz-btn').addEventListener('click', finishQuiz);
+    $('finish-quiz-top').addEventListener('click', finishQuiz);
+    $('abort-quiz-btn').addEventListener('click', () => {
+      if (activeTimer !== null) {
+        clearInterval(activeTimer);
+        activeTimer = null;
+      }
+      updateSetupStats();
+      showView('setup');
+    });
+
+    // Results & Downloads
+    document.querySelectorAll<HTMLButtonElement>('[data-rev-filter]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        currentRevFilter = btn.dataset.revFilter as 'all' | 'wrong' | 'blank';
+        document.querySelectorAll('[data-rev-filter]').forEach((b) => b.classList.remove('is-active'));
+        btn.classList.add('is-active');
+        const stats = computeStats();
+        if (stats) renderReviewList(stats.qs);
+      });
+    });
+
+    $('dl-pdf-btn').addEventListener('click', () => window.print());
+
+    $('dl-txt-btn').addEventListener('click', () => {
+      const stats = computeStats();
+      if (!stats || !session) return;
+      const lines: string[] = [
+        '============================================================',
+        `INFORME DE RESULTADOS · ${payload.name} (${payload.code})`,
+        `${payload.watermark}`,
+        '============================================================',
+        `Fecha: ${new Date().toLocaleString('es-ES')}`,
+        ...(session.studentName ? [`Alumno: ${session.studentName} ${session.studentGroup}`] : []),
+        `Nota final: ${stats.score.toFixed(2)} / 10`,
+        `Aciertos: ${stats.correct} | Fallos: ${stats.wrong} | En blanco: ${stats.blank} | Tiempo: ${fmtTime(session.elapsedSec)}`,
+        '',
+        '--- DESGLOSE POR UNIDAD ---',
+      ];
+      for (const [uid, info] of stats.byUnit.entries()) {
+        lines.push(`${uid} (${info.title}): ${info.ok}/${info.total}`);
+      }
+      lines.push('', '--- REVISIÓN PREGUNTA A PREGUNTA ---');
+      stats.qs.forEach((q, idx) => {
+        const ans = session!.answers[q.id];
+        const tag = ans === undefined ? '[EN BLANCO]' : ans === q.answer ? '[OK]' : '[FALLO]';
+        lines.push(
+          `\n${idx + 1}. ${tag} [${q.unit}] ${q.q}`,
+          `   Tu respuesta: ${ans === undefined ? 'Sin responder' : q.options[ans]}`,
+          `   Correcta:     ${q.options[q.answer]}`,
+          `   Explicación:  ${q.explanation || '-'}`
+        );
+      });
+      lines.push('\n------------------------------------------------------------', payload.watermark);
+      triggerDownload(`Resultados_${payload.slug}_${new Date().toISOString().slice(0, 10)}.txt`, lines.join('\n'), 'text/plain;charset=utf-8');
+    });
+
+    $('dl-csv-btn').addEventListener('click', () => {
+      const stats = computeStats();
+      if (!stats || !session) return;
+      const rows = [
+        ['Asignatura', 'Alumno', 'Nota_Sobre_10', 'Marca_Agua'],
+        [payload.name, session.studentName || 'Anónimo', stats.score.toFixed(2), payload.watermark],
+        [],
+        ['Unidad', 'Tema', 'Pregunta', 'Tu_Respuesta', 'Respuesta_Correcta', 'Resultado', 'Explicacion'],
+      ];
+      for (const q of stats.qs) {
+        const ans = session.answers[q.id];
+        const res = ans === undefined ? 'En blanco' : ans === q.answer ? 'Acierto' : 'Fallo';
+        rows.push([
+          q.unit,
+          q.topic || q.unitTitle,
+          q.q,
+          ans === undefined ? 'Sin responder' : q.options[ans],
+          q.options[q.answer],
+          res,
+          q.explanation || '',
+        ]);
+      }
+      const csv = '\uFEFF' + rows.map((r) => r.map(csvCell).join(';')).join('\n');
+      triggerDownload(`Resultados_${payload.slug}_${new Date().toISOString().slice(0, 10)}.csv`, csv, 'text/csv;charset=utf-8');
+    });
+
+    $('dl-json-btn').addEventListener('click', () => {
+      const stats = computeStats();
+      if (!stats || !session) return;
+      const exportObj = {
+        poweredBy: payload.watermark,
+        exportedAt: new Date().toISOString(),
+        subject: { slug: payload.slug, code: payload.code, name: payload.name },
+        student: { name: session.studentName || null, group: session.studentGroup || null },
+        summary: {
+          total: stats.qs.length,
+          correct: stats.correct,
+          wrong: stats.wrong,
+          blank: stats.blank,
+          netScore: Number(stats.net.toFixed(2)),
+          gradeOver10: Number(stats.score.toFixed(2)),
+          elapsedSeconds: session.elapsedSec,
+        },
+        questions: stats.qs.map((q) => {
+          const ans = session!.answers[q.id];
+          return {
+            id: q.id,
+            unit: q.unit,
+            question: q.q,
+            userAnswer: ans === undefined ? null : q.options[ans],
+            correctAnswer: q.options[q.answer],
+            isCorrect: ans === q.answer,
+            explanation: q.explanation,
+          };
+        }),
+      };
+      triggerDownload(`Resultados_${payload.slug}_${new Date().toISOString().slice(0, 10)}.json`, JSON.stringify(exportObj, null, 2), 'application/json;charset=utf-8');
+    });
+
+    $('retry-wrong-btn').addEventListener('click', () => {
+      if (!session) return;
+      const ids = session.ids.filter((id) => {
+        const q = byId.get(id);
+        return q && session!.answers[id] !== q.answer;
+      });
+      startNewSession(ids);
+    });
+    $('retry-same-btn').addEventListener('click', () => {
+      if (!session) return;
+      startNewSession([...session.ids]);
+    });
+    $('back-setup-btn').addEventListener('click', () => {
+      updateSetupStats();
+      showView('setup');
+    });
+
+    renderTrimesterPills();
+    rebuildUnitCheckboxes();
+    renderRaPills();
+    updateSetupStats();
+  }
+
+  initTestEngine();
+  document.addEventListener('astro:page-load', initTestEngine);
+</script>
+
+<style>
+  .test-shell { padding-top: 2rem; }
+  .panel {
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-2xl);
+    padding: clamp(1.25rem, 3vw, 2rem);
+    margin-bottom: 1.25rem;
+    box-shadow: var(--shadow-md);
+  }
+  .muted { color: var(--color-text-muted); font-size: 0.92rem; }
+  .btn-xs { padding: 0.42rem 0.85rem; font-size: 0.8rem; }
+  .btn-sm { padding: 0.55rem 1rem; font-size: 0.85rem; }
+
+  .eyebrow {
+    display: inline-block;
+    font-size: 0.72rem;
+    font-weight: 700;
+    color: var(--color-cyan-fg);
+    padding: 0.3rem 0.75rem;
+    border-radius: var(--radius-full);
+    background: rgba(0, 229, 255, 0.08);
+    border: 1px solid rgba(0, 229, 255, 0.3);
+    margin-bottom: 0.65rem;
+  }
+  .setup-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 1.25rem;
+    margin-bottom: 1.5rem;
+  }
+  .setup-header h1 { font-size: clamp(1.5rem, 3vw, 2.2rem); margin-bottom: 0.35rem; }
+  .setup-quick-stats {
+    display: flex;
+    gap: 0.65rem;
+    flex-wrap: wrap;
+  }
+  .mini-stat {
+    background: var(--color-surface-card);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-xl);
+    padding: 0.65rem 1rem;
+    text-align: center;
+    min-width: 5.5rem;
+  }
+  .mini-stat b { display: block; font-size: 1.25rem; color: var(--color-primary); }
+  .mini-stat span { font-size: 0.72rem; color: var(--color-text-muted); }
+
+  .setup-grid-2 { display: grid; grid-template-columns: 1.4fr 1fr; gap: 1rem; margin-bottom: 1.25rem; }
+  .setup-grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin-top: 1.25rem; }
+
+  .field { display: flex; flex-direction: column; gap: 0.45rem; }
+  .field > span { font-size: 0.84rem; font-weight: 700; }
+  .field input, .field select {
+    width: 100%;
+    padding: 0.72rem 0.9rem;
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--color-border);
+    background: var(--color-surface-card);
+    color: var(--color-text);
+    font: inherit;
+  }
+  .field input:focus, .field select:focus {
+    outline: none;
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 3px rgba(148, 58, 222, 0.22);
+  }
+
+  .config-block { margin-top: 1.25rem; }
+  .config-block h2 { font-size: 1.05rem; margin-bottom: 0.75rem; }
+  .block-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 0.75rem;
+  }
+  .block-head h2 { margin-bottom: 0; }
+  .block-tools { display: flex; gap: 0.45rem; }
+
+  .chip-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.55rem;
+    margin-bottom: 0.75rem;
+    align-items: center;
+  }
+  .ra-hint { font-size: 0.75rem; color: var(--color-text-muted); }
+
+  .units-checklist {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.65rem;
+    margin-bottom: 0.75rem;
+  }
+  :global(.unit-check) {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.6rem;
+    padding: 0.8rem 0.9rem;
+    border-radius: var(--radius-xl);
+    background: var(--color-surface-card);
+    border: 1px solid var(--color-border);
+    cursor: pointer;
+    font-size: 0.88rem;
+    transition: border-color var(--transition-fast);
+  }
+  :global(.unit-check:hover) { border-color: var(--color-primary); }
+  :global(.unit-check input) { margin-top: 0.2rem; accent-color: var(--color-primary); }
+
+  .mode-cards {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.75rem;
+  }
+  .mode-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+    padding: 1rem;
+    border-radius: var(--radius-xl);
+    background: var(--color-surface-card);
+    border: 1.5px solid var(--color-border);
+    cursor: pointer;
+    transition: border-color var(--transition-fast), transform var(--transition-fast);
+  }
+  .mode-card:hover { border-color: var(--color-primary); transform: translateY(-1px); }
+  .mode-card input { position: absolute; opacity: 0; }
+  .mode-card:has(input:checked) {
+    border-color: var(--color-primary);
+    background: rgba(148, 58, 222, 0.12);
+    box-shadow: 0 0 0 2px rgba(148, 58, 222, 0.22);
+  }
+  .mode-card strong { font-size: 0.95rem; }
+  .mode-card span { font-size: 0.82rem; color: var(--color-text-muted); }
+
+  .toggles-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.65rem;
+    margin-top: 1.25rem;
+  }
+  :global(.check-pill) {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 0.9rem;
+    border-radius: var(--radius-full);
+    background: var(--color-surface-card);
+    border: 1px solid var(--color-border);
+    font-size: 0.84rem;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  :global(.check-pill input) { accent-color: var(--color-primary); }
+
+  .setup-footer {
+    margin-top: 1.5rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid var(--color-border);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+  .available-count { font-size: 0.84rem; color: var(--color-cyan-fg); font-weight: 700; }
+  .setup-actions { display: flex; gap: 0.65rem; flex-wrap: wrap; }
+
+  /* Quiz UI */
+  .progress-shell {
+    position: sticky;
+    top: 4.75rem;
+    z-index: 30;
+    background: var(--header-bg);
+    backdrop-filter: blur(14px);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-full);
+    padding: 0.65rem 1.1rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1rem;
+  }
+  .prog-left { display: flex; align-items: center; gap: 0.6rem; white-space: nowrap; font-size: 0.84rem; }
+  .timer-pill {
+    padding: 0.2rem 0.6rem;
+    border-radius: var(--radius-full);
+    background: var(--color-surface-alt);
+    border: 1px solid var(--color-border);
+  }
+  .prog-bar-bg { flex: 1; height: 8px; border-radius: 9999px; background: var(--color-surface-alt); overflow: hidden; }
+  .prog-bar-fill { height: 100%; border-radius: 9999px; background: linear-gradient(90deg, #943ade, #00e5ff); transition: width 0.25s ease; }
+  .prog-actions { display: flex; gap: 0.4rem; flex-wrap: wrap; }
+
+  .nav-shell { padding: 1rem 1.25rem; }
+  .nav-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.78rem;
+    color: var(--color-text-muted);
+    margin-bottom: 0.65rem;
+  }
+  .nav-grid { display: flex; flex-wrap: wrap; gap: 0.35rem; }
+  :global(.nav-dot) {
+    min-width: 2rem;
+    height: 2rem;
+    padding-inline: 0.35rem;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--color-border);
+    background: var(--color-surface-card);
+    color: var(--color-text-muted);
+    font-size: 0.76rem;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  :global(.nav-dot.is-answered) { background: rgba(148, 58, 222, 0.2); color: var(--color-text); border-color: rgba(148, 58, 222, 0.5); }
+  :global(.nav-dot.is-ok) { background: var(--color-success-bg); color: var(--color-success); border-color: var(--color-success-bd); }
+  :global(.nav-dot.is-bad) { background: var(--color-danger-bg); color: var(--color-danger); border-color: var(--color-danger-bd); }
+  :global(.nav-dot.is-flagged) { box-shadow: inset 0 -3px 0 var(--color-warning); }
+  :global(.nav-dot.is-current) { outline: 2px solid var(--color-cyan); outline-offset: 1px; }
+
+  :global(.qtop) { display: flex; justify-content: space-between; align-items: center; gap: 0.75rem; flex-wrap: wrap; margin-bottom: 0.75rem; }
+  :global(.qnum) { font-size: 0.78rem; font-weight: 700; color: var(--color-cyan-fg); }
+  :global(.qtags) { display: flex; gap: 0.4rem; flex-wrap: wrap; }
+  :global(.qtag) {
+    font-size: 0.72rem;
+    font-weight: 700;
+    padding: 0.22rem 0.65rem;
+    border-radius: var(--radius-full);
+    background: var(--color-surface-alt);
+    border: 1px solid var(--color-border);
+  }
+  :global(.qtag.is-unit) { color: var(--color-primary); border-color: rgba(148, 58, 222, 0.4); }
+  :global(.qtitle) { font-size: clamp(1.08rem, 2.2vw, 1.32rem); line-height: 1.4; margin-bottom: 1.15rem; }
+
+  :global(.options-list) { display: grid; gap: 0.65rem; }
+  :global(.option-btn) {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.8rem;
+    text-align: left;
+    width: 100%;
+    padding: 0.9rem 1rem;
+    border-radius: var(--radius-xl);
+    border: 1.5px solid var(--color-border);
+    background: var(--color-surface-card);
+    color: var(--color-text);
+    font: inherit;
+    font-weight: 500;
+    cursor: pointer;
+    transition: border-color var(--transition-fast), background-color var(--transition-fast), transform var(--transition-fast);
+  }
+  :global(.option-btn:hover:not(:disabled)) { border-color: var(--color-primary); transform: translateX(2px); }
+  :global(.option-btn.is-selected) { border-color: var(--color-primary); background: rgba(148, 58, 222, 0.14); }
+  :global(.option-btn.is-correct) { border-color: var(--color-success-bd) !important; background: var(--color-success-bg) !important; color: var(--color-success) !important; font-weight: 700; }
+  :global(.option-btn.is-wrong) { border-color: var(--color-danger-bd) !important; background: var(--color-danger-bg) !important; color: var(--color-danger) !important; }
+  :global(.opt-letter) {
+    width: 1.75rem;
+    height: 1.75rem;
+    flex-shrink: 0;
+    border-radius: var(--radius-full);
+    display: grid;
+    place-items: center;
+    font-size: 0.78rem;
+    font-weight: 700;
+    background: var(--color-surface-alt);
+    border: 1px solid var(--color-border);
+  }
+
+  :global(.manual-check-row) { margin-top: 1rem; }
+  :global(.explain-box) {
+    margin-top: 1rem;
+    padding: 0.95rem 1.1rem;
+    border-radius: var(--radius-xl);
+    border-left: 4px solid var(--color-primary);
+    background: var(--color-surface-alt);
+    font-size: 0.92rem;
+  }
+  :global(.explain-box.is-ok) { border-left-color: var(--color-success); }
+  :global(.explain-box.is-bad) { border-left-color: var(--color-danger); }
+  :global(.explain-box strong) { display: block; margin-bottom: 0.25rem; }
+
+  :global(.qfoot) {
+    margin-top: 1.1rem;
+    padding-top: 0.9rem;
+    border-top: 1px solid var(--color-border-muted);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+  }
+  :global(.flag-check) { display: inline-flex; align-items: center; gap: 0.45rem; font-size: 0.82rem; color: var(--color-text-muted); cursor: pointer; }
+  :global(.flag-check input) { accent-color: var(--color-warning); }
+  :global(.marks-group) { display: flex; gap: 0.4rem; flex-wrap: wrap; }
+  :global(.mark-pill) {
+    border-radius: var(--radius-full);
+    border: 1px solid var(--color-border);
+    background: var(--color-surface-card);
+    color: var(--color-text-muted);
+    padding: 0.32rem 0.75rem;
+    font: inherit;
+    font-size: 0.78rem;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  :global(.mark-pill.is-known.is-active) { background: var(--color-success-bg); color: var(--color-success); border-color: var(--color-success-bd); }
+  :global(.mark-pill.is-doubt.is-active) { background: var(--color-warning-bg); color: var(--color-warning); border-color: var(--color-warning-bd); }
+  :global(.mark-pill.is-unknown.is-active) { background: var(--color-danger-bg); color: var(--color-danger); border-color: var(--color-danger-bd); }
+
+  .bottom-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+  }
+  .bottom-nav-btns { display: flex; gap: 0.5rem; }
+
+  /* Results */
+  .results-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1.25rem;
+    margin-bottom: 1.5rem;
+  }
+  .score-badge {
+    text-align: center;
+    padding: 1rem 1.5rem;
+    border-radius: var(--radius-2xl);
+    background: var(--color-surface-card);
+    border: 1px solid var(--color-border);
+  }
+  .score-badge strong { display: block; font-size: 2.5rem; line-height: 1; }
+  .score-badge span { font-size: 0.72rem; color: var(--color-text-muted); }
+
+  .results-stats {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 0.75rem;
+    margin-bottom: 1.25rem;
+  }
+  .res-stat {
+    background: var(--color-surface-card);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-xl);
+    padding: 0.9rem;
+    text-align: center;
+  }
+  .res-stat b { display: block; font-size: 1.45rem; }
+  .res-stat span { font-size: 0.76rem; color: var(--color-text-muted); }
+  .res-stat.is-ok b { color: var(--color-success); }
+  .res-stat.is-bad b { color: var(--color-danger); }
+
+  .breakdown-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.75rem;
+    margin-bottom: 1.5rem;
+  }
+  :global(.breakdown-box) {
+    background: var(--color-surface-card);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-xl);
+    padding: 0.9rem 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+  }
+  :global(.breakdown-box span) { font-size: 0.75rem; color: var(--color-primary); font-weight: 700; }
+  :global(.breakdown-box small) { font-size: 0.8rem; color: var(--color-text-muted); }
+
+  .download-bar {
+    padding: 1rem 1.15rem;
+    border-radius: var(--radius-xl);
+    background: var(--color-surface-alt);
+    border: 1px solid var(--color-border);
+    display: flex;
+    flex-direction: column;
+    gap: 0.7rem;
+    margin-bottom: 1.25rem;
+  }
+  .download-label { font-size: 0.78rem; color: var(--color-text-muted); }
+  .download-actions, .retry-actions { display: flex; gap: 0.6rem; flex-wrap: wrap; }
+
+  .review-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+  }
+  .review-filters { display: flex; gap: 0.4rem; }
+  .review-filters .is-active { border-color: var(--color-primary); color: var(--color-primary); }
+  .review-list { display: flex; flex-direction: column; gap: 0.9rem; }
+  :global(.review-item) {
+    padding: 1rem 1.1rem;
+    border-radius: var(--radius-xl);
+    background: var(--color-surface-card);
+    border: 1px solid var(--color-border);
+    border-left-width: 4px;
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+  }
+  :global(.review-item.is-ok) { border-left-color: var(--color-success); }
+  :global(.review-item.is-wrong) { border-left-color: var(--color-danger); }
+  :global(.review-item.is-blank) { border-left-color: var(--color-warning); }
+  :global(.rev-top) { display: flex; justify-content: space-between; align-items: center; }
+  :global(.rev-status) { font-size: 0.72rem; font-weight: 700; }
+
+  @media (max-width: 860px) {
+    .setup-grid-2, .setup-grid-3, .units-checklist, .mode-cards, .results-stats, .breakdown-grid {
+      grid-template-columns: 1fr;
+    }
+    .progress-shell { border-radius: var(--radius-xl); flex-wrap: wrap; }
+  }
+</style>
