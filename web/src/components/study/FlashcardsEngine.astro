@@ -40,9 +40,17 @@ const totalCards = subject.trimesters.reduce((a, t) => a + t.flashcards.length, 
         <p class="muted">{totalCards} tarjetas disponibles. Pulsa la tarjeta o usa la barra espaciadora para girar.</p>
       </div>
       <div class="fc-head-actions">
-        <button type="button" id="fc-export-txt" class="wf-btn wf-btn--ghost btn-sm">
+        <button type="button" id="fc-export-pdf" class="wf-btn wf-btn--primary btn-sm">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect width="12" height="8" x="6" y="14"/></svg>
+          Imprimir / PDF
+        </button>
+        <button type="button" id="fc-export-txt" class="wf-btn wf-btn--secondary btn-sm">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-          Descargar resumen (.txt)
+          Descargar (.txt)
+        </button>
+        <button type="button" id="fc-export-json" class="wf-btn wf-btn--ghost btn-sm">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3H7a2 2 0 0 0-2 2v5a2 2 0 0 1-2 2 2 2 0 0 1 2 2v5c0 1.1.9 2 2 2h1"/><path d="M16 21h1a2 2 0 0 0 2-2v-5c0-1.1.9-2 2-2a2 2 0 0 1-2-2V5a2 2 0 0 0-2-2h-1"/></svg>
+          JSON
         </button>
         <button type="button" id="fc-reset-btn" class="wf-btn wf-btn--ghost btn-sm">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg>
@@ -161,6 +169,8 @@ const totalCards = subject.trimesters.reduce((a, t) => a + t.flashcards.length, 
       <p class="fc-kbd mono">Atajos: Espacio girar · ← / → navegar · 1 Me la sé · 2 Dudas · 3 No me la sé</p>
     </div>
   </div>
+
+  <div id="fc-print-sheet" class="fc-print-sheet" aria-hidden="true"></div>
 </section>
 
 <script>
@@ -389,6 +399,37 @@ const totalCards = subject.trimesters.reduce((a, t) => a + t.flashcards.length, 
       marks = {};
       saveMarks();
       buildDeck(false);
+    });
+
+    $('fc-export-pdf').addEventListener('click', () => {
+      const sheet = $('fc-print-sheet');
+      sheet.replaceChildren();
+      deck.forEach((c, i) => {
+        const box = document.createElement('div');
+        box.className = 'fc-print-item';
+        box.innerHTML = `<strong>${i + 1}. [${c.unit}] ${c.q}</strong><p>${c.a}</p>`;
+        sheet.appendChild(box);
+      });
+      window.print();
+    });
+
+    $('fc-export-json').addEventListener('click', () => {
+      const obj = {
+        poweredBy: payload.watermark,
+        exportedAt: new Date().toISOString(),
+        subject: { slug: payload.slug, code: payload.code, name: payload.name },
+        total: deck.length,
+        flashcards: deck,
+      };
+      const blob = new Blob([JSON.stringify(obj, null, 2)], { type: 'application/json;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `Flashcards_${payload.slug}_${new Date().toISOString().slice(0, 10)}.json`;
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
     });
 
     $('fc-export-txt').addEventListener('click', () => {
@@ -660,6 +701,13 @@ const totalCards = subject.trimesters.reduce((a, t) => a + t.flashcards.length, 
     font-size: 0.75rem;
     color: var(--color-text-subtle);
     text-align: center;
+  }
+
+  .fc-print-sheet { display: none; }
+  @media print {
+    .fc-print-sheet { display: flex; flex-direction: column; gap: 0.75rem; }
+    :global(.fc-print-item) { border: 1px solid #cbd5e1; border-radius: 6px; padding: 8px 10px; break-inside: avoid; }
+    :global(.fc-print-item p) { margin-top: 4px; color: #334155; }
   }
 
   @media (max-width: 820px) {

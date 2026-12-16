@@ -159,7 +159,11 @@ const totalQuestions = subject.trimesters.reduce((a, t) => a + t.questions.lengt
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="6 3 20 12 6 21 6 3"/></svg>
           Comenzar test
         </button>
-        <button type="button" id="resume-quiz-btn" class="wf-btn wf-btn--secondary" hidden>
+        <button type="button" id="open-bank-btn" class="wf-btn wf-btn--secondary">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+          Ver todas / Descargar banco
+        </button>
+        <button type="button" id="resume-quiz-btn" class="wf-btn wf-btn--ghost" hidden>
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg>
           Continuar sesión anterior
         </button>
@@ -169,6 +173,54 @@ const totalQuestions = subject.trimesters.reduce((a, t) => a + t.questions.lengt
         </button>
       </div>
     </div>
+  </div>
+
+  <!-- FULL BANK STUDY & DOWNLOAD PANEL -->
+  <div id="bank-panel" hidden>
+    <div class="panel">
+      <div class="results-head">
+        <div>
+          <span class="eyebrow mono">{subject.code} · BANCO COMPLETO DE PREGUNTAS</span>
+          <h2 id="bank-title">Todas las preguntas seleccionadas</h2>
+          <p class="muted" id="bank-meta">Incluye opciones, respuesta correcta marcada y explicación.</p>
+        </div>
+        <button type="button" id="bank-back-btn" class="wf-btn wf-btn--ghost btn-sm no-print">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg>
+          Volver a configurar
+        </button>
+      </div>
+
+      <div class="toggles-row no-print" style="margin-top:0; margin-bottom:1rem;">
+        <label class="check-pill">
+          <input type="checkbox" id="bank-show-solutions" checked />
+          <span>Mostrar respuestas correctas y explicaciones</span>
+        </label>
+      </div>
+
+      <div class="download-bar no-print" style="margin-bottom:0;">
+        <span class="mono download-label">Descargar banco completo ({SITE.watermark}):</span>
+        <div class="download-actions">
+          <button type="button" id="bank-pdf-btn" class="wf-btn wf-btn--primary btn-sm">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect width="12" height="8" x="6" y="14"/></svg>
+            Imprimir / PDF
+          </button>
+          <button type="button" id="bank-txt-btn" class="wf-btn wf-btn--secondary btn-sm">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+            Descargar Banco (.txt)
+          </button>
+          <button type="button" id="bank-csv-btn" class="wf-btn wf-btn--ghost btn-sm">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18"/><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M3 9h18"/><path d="M3 15h18"/></svg>
+            Descargar Excel (.csv)
+          </button>
+          <button type="button" id="bank-json-btn" class="wf-btn wf-btn--ghost btn-sm">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3H7a2 2 0 0 0-2 2v5a2 2 0 0 1-2 2 2 2 0 0 1 2 2v5c0 1.1.9 2 2 2h1"/><path d="M16 21h1a2 2 0 0 0 2-2v-5c0-1.1.9-2 2-2a2 2 0 0 1-2-2V5a2 2 0 0 0-2-2h-1"/></svg>
+            Descargar JSON
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div id="bank-list" class="questions-container"></div>
   </div>
 
   <!-- ACTIVE QUIZ PANEL -->
@@ -422,6 +474,7 @@ const totalQuestions = subject.trimesters.reduce((a, t) => a + t.questions.lengt
     const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
 
     const setupPanel = $('setup-panel');
+    const bankPanel = $('bank-panel');
     const quizPanel = $('quiz-panel');
     const resultsPanel = $('results-panel');
     const trimPillsEl = $('trimester-pills');
@@ -559,6 +612,7 @@ const totalQuestions = subject.trimesters.reduce((a, t) => a + t.questions.lengt
       const pool = getFilteredPool();
       $('available-count').textContent = `${pool.length} preguntas disponibles con esta selección`;
       ($<HTMLButtonElement>('start-quiz-btn')).disabled = pool.length === 0;
+      ($<HTMLButtonElement>('open-bank-btn')).disabled = pool.length === 0;
       $('resume-quiz-btn').hidden = !session || session.finished;
     }
 
@@ -602,11 +656,88 @@ const totalQuestions = subject.trimesters.reduce((a, t) => a + t.questions.lengt
       return doShuffle ? shuffle(chosen) : chosen;
     }
 
-    function showView(view: 'setup' | 'quiz' | 'results') {
+    function showView(view: 'setup' | 'bank' | 'quiz' | 'results') {
       setupPanel.hidden = view !== 'setup';
+      bankPanel.hidden = view !== 'bank';
       quizPanel.hidden = view !== 'quiz';
       resultsPanel.hidden = view !== 'results';
       window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    let bankPool: EnrichedQuestion[] = [];
+
+    function renderBankView() {
+      const showSolutions = $<HTMLInputElement>('bank-show-solutions').checked;
+      $('bank-title').textContent = `${payload.name} · ${bankPool.length} preguntas`;
+      $('bank-meta').textContent = showSolutions
+        ? 'Banco completo con opciones, respuesta correcta marcada y explicación.'
+        : 'Modo examen imprimible sin soluciones marcadas.';
+
+      const list = $('bank-list');
+      list.replaceChildren();
+      bankPool.forEach((q, idx) => {
+        const card = document.createElement('article');
+        card.className = 'panel qcard';
+
+        const top = document.createElement('div');
+        top.className = 'qtop';
+        const num = document.createElement('span');
+        num.className = 'qnum mono';
+        num.textContent = `PREGUNTA ${idx + 1} / ${bankPool.length}`;
+        const tags = document.createElement('div');
+        tags.className = 'qtags';
+        const uTag = document.createElement('span');
+        uTag.className = 'qtag mono is-unit';
+        uTag.textContent = q.unit;
+        tags.appendChild(uTag);
+        if (q.topic) {
+          const tTag = document.createElement('span');
+          tTag.className = 'qtag';
+          tTag.textContent = q.topic;
+          tags.appendChild(tTag);
+        }
+        if (q.ra) {
+          const rTag = document.createElement('span');
+          rTag.className = 'qtag mono is-ra';
+          rTag.textContent = q.ra;
+          tags.appendChild(rTag);
+        }
+        top.append(num, tags);
+
+        const title = document.createElement('h3');
+        title.className = 'qtitle';
+        title.textContent = q.q;
+
+        const opts = document.createElement('div');
+        opts.className = 'options-list';
+        q.options.forEach((optText, oIdx) => {
+          const item = document.createElement('div');
+          item.className = `option-btn${showSolutions && oIdx === q.answer ? ' is-correct' : ''}`;
+          const letter = document.createElement('span');
+          letter.className = 'opt-letter mono';
+          letter.textContent = String.fromCharCode(65 + oIdx);
+          const span = document.createElement('span');
+          span.className = 'opt-text';
+          span.textContent = optText;
+          item.append(letter, span);
+          opts.appendChild(item);
+        });
+
+        card.append(top, title, opts);
+
+        if (showSolutions && q.explanation) {
+          const exp = document.createElement('div');
+          exp.className = 'explain-box is-ok';
+          const st = document.createElement('strong');
+          st.textContent = `Respuesta correcta: ${String.fromCharCode(65 + q.answer)} · ${q.options[q.answer]}`;
+          const p = document.createElement('p');
+          p.textContent = q.explanation;
+          exp.append(st, p);
+          card.appendChild(exp);
+        }
+
+        list.appendChild(card);
+      });
     }
 
     function startNewSession(customIds?: string[]) {
@@ -1051,6 +1182,71 @@ const totalQuestions = subject.trimesters.reduce((a, t) => a + t.questions.lengt
     $('filter-state').addEventListener('change', updateSetupStats);
 
     $('start-quiz-btn').addEventListener('click', () => startNewSession());
+    $('open-bank-btn').addEventListener('click', () => {
+      bankPool = getFilteredPool();
+      if (!bankPool.length) return;
+      showView('bank');
+      renderBankView();
+    });
+    $('bank-back-btn').addEventListener('click', () => showView('setup'));
+    $('bank-show-solutions').addEventListener('change', renderBankView);
+    $('bank-pdf-btn').addEventListener('click', () => window.print());
+    $('bank-txt-btn').addEventListener('click', () => {
+      const showSol = $<HTMLInputElement>('bank-show-solutions').checked;
+      const lines: string[] = [
+        '============================================================',
+        `BANCO COMPLETO DE PREGUNTAS · ${payload.name} (${payload.code})`,
+        `${payload.watermark}`,
+        '============================================================',
+        `Total preguntas: ${bankPool.length}`,
+        '',
+      ];
+      bankPool.forEach((q, idx) => {
+        lines.push(`${idx + 1}. [${q.unit}${q.ra ? ' · ' + q.ra : ''}] ${q.q}`);
+        q.options.forEach((opt, oIdx) => {
+          const mark = showSol && oIdx === q.answer ? ' [CORRECTA]' : '';
+          lines.push(`   ${String.fromCharCode(65 + oIdx)}) ${opt}${mark}`);
+        });
+        if (showSol && q.explanation) lines.push(`   Explicación: ${q.explanation}`);
+        lines.push('');
+      });
+      lines.push('------------------------------------------------------------', payload.watermark);
+      triggerDownload(`Banco_Completo_${payload.slug}_${new Date().toISOString().slice(0, 10)}.txt`, lines.join('\n'), 'text/plain;charset=utf-8');
+    });
+    $('bank-csv-btn').addEventListener('click', () => {
+      const rows = [
+        ['Asignatura', 'Total', 'Marca_Agua'],
+        [payload.name, bankPool.length, payload.watermark],
+        [],
+        ['Unidad', 'Tema', 'RA', 'Pregunta', 'Opcion_A', 'Opcion_B', 'Opcion_C', 'Opcion_D', 'Respuesta_Correcta', 'Explicacion'],
+      ];
+      for (const q of bankPool) {
+        rows.push([
+          q.unit,
+          q.topic || q.unitTitle,
+          q.ra || '',
+          q.q,
+          q.options[0] || '',
+          q.options[1] || '',
+          q.options[2] || '',
+          q.options[3] || '',
+          q.options[q.answer] || '',
+          q.explanation || '',
+        ]);
+      }
+      const csv = '\uFEFF' + rows.map((r) => r.map(csvCell).join(';')).join('\n');
+      triggerDownload(`Banco_Completo_${payload.slug}_${new Date().toISOString().slice(0, 10)}.csv`, csv, 'text/csv;charset=utf-8');
+    });
+    $('bank-json-btn').addEventListener('click', () => {
+      const obj = {
+        poweredBy: payload.watermark,
+        exportedAt: new Date().toISOString(),
+        subject: { slug: payload.slug, code: payload.code, name: payload.name },
+        total: bankPool.length,
+        questions: bankPool,
+      };
+      triggerDownload(`Banco_Completo_${payload.slug}_${new Date().toISOString().slice(0, 10)}.json`, JSON.stringify(obj, null, 2), 'application/json;charset=utf-8');
+    });
     $('resume-quiz-btn').addEventListener('click', () => {
       if (session && !session.finished) openQuiz();
     });
