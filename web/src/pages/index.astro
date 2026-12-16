@@ -26,26 +26,44 @@ const totals = getCourseTotals();
       </p>
 
       <div class="hero-actions">
-        <Button href="#asignaturas" variant="primary">Explorar asignaturas</Button>
-        <Button href="/asignatura/pia/test/" variant="secondary">Empezar Test rápido</Button>
+        <Button href="#asignaturas" variant="primary">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg>
+          Explorar asignaturas
+        </Button>
+        <Button href="/asignatura/pia/test/" variant="secondary">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+          Empezar Test rápido
+        </Button>
       </div>
 
       <div class="hero-metrics" data-reveal-grid>
-        <div class="metric-box">
+        <div class="metric-box" data-reveal>
+          <div class="metric-head">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 2 7l10 5 10-5-10-5Z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/></svg>
+            <span>Asignaturas activas</span>
+          </div>
           <strong class="mono">{totals.subjects}</strong>
-          <span>Asignaturas activas</span>
         </div>
-        <div class="metric-box">
+        <div class="metric-box" data-reveal>
+          <div class="metric-head">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+            <span>Preguntas tipo test</span>
+          </div>
           <strong class="mono">{totals.questions}</strong>
-          <span>Preguntas tipo test</span>
         </div>
-        <div class="metric-box">
+        <div class="metric-box" data-reveal>
+          <div class="metric-head">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="2" width="14" height="14" rx="2"/><path d="M4 8H3a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2v-1"/></svg>
+            <span>Flashcards 3D</span>
+          </div>
           <strong class="mono">{totals.flashcards}</strong>
-          <span>Flashcards 3D</span>
         </div>
-        <div class="metric-box">
+        <div class="metric-box" data-reveal>
+          <div class="metric-head">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>
+            <span>Ítems dominados (tú)</span>
+          </div>
           <strong class="mono" id="global-mastered">0</strong>
-          <span>Ítems dominados (tú)</span>
         </div>
       </div>
     </div>
@@ -58,6 +76,7 @@ const totals = getCourseTotals();
         <p class="section-sub">Selecciona módulo para abrir su configurador de Tipo Test o repasar con Flashcards 3D.</p>
       </div>
       <button type="button" id="reset-all-progress" class="wf-btn wf-btn--ghost btn-sm">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg>
         Reiniciar progreso local
       </button>
     </div>
@@ -278,16 +297,25 @@ const totals = getCourseTotals();
     padding: 1rem 1.15rem;
     display: flex;
     flex-direction: column;
-    gap: 0.25rem;
+    gap: 0.45rem;
+    transition: transform var(--transition-base), border-color var(--transition-fast);
   }
-  .metric-box strong {
-    font-size: 1.75rem;
-    color: var(--color-primary);
-    line-height: 1.1;
+  .metric-box:hover {
+    transform: translate3d(0, -2px, 0);
+    border-color: var(--color-primary);
   }
-  .metric-box span {
-    font-size: 0.82rem;
+  .metric-head {
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+    font-size: 0.8rem;
     color: var(--color-text-muted);
+  }
+  .metric-head svg { color: var(--color-cyan-fg); flex-shrink: 0; }
+  .metric-box strong {
+    font-size: 1.85rem;
+    color: var(--color-primary);
+    line-height: 1.05;
   }
 
   .subjects-section, .features-section { margin-top: 3.5rem; }

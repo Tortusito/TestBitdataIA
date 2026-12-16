@@ -40,8 +40,14 @@ const totalCards = subject.trimesters.reduce((a, t) => a + t.flashcards.length, 
         <p class="muted">{totalCards} tarjetas disponibles. Pulsa la tarjeta o usa la barra espaciadora para girar.</p>
       </div>
       <div class="fc-head-actions">
-        <button type="button" id="fc-export-txt" class="wf-btn wf-btn--ghost btn-sm">Descargar resumen (.txt)</button>
-        <button type="button" id="fc-reset-btn" class="wf-btn wf-btn--ghost btn-sm">Reiniciar marcas</button>
+        <button type="button" id="fc-export-txt" class="wf-btn wf-btn--ghost btn-sm">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          Descargar resumen (.txt)
+        </button>
+        <button type="button" id="fc-reset-btn" class="wf-btn wf-btn--ghost btn-sm">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg>
+          Reiniciar marcas
+        </button>
       </div>
     </div>
 
@@ -70,8 +76,14 @@ const totalCards = subject.trimesters.reduce((a, t) => a + t.flashcards.length, 
           </select>
         </label>
         <div class="fc-deck-btns">
-          <button type="button" id="fc-apply-btn" class="wf-btn wf-btn--primary">Cargar mazo</button>
-          <button type="button" id="fc-shuffle-btn" class="wf-btn wf-btn--secondary">Barajar</button>
+          <button type="button" id="fc-apply-btn" class="wf-btn wf-btn--primary">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 2 7l10 5 10-5-10-5Z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/></svg>
+            Cargar mazo
+          </button>
+          <button type="button" id="fc-shuffle-btn" class="wf-btn wf-btn--secondary">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 3 21 3 21 8"/><line x1="4" y1="20" x2="21" y2="3"/><polyline points="21 16 21 21 16 21"/><line x1="15" y1="15" x2="21" y2="21"/><line x1="4" y1="4" x2="9" y2="9"/></svg>
+            Barajar
+          </button>
         </div>
       </div>
     </div>
@@ -117,15 +129,33 @@ const totalCards = subject.trimesters.reduce((a, t) => a + t.flashcards.length, 
       </div>
 
       <div class="fc-valuation">
-        <button type="button" class="val-btn is-known" data-fc-mark="known">Me la sé (1)</button>
-        <button type="button" class="val-btn is-doubt" data-fc-mark="doubt">Tengo dudas (2)</button>
-        <button type="button" class="val-btn is-unknown" data-fc-mark="unknown">No me la sé (3)</button>
+        <button type="button" class="val-btn is-known" data-fc-mark="known">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+          Me la sé (1)
+        </button>
+        <button type="button" class="val-btn is-doubt" data-fc-mark="doubt">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+          Tengo dudas (2)
+        </button>
+        <button type="button" class="val-btn is-unknown" data-fc-mark="unknown">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+          No me la sé (3)
+        </button>
       </div>
 
       <div class="fc-nav">
-        <button type="button" id="fc-prev" class="wf-btn wf-btn--ghost">Anterior</button>
-        <button type="button" id="fc-flip" class="wf-btn wf-btn--secondary">Girar tarjeta</button>
-        <button type="button" id="fc-next" class="wf-btn wf-btn--primary">Siguiente</button>
+        <button type="button" id="fc-prev" class="wf-btn wf-btn--ghost">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg>
+          Anterior
+        </button>
+        <button type="button" id="fc-flip" class="wf-btn wf-btn--secondary">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16"/><path d="M16 16h5v5"/></svg>
+          Girar tarjeta
+        </button>
+        <button type="button" id="fc-next" class="wf-btn wf-btn--primary">
+          Siguiente
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+        </button>
       </div>
 
       <p class="fc-kbd mono">Atajos: Espacio girar · ← / → navegar · 1 Me la sé · 2 Dudas · 3 No me la sé</p>
@@ -529,7 +559,8 @@ const totalCards = subject.trimesters.reduce((a, t) => a + t.flashcards.length, 
     width: 100%;
     height: 100%;
     transform-style: preserve-3d;
-    transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+    will-change: transform;
+    transition: transform 0.52s cubic-bezier(0.22, 1, 0.36, 1);
   }
   .fc-card.is-flipped .fc-inner { transform: rotateY(180deg); }
 
@@ -599,6 +630,10 @@ const totalCards = subject.trimesters.reduce((a, t) => a + t.flashcards.length, 
   }
   .val-btn {
     flex: 1 1 9rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.45rem;
     padding: 0.7rem 1rem;
     border-radius: var(--radius-full);
     border: 1.5px solid var(--color-border);
@@ -608,7 +643,7 @@ const totalCards = subject.trimesters.reduce((a, t) => a + t.flashcards.length, 
     font-weight: 700;
     font-size: 0.88rem;
     cursor: pointer;
-    transition: transform var(--transition-fast), border-color var(--transition-fast);
+    transition: transform 0.2s cubic-bezier(0.34, 1.56, 0.64, 1), border-color var(--transition-fast);
   }
   .val-btn:hover { transform: translateY(-1px); }
   .val-btn.is-known.is-active { background: var(--color-success-bg); border-color: var(--color-success-bd); color: var(--color-success); }
