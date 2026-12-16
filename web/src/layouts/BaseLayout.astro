@@ -14,6 +14,7 @@ import { ClientRouter } from 'astro:transitions';
 import Header from '@components/common/Header.astro';
 import Footer from '@components/common/Footer.astro';
 import Preloader from '@components/common/Preloader.astro';
+import CookieConsent from '@components/common/CookieConsent.astro';
 import { SITE } from '@config/site';
 import { homeSchema } from '@config/schemas';
 
@@ -96,6 +97,7 @@ const robotsContent = indexable
       <slot />
     </main>
     <Footer />
+    <CookieConsent />
 
     <div class="wf-watermark-corner" aria-hidden="true">
       {SITE.watermark}
