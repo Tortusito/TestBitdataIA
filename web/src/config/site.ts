@@ -25,11 +25,11 @@ export const SITE = {
 
 export const NAV_LINKS = [
   { href: '/', label: 'Asignaturas' },
-  { href: '/asignatura/pia/test/', label: 'PIA' },
-  { href: '/asignatura/saa/test/', label: 'SAA' },
-  { href: '/asignatura/mia/test/', label: 'MIA' },
-  { href: '/asignatura/big-data-aplicado/test/', label: 'BDA' },
-  { href: '/asignatura/sistemas-big-data/test/', label: 'SBD' },
+  { href: '/asignatura/pia/', label: 'PIA' },
+  { href: '/asignatura/saa/', label: 'SAA' },
+  { href: '/asignatura/mia/', label: 'MIA' },
+  { href: '/asignatura/big-data-aplicado/', label: 'BDA' },
+  { href: '/asignatura/sistemas-big-data/', label: 'SBD' },
 ] as const;
 
 export const FOOTER_LINKS = [

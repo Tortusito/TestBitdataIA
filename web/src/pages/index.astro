@@ -30,9 +30,9 @@ const totals = getCourseTotals();
           <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg>
           Explorar asignaturas
         </Button>
-        <Button href="/asignatura/pia/test/" variant="secondary">
+        <Button href="/asignatura/pia/" variant="secondary">
           <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
-          Empezar Test rápido
+          Entrar a PIA
         </Button>
       </div>
 
@@ -87,7 +87,7 @@ const totals = getCourseTotals();
         const fcCount = subj.trimesters.reduce((acc, t) => acc + t.flashcards.length, 0);
         return (
           <GradientBorder radius="var(--radius-2xl)" class="subject-gb" >
-            <article class="subject-card" data-subject-slug={subj.slug} data-total-items={qCount + fcCount} data-reveal>
+            <a href={`/asignatura/${subj.slug}/`} class="subject-card" data-subject-slug={subj.slug} data-total-items={qCount + fcCount} data-reveal>
               <div class="subject-head">
                 <div class="subject-icon" style={`--subj-accent: ${subj.accentHex};`}>
                   <SubjectIcon name={subj.icon} size={24} />
@@ -100,9 +100,7 @@ const totals = getCourseTotals();
                 </div>
               </div>
 
-              <h3 class="subject-title">
-                <a href={`/asignatura/${subj.slug}/`}>{subj.name}</a>
-              </h3>
+              <h3 class="subject-title">{subj.name}</h3>
               <p class="subject-desc">{subj.description}</p>
 
               <div class="subject-counts mono">
@@ -121,24 +119,11 @@ const totals = getCourseTotals();
                 </div>
               </div>
 
-              <div class="subject-actions">
-                <Button href={`/asignatura/${subj.slug}/test/`} variant="primary" class="flex-1">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <path d="M9 11l3 3L22 4" /><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11" />
-                  </svg>
-                  Tipo Test
-                </Button>
-                <Button href={`/asignatura/${subj.slug}/flashcards/`} variant="secondary" class="flex-1">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <rect x="2" y="6" width="20" height="12" rx="2" /><path d="M12 12h.01" />
-                  </svg>
-                  Flashcards
-                </Button>
-                <a href={`/asignatura/${subj.slug}/`} class="wf-btn wf-btn--ghost" aria-label={`Ver detalles de ${subj.shortName}`}>
-                  Temario
-                </a>
+              <div class="subject-enter">
+                <span>Entrar al temario</span>
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
               </div>
-            </article>
+            </a>
           </GradientBorder>
         );
       })}
@@ -334,6 +319,8 @@ const totals = getCourseTotals();
   .subject-gb { height: 100%; }
   .subject-card {
     height: 100%;
+    text-decoration: none;
+    color: inherit;
     background: var(--color-surface);
     border: 1px solid var(--color-border);
     border-radius: var(--radius-2xl);
@@ -341,11 +328,12 @@ const totals = getCourseTotals();
     display: flex;
     flex-direction: column;
     gap: 0.95rem;
-    transition: transform var(--transition-base), box-shadow var(--transition-base);
+    transition: transform var(--transition-base), box-shadow var(--transition-base), border-color var(--transition-fast);
   }
   .subject-gb:hover .subject-card {
-    transform: translateY(-2px);
+    transform: translate3d(0, -3px, 0);
     box-shadow: var(--shadow-lg);
+    border-color: var(--color-primary);
   }
   .subject-head {
     display: flex;
@@ -382,9 +370,8 @@ const totals = getCourseTotals();
     font-size: 0.72rem;
     color: var(--color-text-muted);
   }
-  .subject-title { font-size: 1.3rem; }
-  .subject-title a { text-decoration: none; }
-  .subject-title a:hover { color: var(--color-primary); }
+  .subject-title { font-size: 1.3rem; transition: color var(--transition-fast); }
+  .subject-gb:hover .subject-title { color: var(--color-cyan-fg); }
   .subject-desc {
     color: var(--color-text-muted);
     font-size: 0.92rem;
@@ -426,13 +413,23 @@ const totals = getCourseTotals();
     background: linear-gradient(90deg, #36ae6e, #2cbce9);
     transition: width 0.35s ease;
   }
-  .subject-actions {
-    display: flex;
-    gap: 0.6rem;
-    flex-wrap: wrap;
+  .subject-enter {
     margin-top: 0.35rem;
+    padding-top: 0.85rem;
+    border-top: 1px solid var(--color-border-muted);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: var(--color-cyan-fg);
   }
-  .flex-1 { flex: 1 1 auto; }
+  .subject-enter svg {
+    transition: transform 0.22s cubic-bezier(0.34, 1.56, 0.64, 1);
+  }
+  .subject-gb:hover .subject-enter svg {
+    transform: translate3d(4px, 0, 0);
+  }
 
   .features-grid {
     display: grid;

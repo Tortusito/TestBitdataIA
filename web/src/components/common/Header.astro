@@ -22,7 +22,7 @@ const currentPath = Astro.url.pathname.replace(/\/+$/, '') || '/';
         const active =
           cleanHref === '/'
             ? currentPath === '/'
-            : currentPath.startsWith(cleanHref.replace(/\/test$/, ''));
+            : currentPath.startsWith(cleanHref);
         return (
           <a href={item.href} class:list={['nav-link', { 'is-active': active }]}>
             {item.label}
