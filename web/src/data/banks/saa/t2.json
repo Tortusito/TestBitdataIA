@@ -1,0 +1,20 @@
+{
+  "trimesterId": "t2",
+  "trimesterLabel": "2.º Trimestre",
+  "units": [
+    {
+      "id": "UD4",
+      "title": "Tema 4 · Próximamente"
+    },
+    {
+      "id": "UD5",
+      "title": "Tema 5 · Próximamente"
+    },
+    {
+      "id": "UD6",
+      "title": "Tema 6 · Próximamente"
+    }
+  ],
+  "questions": [],
+  "flashcards": []
+}

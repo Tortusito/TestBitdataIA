@@ -62,12 +62,13 @@ const totalCards = subject.trimesters.reduce((a, t) => a + t.flashcards.length, 
     <div class="fc-filters">
       <div class="fc-units-wrap">
         <div class="fc-subhead">
-          <strong>Temas incluidos</strong>
+          <strong>Trimestres y temas incluidos</strong>
           <div class="fc-mini-btns">
             <button type="button" id="fc-all-units" class="wf-btn wf-btn--ghost btn-xs">Todos</button>
             <button type="button" id="fc-none-units" class="wf-btn wf-btn--ghost btn-xs">Ninguno</button>
           </div>
         </div>
+        <div id="fc-trimester-pills" class="chip-row" style="margin-bottom:0.65rem;"></div>
         <div id="fc-units-list" class="fc-units-list"></div>
       </div>
 
@@ -222,15 +223,20 @@ const totalCards = subject.trimesters.reduce((a, t) => a + t.flashcards.length, 
     const MARKS_KEY = `testbitdataia_v1_fcmarks_${payload.slug}`;
 
     const allCards: EnrichedFC[] = [];
-    const unitListData: Array<{ key: string; unitId: string; title: string; count: number }> = [];
+    const unitListData: Array<{ trimId: string; trimLabel: string; key: string; unitId: string; title: string; count: number }> = [];
 
     for (const trim of payload.trimesters) {
       const titleMap = new Map(trim.units.map((u) => [u.id, u.title]));
       for (const u of trim.units) {
         const count = trim.flashcards.filter((c) => c.unit === u.id).length;
-        if (count > 0) {
-          unitListData.push({ key: `${trim.id}:${u.id}`, unitId: u.id, title: u.title, count });
-        }
+        unitListData.push({
+          trimId: trim.id,
+          trimLabel: trim.label,
+          key: `${trim.id}:${u.id}`,
+          unitId: u.id,
+          title: u.title,
+          count,
+        });
       }
       for (const fc of trim.flashcards) {
         allCards.push({
@@ -246,35 +252,85 @@ const totalCards = subject.trimesters.reduce((a, t) => a + t.flashcards.length, 
       marks = JSON.parse(localStorage.getItem(MARKS_KEY) || '{}') || {};
     } catch {}
 
-    const selectedKeys = new Set(unitListData.map((u) => u.key));
+    const params = new URLSearchParams(window.location.search);
+    const paramTrim = params.get('trim');
+    const activeTrimsByDefault = payload.trimesters.filter((t) => t.flashcards.length > 0).map((t) => t.id);
+    const selectedTrims = new Set<string>(
+      paramTrim && payload.trimesters.some((t) => t.id === paramTrim)
+        ? [paramTrim]
+        : (activeTrimsByDefault.length ? activeTrimsByDefault : [payload.trimesters[0]?.id].filter(Boolean))
+    );
+
+    const selectedKeys = new Set(
+      unitListData.filter((u) => selectedTrims.has(u.trimId) && u.count > 0).map((u) => u.key)
+    );
     let deck: EnrichedFC[] = [];
     let pos = 0;
     let flipped = false;
 
     const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
+    const trimPillsEl = $('fc-trimester-pills');
     const unitsListEl = $('fc-units-list');
 
     function saveMarks() {
       try { localStorage.setItem(MARKS_KEY, JSON.stringify(marks)); } catch {}
     }
 
-    function renderUnitCheckboxes() {
-      unitsListEl.replaceChildren();
-      for (const u of unitListData) {
+    function renderTrimesterPills() {
+      trimPillsEl.replaceChildren();
+      for (const trim of payload.trimesters) {
         const label = document.createElement('label');
         label.className = 'check-pill';
         const cb = document.createElement('input');
         cb.type = 'checkbox';
-        cb.checked = selectedKeys.has(u.key);
+        cb.checked = selectedTrims.has(trim.id);
         cb.addEventListener('change', () => {
-          if (cb.checked) selectedKeys.add(u.key);
-          else selectedKeys.delete(u.key);
+          if (cb.checked) selectedTrims.add(trim.id);
+          else selectedTrims.delete(trim.id);
+          selectedKeys.clear();
+          unitListData
+            .filter((u) => selectedTrims.has(u.trimId) && u.count > 0)
+            .forEach((u) => selectedKeys.add(u.key));
+          renderUnitCheckboxes();
           buildDeck(false);
         });
         const span = document.createElement('span');
-        span.textContent = `${u.unitId} · ${u.title} (${u.count})`;
+        span.textContent = `${trim.label} (${trim.flashcards.length})`;
         label.append(cb, span);
-        unitsListEl.appendChild(label);
+        trimPillsEl.appendChild(label);
+      }
+    }
+
+    function renderUnitCheckboxes() {
+      unitsListEl.replaceChildren();
+      for (const trim of payload.trimesters) {
+        if (!selectedTrims.has(trim.id)) continue;
+        const trimUnits = unitListData.filter((u) => u.trimId === trim.id);
+        const head = document.createElement('div');
+        head.className = 'fc-trim-head mono';
+        head.textContent = `${trim.label} · ${trimUnits.length} temas`;
+        unitsListEl.appendChild(head);
+
+        const row = document.createElement('div');
+        row.className = 'fc-trim-row';
+        for (const u of trimUnits) {
+          const label = document.createElement('label');
+          label.className = `check-pill${u.count === 0 ? ' is-empty' : ''}`;
+          const cb = document.createElement('input');
+          cb.type = 'checkbox';
+          cb.disabled = u.count === 0;
+          cb.checked = selectedKeys.has(u.key);
+          cb.addEventListener('change', () => {
+            if (cb.checked) selectedKeys.add(u.key);
+            else selectedKeys.delete(u.key);
+            buildDeck(false);
+          });
+          const span = document.createElement('span');
+          span.textContent = `${u.unitId} · ${u.title} (${u.count})`;
+          label.append(cb, span);
+          row.appendChild(label);
+        }
+        unitsListEl.appendChild(row);
       }
     }
 
@@ -380,7 +436,7 @@ const totalCards = subject.trimesters.reduce((a, t) => a + t.flashcards.length, 
     $('fc-mode').addEventListener('change', () => buildDeck(false));
 
     $('fc-all-units').addEventListener('click', () => {
-      unitListData.forEach((u) => selectedKeys.add(u.key));
+      unitListData.filter((u) => selectedTrims.has(u.trimId) && u.count > 0).forEach((u) => selectedKeys.add(u.key));
       renderUnitCheckboxes();
       buildDeck(false);
     });
@@ -490,6 +546,7 @@ const totalCards = subject.trimesters.reduce((a, t) => a + t.flashcards.length, 
     };
     document.addEventListener('keydown', onKey);
 
+    renderTrimesterPills();
     renderUnitCheckboxes();
     buildDeck(false);
   }
@@ -548,7 +605,11 @@ const totalCards = subject.trimesters.reduce((a, t) => a + t.flashcards.length, 
     font-size: 0.88rem;
   }
   .fc-mini-btns { display: flex; gap: 0.4rem; }
-  .fc-units-list { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+  .fc-units-list { display: flex; flex-direction: column; gap: 0.65rem; }
+  :global(.fc-trim-head) { font-size: 0.74rem; font-weight: 700; color: var(--color-cyan-fg); }
+  :global(.fc-trim-row) { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+  :global(.check-pill.is-empty) { opacity: 0.58; cursor: not-allowed; }
+  .chip-row { display: flex; flex-wrap: wrap; gap: 0.5rem; }
 
   .fc-mode-wrap { display: flex; flex-direction: column; gap: 0.75rem; }
   .field { display: flex; flex-direction: column; gap: 0.4rem; }

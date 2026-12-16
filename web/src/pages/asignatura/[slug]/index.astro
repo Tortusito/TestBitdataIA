@@ -63,47 +63,57 @@ const totalFC = subject.trimesters.reduce((a, t) => a + t.flashcards.length, 0);
   </section>
 
   <section class="container trims-section">
-    {subject.trimesters.map((trim) => (
-      <div class="trim-block" data-reveal>
-        <div class="trim-head">
-          <div>
-            <h2>{trim.trimesterLabel}</h2>
-            <p class="trim-meta mono">
-              {trim.questions.length} preguntas tipo test · {trim.flashcards.length} flashcards · {trim.units.length} unidades
-            </p>
+    {subject.trimesters.map((trim) => {
+      const hasContent = trim.questions.length + trim.flashcards.length > 0;
+      return (
+        <div class="trim-block" data-reveal>
+          <div class="trim-head">
+            <div>
+              <div class="trim-title-row">
+                <h2>{trim.trimesterLabel}</h2>
+                <span class:list={['trim-status mono', hasContent ? 'is-ready' : 'is-soon']}>
+                  {hasContent ? `${trim.units.length} temas activos` : `${trim.units.length} temas · Próximamente`}
+                </span>
+              </div>
+              <p class="trim-meta mono">
+                {trim.questions.length} preguntas tipo test · {trim.flashcards.length} flashcards · {trim.units.length} temas
+              </p>
+            </div>
+            {hasContent && (
+              <div class="trim-btns">
+                <Button href={`/asignatura/${subject.slug}/test/?trim=${trim.trimesterId}`} variant="secondary">
+                  Practicar Test
+                </Button>
+                <Button href={`/asignatura/${subject.slug}/flashcards/?trim=${trim.trimesterId}`} variant="ghost">
+                  Repasar Flashcards
+                </Button>
+              </div>
+            )}
           </div>
-          <div class="trim-btns">
-            <Button href={`/asignatura/${subject.slug}/test/?trim=${trim.trimesterId}`} variant="secondary">
-              Practicar Test
-            </Button>
-            <Button href={`/asignatura/${subject.slug}/flashcards/?trim=${trim.trimesterId}`} variant="ghost">
-              Repasar Flashcards
-            </Button>
-          </div>
-        </div>
 
-        {trim.units.length > 0 ? (
           <div class="units-grid" data-reveal-grid>
             {trim.units.map((u) => {
               const uq = trim.questions.filter((q) => q.unit === u.id).length;
               const ufc = trim.flashcards.filter((f) => f.unit === u.id).length;
-              return (
+              const unitReady = uq + ufc > 0;
+              return unitReady ? (
                 <a href={`/asignatura/${subject.slug}/test/?trim=${trim.trimesterId}&unit=${u.id}`} class="unit-card">
                   <span class="unit-id mono">{u.id}</span>
                   <h3>{u.title}</h3>
                   <p class="mono">{uq} test · {ufc} flashcards</p>
                 </a>
+              ) : (
+                <div class="unit-card is-soon">
+                  <span class="unit-id mono">{u.id}</span>
+                  <h3>{u.title}</h3>
+                  <p class="mono">0 test · 0 flashcards</p>
+                </div>
               );
             })}
           </div>
-        ) : (
-          <div class="empty-trim mono">
-            Sin preguntas cargadas todavía. Añádelas ejecutando:
-            <code>npm run import -- "ruta.html" --subject {subject.slug} --trimester {trim.trimesterId} --kind test</code>
-          </div>
-        )}
-      </div>
-    ))}
+        </div>
+      );
+    })}
   </section>
 </BaseLayout>
 
@@ -169,6 +179,28 @@ const totalFC = subject.trimesters.reduce((a, t) => a + t.flashcards.length, 0);
     gap: 1rem;
     margin-bottom: 1.25rem;
   }
+  .trim-title-row { display: flex; align-items: center; gap: 0.65rem; flex-wrap: wrap; }
+  .trim-status {
+    font-size: 0.72rem;
+    font-weight: 700;
+    padding: 0.22rem 0.65rem;
+    border-radius: var(--radius-full);
+    border: 1px solid var(--color-border);
+  }
+  .trim-status.is-ready {
+    background: var(--color-success-bg);
+    color: var(--color-success);
+    border-color: var(--color-success-bd);
+  }
+  .trim-status.is-soon {
+    background: var(--color-surface-alt);
+    color: var(--color-text-muted);
+  }
+  .unit-card.is-soon {
+    opacity: 0.68;
+    border-style: dashed;
+  }
+  .unit-card.is-soon:hover { transform: none; border-color: var(--color-border); }
   .trim-meta { font-size: 0.8rem; color: var(--color-text-muted); margin-top: 0.25rem; }
   .trim-btns { display: flex; gap: 0.6rem; flex-wrap: wrap; }
 

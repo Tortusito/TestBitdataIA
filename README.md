@@ -33,11 +33,11 @@ Diseñada con la identidad visual de **Victoria FP** en modo claro y oscuro, sin
 | Código | Asignatura | Preguntas Test | Flashcards 3D | Estado |
 | :--- | :--- | :---: | :---: | :--- |
 | `PIA` | Programación de Inteligencia Artificial | 126 | 90 | 1.er Trimestre completo |
-| `SAA` | Sistemas de Aprendizaje Automático | 110 | 60 | 1.ª Evaluación completa |
-| `MIA` | Modelos de Inteligencia Artificial | 90 | 80 | 1.er Trimestre completo |
-| `BDA` | Big Data Aplicado | 167 | 90 | 1.er Trimestre completo |
-| `SBD` | Sistemas de Big Data | — | — | Listo para importar |
-| **Total** | **5 módulos oficiales** | **493** | **320** | **813 ítems validados** |
+| `SAA` | Sistemas de Aprendizaje Automático | 110 | 60 | T1 activo · T2/T3 listos |
+| `MIA` | Modelos de Inteligencia Artificial | 90 | 80 | T1 activo · T2/T3 listos |
+| `BDA` | Big Data Aplicado | 167 | 90 | T1 activo · T2/T3 listos |
+| `SBD` | Sistemas de Big Data | 115 | 36 | T1 activo · T2/T3 listos |
+| **Total** | **5 módulos × 3 trimestres** | **608** | **356** | **964 ítems validados** |
 
 ---
 

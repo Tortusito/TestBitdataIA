@@ -85,7 +85,6 @@ const totals = getCourseTotals();
       {SUBJECTS.map((subj) => {
         const qCount = subj.trimesters.reduce((acc, t) => acc + t.questions.length, 0);
         const fcCount = subj.trimesters.reduce((acc, t) => acc + t.flashcards.length, 0);
-        const unitCount = subj.trimesters.reduce((acc, t) => acc + t.units.length, 0);
         return (
           <GradientBorder radius="var(--radius-2xl)" class="subject-gb" >
             <article class="subject-card" data-subject-slug={subj.slug} data-total-items={qCount + fcCount} data-reveal>
@@ -95,7 +94,9 @@ const totals = getCourseTotals();
                 </div>
                 <div class="subject-codes">
                   <span class="subj-code mono">{subj.code}</span>
-                  <span class="subj-trims mono">{subj.trimesters.map((t) => t.trimesterLabel).join(' · ')}</span>
+                  <span class="subj-trims mono">
+                    {subj.trimesters.filter((t) => t.questions.length + t.flashcards.length > 0).length} / {subj.trimesters.length} trimestres activos
+                  </span>
                 </div>
               </div>
 
@@ -105,15 +106,9 @@ const totals = getCourseTotals();
               <p class="subject-desc">{subj.description}</p>
 
               <div class="subject-counts mono">
-                {qCount + fcCount > 0 ? (
-                  <>
-                    <span>{qCount} preguntas test</span>
-                    <span>{fcCount} flashcards</span>
-                    <span>{unitCount} unidades</span>
-                  </>
-                ) : (
-                  <span>Pendiente de importar · Lista para T1/T2/T3</span>
-                )}
+                <span>{qCount} preguntas test</span>
+                <span>{fcCount} flashcards</span>
+                <span>{subj.trimesters.length} trimestres · 3 temas/trim.</span>
               </div>
 
               <div class="subject-progress" id={`prog-${subj.slug}`}>

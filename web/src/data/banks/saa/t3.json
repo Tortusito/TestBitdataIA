@@ -1,0 +1,20 @@
+{
+  "trimesterId": "t3",
+  "trimesterLabel": "3.er Trimestre",
+  "units": [
+    {
+      "id": "UD7",
+      "title": "Tema 7 · Próximamente"
+    },
+    {
+      "id": "UD8",
+      "title": "Tema 8 · Próximamente"
+    },
+    {
+      "id": "UD9",
+      "title": "Tema 9 · Próximamente"
+    }
+  ],
+  "questions": [],
+  "flashcards": []
+}

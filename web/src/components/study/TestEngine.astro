@@ -487,11 +487,12 @@ const totalQuestions = subject.trimesters.reduce((a, t) => a + t.questions.lengt
     const paramTrim = params.get('trim');
     const paramUnit = params.get('unit');
 
-    // Render trimester toggles
+    // Render trimester toggles (default: requested trim or trimesters with content)
+    const activeByDefault = payload.trimesters.filter((t) => t.questions.length > 0).map((t) => t.id);
     const selectedTrims = new Set<string>(
       paramTrim && payload.trimesters.some((t) => t.id === paramTrim)
         ? [paramTrim]
-        : payload.trimesters.map((t) => t.id)
+        : (activeByDefault.length ? activeByDefault : [payload.trimesters[0]?.id].filter(Boolean))
     );
 
     const selectedUnits = new Set<string>();
@@ -499,43 +500,50 @@ const totalQuestions = subject.trimesters.reduce((a, t) => a + t.questions.lengt
 
     function rebuildUnitCheckboxes() {
       unitsChecklistEl.replaceChildren();
-      const visibleUnits = new Map<string, { trimId: string; unitId: string; title: string; count: number }>();
+      const autoSelect = selectedUnits.size === 0;
 
       for (const trim of payload.trimesters) {
         if (!selectedTrims.has(trim.id)) continue;
+        const group = document.createElement('div');
+        group.className = 'trim-unit-group';
+
+        const groupHead = document.createElement('div');
+        groupHead.className = 'trim-unit-head mono';
+        groupHead.textContent = `${trim.label} · ${trim.units.length} temas`;
+        group.appendChild(groupHead);
+
+        const grid = document.createElement('div');
+        grid.className = 'trim-unit-grid';
+
         for (const u of trim.units) {
           const key = `${trim.id}:${u.id}`;
           const cnt = trim.questions.filter((q) => q.unit === u.id).length;
-          if (cnt > 0) {
-            visibleUnits.set(key, { trimId: trim.id, unitId: u.id, title: u.title, count: cnt });
-          }
-        }
-      }
 
-      if (selectedUnits.size === 0) {
-        for (const [key, meta] of visibleUnits.entries()) {
-          if (!paramUnit || meta.unitId === paramUnit) {
+          const label = document.createElement('label');
+          label.className = `unit-check${cnt === 0 ? ' is-empty' : ''}`;
+          const cb = document.createElement('input');
+          cb.type = 'checkbox';
+          cb.value = key;
+          cb.disabled = cnt === 0;
+
+          if (autoSelect && cnt > 0 && (!paramUnit || u.id === paramUnit)) {
             selectedUnits.add(key);
           }
-        }
-      }
 
-      for (const [key, meta] of visibleUnits.entries()) {
-        const label = document.createElement('label');
-        label.className = 'unit-check';
-        const cb = document.createElement('input');
-        cb.type = 'checkbox';
-        cb.value = key;
-        cb.checked = selectedUnits.has(key);
-        cb.addEventListener('change', () => {
-          if (cb.checked) selectedUnits.add(key);
-          else selectedUnits.delete(key);
-          updateSetupStats();
-        });
-        const span = document.createElement('span');
-        span.innerHTML = `<strong class="mono">${meta.unitId}</strong> · ${meta.title} <small class="mono">(${meta.count})</small>`;
-        label.append(cb, span);
-        unitsChecklistEl.appendChild(label);
+          cb.checked = selectedUnits.has(key);
+          cb.addEventListener('change', () => {
+            if (cb.checked) selectedUnits.add(key);
+            else selectedUnits.delete(key);
+            updateSetupStats();
+          });
+          const span = document.createElement('span');
+          span.innerHTML = `<strong class="mono">${u.id}</strong> · ${u.title} <small class="mono">(${cnt})</small>`;
+          label.append(cb, span);
+          grid.appendChild(label);
+        }
+
+        group.appendChild(grid);
+        unitsChecklistEl.appendChild(group);
       }
     }
 
@@ -1169,8 +1177,10 @@ const totalQuestions = subject.trimesters.reduce((a, t) => a + t.questions.lengt
     // Bind setup controls
     $('select-all-units').addEventListener('click', () => {
       unitsChecklistEl.querySelectorAll<HTMLInputElement>('input[type="checkbox"]').forEach((cb) => {
-        cb.checked = true;
-        selectedUnits.add(cb.value);
+        if (!cb.disabled) {
+          cb.checked = true;
+          selectedUnits.add(cb.value);
+        }
       });
       updateSetupStats();
     });
@@ -1549,10 +1559,29 @@ const totalQuestions = subject.trimesters.reduce((a, t) => a + t.questions.lengt
   .ra-hint { font-size: 0.75rem; color: var(--color-text-muted); }
 
   .units-checklist {
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+    margin-bottom: 0.75rem;
+  }
+  :global(.trim-unit-group) {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+  :global(.trim-unit-head) {
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: var(--color-cyan-fg);
+  }
+  :global(.trim-unit-grid) {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 0.65rem;
-    margin-bottom: 0.75rem;
+  }
+  :global(.unit-check.is-empty) {
+    opacity: 0.58;
+    cursor: not-allowed;
   }
   :global(.unit-check) {
     display: flex;
@@ -1887,9 +1916,10 @@ const totalQuestions = subject.trimesters.reduce((a, t) => a + t.questions.lengt
   :global(.rev-status) { font-size: 0.72rem; font-weight: 700; }
 
   @media (max-width: 860px) {
-    .setup-grid-2, .setup-grid-3, .units-checklist, .mode-cards, .results-stats, .breakdown-grid {
+    .setup-grid-2, .setup-grid-3, .mode-cards, .results-stats, .breakdown-grid {
       grid-template-columns: 1fr;
     }
+    :global(.trim-unit-grid) { grid-template-columns: 1fr; }
     .progress-shell { border-radius: var(--radius-xl); flex-wrap: wrap; }
   }
 </style>

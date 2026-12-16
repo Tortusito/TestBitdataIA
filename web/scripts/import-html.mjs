@@ -39,9 +39,9 @@ function extractArray(rawText) {
     const parsed = JSON.parse(trimmed);
     return Array.isArray(parsed) ? parsed : parsed.questions || parsed.flashcards || [];
   }
-  const match = rawText.match(/const\s+(?:BANK|ALL|QUESTIONS|CARDS)\s*=\s*(\[[\s\S]*?\])(?:\s*\.map|\s*;)/);
+  const match = rawText.match(/const\s+(?:BANK|ALL|QUESTIONS|CARDS|DATA)\s*=\s*(\[[\s\S]*?\])(?:\s*\.map|\s*;)/);
   if (!match) {
-    throw new Error('No se encontró array JSON (const BANK = [...] o const ALL = [...]) en el HTML.');
+    throw new Error('No se encontró array JSON (const BANK/ALL/DATA = [...]) en el HTML.');
   }
   return JSON.parse(match[1]);
 }
@@ -75,6 +75,21 @@ function normalizeQuestion(raw, subject, trimester, idx) {
 }
 
 function normalizeFlashcard(raw, subject, trimester, idx) {
+  if (Array.isArray(raw)) {
+    const [rawUnit, rawRa, rawQ, rawA] = raw;
+    const unit = normalizeUnit(rawUnit ?? 'UD1');
+    const ra = String(rawRa ?? '').trim();
+    const id = `${subject}-${trimester}-fc-${idx + 1}`.toLowerCase();
+    if (!rawQ || !rawA) throw new Error(`Flashcard array inválida en índice ${idx}`);
+    return {
+      id,
+      unit,
+      topic: '',
+      ra,
+      q: String(rawQ).trim(),
+      a: String(rawA).trim(),
+    };
+  }
   const unit = normalizeUnit(raw.unit ?? raw.t ?? 'UD1');
   const topic = String(raw.topic ?? raw.unitTitle ?? '').trim();
   const ra = String(raw.ra ?? '').trim();

@@ -1,7 +1,2035 @@
 {
   "trimesterId": "t1",
   "trimesterLabel": "1.er Trimestre",
-  "units": [],
-  "questions": [],
-  "flashcards": []
+  "units": [
+    {
+      "id": "UD1",
+      "title": "Fundamentos de Sistemas Big Data"
+    },
+    {
+      "id": "UD2",
+      "title": "Ingesta, formatos, pipelines y calidad"
+    },
+    {
+      "id": "UD3",
+      "title": "Almacenamiento distribuido, Cloud y Data Lake"
+    }
+  ],
+  "questions": [
+    {
+      "id": "sistemas-big-data-t1-q-1-1",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué describe mejor Big Data?",
+      "options": [
+        "Datos que por volumen, velocidad o variedad requieren técnicas específicas",
+        "Cualquier hoja con más de 100 filas",
+        "Solo datos en la nube",
+        "Solo redes sociales"
+      ],
+      "answer": 0,
+      "explanation": "Big Data aparece cuando las características de los datos exigen técnicas y tecnologías específicas."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-1-2",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Cuáles son las 5 V?",
+      "options": [
+        "Volumen, Velocidad, Variedad, Veracidad y Valor",
+        "Volumen, Visión, Variación, Validación y Valor",
+        "Velocidad, Valor, Virtualización, Volumen y Visión",
+        "Variedad, Vector, Volumen, Visibilidad y Veracidad"
+      ],
+      "answer": 0,
+      "explanation": "Las 5 V son Volumen, Velocidad, Variedad, Veracidad y Valor."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-1-3",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué representa la Veracidad?",
+      "options": [
+        "Calidad y fiabilidad de los datos",
+        "Rapidez de llegada",
+        "Cantidad de datos",
+        "Beneficio económico"
+      ],
+      "answer": 0,
+      "explanation": "Veracidad indica si los datos son fiables, correctos y precisos."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-1-4",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué significa obtener Valor?",
+      "options": [
+        "Convertir datos en información útil para decidir",
+        "Guardar todos los registros",
+        "Duplicar datos",
+        "Procesar siempre en tiempo real"
+      ],
+      "answer": 0,
+      "explanation": "El valor surge cuando los datos ayudan a generar conocimiento o decisiones."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-1-5",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Diferencia principal entre batch y streaming?",
+      "options": [
+        "Batch procesa lotes y streaming procesa según llegan los datos",
+        "Batch siempre es más rápido",
+        "Streaming solo sirve para imágenes",
+        "Batch no necesita almacenamiento"
+      ],
+      "answer": 0,
+      "explanation": "Batch trabaja con lotes; streaming con flujos continuos o casi en tiempo real."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-1-6",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Ejemplo típico de streaming?",
+      "options": [
+        "Detección de fraude en transacciones",
+        "Informe mensual",
+        "Copia de seguridad anual",
+        "Revisión trimestral manual"
+      ],
+      "answer": 0,
+      "explanation": "La detección de fraude exige reaccionar conforme llegan las transacciones."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-1-7",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué tipo de dato es JSON?",
+      "options": [
+        "Semiestructurado",
+        "Estructurado rígido",
+        "No estructurado",
+        "Binario"
+      ],
+      "answer": 0,
+      "explanation": "JSON tiene estructura, pero no un esquema tabular rígido."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-1-8",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Ejemplo de dato no estructurado?",
+      "options": [
+        "Vídeo",
+        "Tabla SQL",
+        "CSV",
+        "Hoja con columnas"
+      ],
+      "answer": 0,
+      "explanation": "Vídeos, imágenes y audio suelen ser datos no estructurados."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-1-9",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué problema aparece si un registro se repite?",
+      "options": [
+        "Duplicado",
+        "Latencia",
+        "Escalabilidad",
+        "Streaming"
+      ],
+      "answer": 0,
+      "explanation": "Un dato repetido es un duplicado."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-1-10",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué significa limpiar datos?",
+      "options": [
+        "Corregir errores, nulos, duplicados y formatos",
+        "Borrar datos antiguos",
+        "Convertir todo a texto",
+        "Moverlos a otro servidor"
+      ],
+      "answer": 0,
+      "explanation": "La limpieza mejora la calidad antes del análisis."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-1-11",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué significa transformar datos?",
+      "options": [
+        "Modificar forma o estructura para facilitar análisis",
+        "Eliminar la mitad",
+        "Copiar sin cambios",
+        "Mostrar un gráfico"
+      ],
+      "answer": 0,
+      "explanation": "Transformar incluye convertir tipos, crear columnas, normalizar o agrupar."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-1-12",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Para qué sirve combinar fuentes?",
+      "options": [
+        "Obtener una visión más completa",
+        "Reducir siempre variables",
+        "Evitar identificadores",
+        "Convertir datos en imágenes"
+      ],
+      "answer": 0,
+      "explanation": "Integrar fuentes enriquece el análisis con más contexto."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-1-13",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es un dataset?",
+      "options": [
+        "Colección organizada de datos",
+        "Servidor físico",
+        "Algoritmo de clustering",
+        "Dashboard"
+      ],
+      "answer": 0,
+      "explanation": "Un dataset es un conjunto organizado de registros y variables."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-1-14",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Para qué sirve un JOIN?",
+      "options": [
+        "Unir tablas relacionadas mediante claves",
+        "Eliminar todos los duplicados",
+        "Convertir CSV en vídeo",
+        "Crear clústeres"
+      ],
+      "answer": 0,
+      "explanation": "JOIN relaciona tablas mediante campos comunes."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-1-15",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué pregunta responde el análisis descriptivo?",
+      "options": [
+        "¿Qué ha pasado?",
+        "¿Por qué ha pasado?",
+        "¿Qué pasará seguro?",
+        "¿Qué servidor comprar?"
+      ],
+      "answer": 0,
+      "explanation": "El análisis descriptivo resume lo ocurrido."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-1-16",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué pregunta responde el diagnóstico?",
+      "options": [
+        "¿Por qué ha pasado?",
+        "¿Qué ha pasado?",
+        "¿Qué pasará?",
+        "¿Dónde guardar datos?"
+      ],
+      "answer": 0,
+      "explanation": "El análisis diagnóstico busca causas."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-1-17",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué pretende el análisis predictivo?",
+      "options": [
+        "Estimar qué podría ocurrir",
+        "Explicar solo el pasado",
+        "Eliminar datos erróneos",
+        "Crear usuarios"
+      ],
+      "answer": 0,
+      "explanation": "Usa patrones históricos para estimar resultados futuros."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-1-18",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es la escalabilidad?",
+      "options": [
+        "Capacidad de crecer para manejar más carga",
+        "Velocidad de una consulta",
+        "Precisión del modelo",
+        "Número de gráficos"
+      ],
+      "answer": 0,
+      "explanation": "La escalabilidad permite aumentar capacidad cuando crecen datos o usuarios."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-1-19",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es escalar verticalmente?",
+      "options": [
+        "Añadir recursos a una misma máquina",
+        "Añadir más máquinas",
+        "Reducir RAM",
+        "Dividir un dataset"
+      ],
+      "answer": 0,
+      "explanation": "Scale up = hacer más potente una máquina."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-1-20",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es escalar horizontalmente?",
+      "options": [
+        "Añadir más máquinas y repartir trabajo",
+        "Añadir RAM a un servidor",
+        "Reducir nodos",
+        "Ejecutar en un solo núcleo"
+      ],
+      "answer": 0,
+      "explanation": "Scale out = añadir nodos."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-1-21",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es un clúster?",
+      "options": [
+        "Conjunto de máquinas que colaboran",
+        "Tabla duplicada",
+        "Gráfico",
+        "Lenguaje"
+      ],
+      "answer": 0,
+      "explanation": "Un clúster agrupa nodos que cooperan."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-1-22",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué hace un nodo coordinador?",
+      "options": [
+        "Gestiona y reparte trabajo",
+        "Procesa todo solo",
+        "Elimina la red",
+        "Sustituye almacenamiento"
+      ],
+      "answer": 0,
+      "explanation": "Coordina tareas y nodos trabajadores."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-1-23",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Ventaja del almacenamiento distribuido?",
+      "options": [
+        "Reparte datos entre máquinas y mejora disponibilidad",
+        "Obliga a un solo disco",
+        "Evita copias",
+        "Impide grandes volúmenes"
+      ],
+      "answer": 0,
+      "explanation": "Distribuir permite crecer y mantener disponibilidad."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-1-24",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué es tolerancia a fallos?",
+      "options": [
+        "Seguir funcionando aunque falle un componente",
+        "Evitar errores humanos",
+        "Reducir dataset",
+        "Procesar solo datos correctos"
+      ],
+      "answer": 0,
+      "explanation": "La redundancia permite continuar incluso con fallos."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-1-25",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué mide la latencia?",
+      "options": [
+        "Tiempo de respuesta",
+        "Datos procesados por segundo",
+        "Coste mensual",
+        "Calidad del dataset"
+      ],
+      "answer": 0,
+      "explanation": "Latencia = tiempo de respuesta."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-1-26",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué mide el throughput?",
+      "options": [
+        "Cantidad procesada por unidad de tiempo",
+        "Tiempo de una petición",
+        "Errores del dataset",
+        "Usuarios conectados"
+      ],
+      "answer": 0,
+      "explanation": "Throughput mide capacidad de procesamiento."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-1-27",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Para qué se usa Python aquí?",
+      "options": [
+        "Leer, limpiar, transformar y analizar datos",
+        "Diseñar centros de datos",
+        "Sustituir todas las BD",
+        "Solo crear webs"
+      ],
+      "answer": 0,
+      "explanation": "Python es versátil para análisis y manipulación de datos."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-1-28",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Para qué destaca R?",
+      "options": [
+        "Estadística y visualización",
+        "Redes",
+        "Diseño gráfico",
+        "Control de versiones"
+      ],
+      "answer": 0,
+      "explanation": "R destaca en estadística y visualización."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-1-29",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Para qué sirve SQL?",
+      "options": [
+        "Consultar, filtrar, ordenar y unir datos",
+        "Crear presentaciones",
+        "Solo IA",
+        "Monitorizar sensores sin BD"
+      ],
+      "answer": 0,
+      "explanation": "SQL es el lenguaje estándar de bases de datos relacionales."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-1-30",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Ventaja de Google Colab?",
+      "options": [
+        "Ejecutar notebooks en la nube sin instalar",
+        "Solo funciona offline",
+        "No admite Python",
+        "Necesita servidor propio"
+      ],
+      "answer": 0,
+      "explanation": "Colab funciona desde navegador y facilita prácticas."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-1-31",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué caracteriza KNIME?",
+      "options": [
+        "Flujos visuales mediante nodos",
+        "Solo imágenes",
+        "Sistema operativo",
+        "Base de datos"
+      ],
+      "answer": 0,
+      "explanation": "KNIME permite diseñar procesos visualmente."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-1-32",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Para qué sirve Power BI?",
+      "options": [
+        "Dashboards e informes interactivos",
+        "Sistema de ficheros distribuido",
+        "Gestionar RAM",
+        "Compilar Java"
+      ],
+      "answer": 0,
+      "explanation": "Power BI está orientado a visualización y toma de decisiones."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-1-33",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué caracteriza Apache Spark?",
+      "options": [
+        "Procesamiento distribuido y rápido",
+        "Solo hojas de cálculo",
+        "Almacenamiento local",
+        "Crear PDF"
+      ],
+      "answer": 0,
+      "explanation": "Spark procesa grandes volúmenes de forma distribuida."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-1-34",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué relación tiene Hadoop con Big Data?",
+      "options": [
+        "Ecosistema de almacenamiento y procesamiento distribuido",
+        "Editor de texto",
+        "Herramienta de presentaciones",
+        "API de mapas"
+      ],
+      "answer": 0,
+      "explanation": "Hadoop incluye tecnologías como HDFS y MapReduce."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-1-35",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "",
+      "q": "¿Qué criterios importan al elegir una fuente?",
+      "options": [
+        "Relevancia, actualización, formato, calidad y permisos",
+        "Color del logo",
+        "Nombre corto",
+        "Que sea del mismo país"
+      ],
+      "answer": 0,
+      "explanation": "Una fuente fiable debe evaluarse por relevancia, actualidad, accesibilidad, calidad y permisos."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-2-1",
+      "unit": "UD2",
+      "topic": "Fuentes y formatos",
+      "ra": "",
+      "q": "¿Qué se considera una fuente interna de datos en una tienda online?",
+      "options": [
+        "La base de datos de sus pedidos",
+        "Una API meteorológica pública",
+        "Un informe de otro comercio",
+        "Un repositorio gubernamental"
+      ],
+      "answer": 0,
+      "explanation": "Los pedidos registrados por la propia tienda son información generada dentro de la organización."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-2-2",
+      "unit": "UD2",
+      "topic": "Fuentes y formatos",
+      "ra": "",
+      "q": "¿Cuál de estos ejemplos es una fuente externa?",
+      "options": [
+        "El historial de accesos de empleados",
+        "Los registros del TPV de la tienda",
+        "Los datos abiertos de la AEMET",
+        "La tabla interna de clientes"
+      ],
+      "answer": 2,
+      "explanation": "Los datos meteorológicos proceden de una entidad externa, aunque la empresa pueda utilizarlos."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-2-3",
+      "unit": "UD2",
+      "topic": "Fuentes y formatos",
+      "ra": "",
+      "q": "¿Qué caracteriza normalmente a un archivo CSV?",
+      "options": [
+        "Solo puede almacenar imágenes",
+        "Representa filas con campos separados por delimitadores",
+        "Requiere una conexión permanente a Internet",
+        "Solo se utiliza en bases de datos NoSQL"
+      ],
+      "answer": 1,
+      "explanation": "CSV es texto tabular: cada fila suele representar un registro y los campos se separan por comas, punto y coma u otros delimitadores."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-2-4",
+      "unit": "UD2",
+      "topic": "Fuentes y formatos",
+      "ra": "",
+      "q": "¿Qué formato encaja mejor con un evento que contiene usuario, acción y fecha?",
+      "options": [
+        "PNG",
+        "MP3",
+        "JSON",
+        "JPEG"
+      ],
+      "answer": 2,
+      "explanation": "JSON representa datos estructurados o semiestructurados mediante pares clave-valor y estructuras anidadas."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-2-5",
+      "unit": "UD2",
+      "topic": "Fuentes y formatos",
+      "ra": "",
+      "q": "¿Qué es un log?",
+      "options": [
+        "Una contraseña secreta del servidor",
+        "Un registro de sucesos como accesos, errores y eventos",
+        "Una copia gráfica de un dashboard",
+        "Un algoritmo de agrupamiento"
+      ],
+      "answer": 1,
+      "explanation": "Los logs permiten reconstruir lo que ha sucedido en un sistema y detectar incidencias."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-2-6",
+      "unit": "UD2",
+      "topic": "Fuentes y formatos",
+      "ra": "",
+      "q": "¿Qué dispositivo puede generar datos de IoT?",
+      "options": [
+        "Un sensor de temperatura conectado",
+        "Una hoja de papel sin digitalizar",
+        "Un archivador físico",
+        "Un póster impreso"
+      ],
+      "answer": 0,
+      "explanation": "Los sensores conectados envían mediciones como temperatura, ubicación o consumo."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-2-7",
+      "unit": "UD2",
+      "topic": "Fuentes y formatos",
+      "ra": "",
+      "q": "¿Para qué sirve una clave primaria o identificador estable?",
+      "options": [
+        "Para colorear una tabla",
+        "Para ordenar usuarios por importancia",
+        "Para distinguir registros y relacionarlos sin depender solo de nombres",
+        "Para encriptar automáticamente cualquier archivo"
+      ],
+      "answer": 2,
+      "explanation": "Un ID estable identifica registros y ayuda a enlazar tablas; los nombres pueden repetirse o variar."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-2-8",
+      "unit": "UD2",
+      "topic": "Fuentes y formatos",
+      "ra": "",
+      "q": "Una web publica datos y quieres extraerlos automáticamente. ¿Qué deberías comprobar?",
+      "options": [
+        "Solo que el diseño web sea atractivo",
+        "Permisos, condiciones de uso y protección de datos",
+        "Que la página tenga una red social",
+        "Que el contenido tenga imágenes"
+      ],
+      "answer": 1,
+      "explanation": "La extracción web debe respetar la normativa, permisos, privacidad y condiciones del sitio."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-2-9",
+      "unit": "UD2",
+      "topic": "Ingesta y APIs",
+      "ra": "",
+      "q": "¿Qué significa ingestar datos?",
+      "options": [
+        "Visualizarlos siempre en un gráfico",
+        "Capturarlos y trasladarlos desde una fuente hacia un destino",
+        "Borrarlos después de utilizarlos",
+        "Convertirlos obligatoriamente en PDF"
+      ],
+      "answer": 1,
+      "explanation": "La ingesta se ocupa de recibir o transportar datos; el análisis puede hacerse más adelante."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-2-10",
+      "unit": "UD2",
+      "topic": "Ingesta y APIs",
+      "ra": "",
+      "q": "¿Qué escenario encaja mejor con ingesta batch (por lotes)?",
+      "options": [
+        "Mostrar un mensaje de chat al instante",
+        "Detectar un incendio al segundo",
+        "Cargar cada noche las ventas del día",
+        "Actualizar la posición del coche en vivo"
+      ],
+      "answer": 2,
+      "explanation": "En batch los registros se agrupan y procesan a intervalos programados."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-2-11",
+      "unit": "UD2",
+      "topic": "Ingesta y APIs",
+      "ra": "",
+      "q": "¿Cuál es un ejemplo típico de streaming?",
+      "options": [
+        "Enviar todos los informes el domingo",
+        "Recibir eventos de un directo mientras suceden",
+        "Archivar un DVD cada año",
+        "Actualizar manualmente una hoja mensual"
+      ],
+      "answer": 1,
+      "explanation": "Streaming procesa o mueve eventos conforme van llegando, con una latencia habitualmente baja."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-2-12",
+      "unit": "UD2",
+      "topic": "Ingesta y APIs",
+      "ra": "",
+      "q": "¿Qué mide la latencia de un pipeline de ingesta?",
+      "options": [
+        "El número total de tablas",
+        "El tiempo entre un evento y su disponibilidad",
+        "El precio de la nube por gigabyte",
+        "La cantidad de algoritmos usados"
+      ],
+      "answer": 1,
+      "explanation": "La latencia es el retraso entre que sucede o se emite un evento y puede utilizarse en el destino."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-2-13",
+      "unit": "UD2",
+      "topic": "Ingesta y APIs",
+      "ra": "",
+      "q": "¿Qué diferencia hay entre push y pull?",
+      "options": [
+        "Push: el destino pide; pull: la fuente envía",
+        "Push: la fuente envía; pull: el destino solicita",
+        "Push solo sirve para imágenes",
+        "No hay diferencia técnica"
+      ],
+      "answer": 1,
+      "explanation": "Push suele iniciarlo la fuente y pull el receptor al consultar o descargar."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-2-14",
+      "unit": "UD2",
+      "topic": "Ingesta y APIs",
+      "ra": "",
+      "q": "¿Qué método HTTP se emplea normalmente para consultar un recurso sin modificarlo?",
+      "options": [
+        "DELETE",
+        "POST",
+        "PATCH",
+        "GET"
+      ],
+      "answer": 3,
+      "explanation": "GET se usa normalmente para recuperar recursos; POST suele utilizarse para enviar datos o solicitar operaciones."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-2-15",
+      "unit": "UD2",
+      "topic": "Ingesta y APIs",
+      "ra": "",
+      "q": "Una API devuelve HTTP 429. ¿Qué está indicando?",
+      "options": [
+        "Petición correcta",
+        "No se encontró la página",
+        "Se superó un límite de solicitudes",
+        "Error de sintaxis en Python"
+      ],
+      "answer": 2,
+      "explanation": "429 Too Many Requests expresa limitación por exceso de peticiones; puede requerir esperar y reintentar."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-2-16",
+      "unit": "UD2",
+      "topic": "Ingesta y APIs",
+      "ra": "",
+      "q": "¿Para qué sirve la paginación en una API?",
+      "options": [
+        "Para entregar grandes listas por partes",
+        "Para añadir contraseñas a los datos",
+        "Para entrenar redes neuronales",
+        "Para eliminar automáticamente duplicados"
+      ],
+      "answer": 0,
+      "explanation": "La paginación permite pedir conjuntos manejables en lugar de descargar miles de resultados de una sola vez."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-2-17",
+      "unit": "UD2",
+      "topic": "Ingesta y APIs",
+      "ra": "",
+      "q": "Un envío se reintenta por un fallo de red. ¿Qué riesgo debe prevenirse?",
+      "options": [
+        "Que el reloj cambie",
+        "Que se registre dos veces la misma compra",
+        "Que todos los datos pasen a CSV",
+        "Que la URL se acorte"
+      ],
+      "answer": 1,
+      "explanation": "Los sistemas deben manejar reintentos e idempotencia para evitar operaciones duplicadas."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-2-18",
+      "unit": "UD2",
+      "topic": "Integración y calidad",
+      "ra": "",
+      "q": "Tenemos tablas de clientes y pedidos. ¿Qué operación relaciona sus filas mediante cliente_id?",
+      "options": [
+        "UNION",
+        "JOIN",
+        "ZIP",
+        "GROUP BY"
+      ],
+      "answer": 1,
+      "explanation": "JOIN combina columnas de registros relacionados usando una condición de correspondencia."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-2-19",
+      "unit": "UD2",
+      "topic": "Integración y calidad",
+      "ra": "",
+      "q": "¿Qué operación encaja para apilar ventas de enero y febrero con las mismas columnas?",
+      "options": [
+        "JOIN",
+        "DELETE",
+        "UNION ALL",
+        "ORDER BY"
+      ],
+      "answer": 2,
+      "explanation": "UNION ALL concatena filas de conjuntos compatibles y conserva los posibles duplicados."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-2-20",
+      "unit": "UD2",
+      "topic": "Integración y calidad",
+      "ra": "",
+      "q": "¿Qué harías con dos fechas equivalentes escritas como 28/10/26 y 2026-10-28?",
+      "options": [
+        "Elegir una al azar",
+        "Transformarlas a un formato de fecha consistente",
+        "Eliminarlas siempre",
+        "Convertirlas a euros"
+      ],
+      "answer": 1,
+      "explanation": "La normalización de formatos permite comparar y unir registros sin ambigüedad."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-2-21",
+      "unit": "UD2",
+      "topic": "Integración y calidad",
+      "ra": "",
+      "q": "¿Cuál es el problema de sumar 50 € con 5.000 céntimos sin transformar los datos?",
+      "options": [
+        "No se pueden representar en un dashboard",
+        "Se mezclan unidades y el resultado pierde sentido",
+        "Python obliga a usar KMeans",
+        "Los archivos JSON no admiten números"
+      ],
+      "answer": 1,
+      "explanation": "Antes de calcular hay que convertir ambas cantidades a la misma unidad."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-2-22",
+      "unit": "UD2",
+      "topic": "Integración y calidad",
+      "ra": "",
+      "q": "Si un registro contiene edad = 300, ¿cuál es la primera respuesta adecuada?",
+      "options": [
+        "Aceptarlo porque aparece en el fichero",
+        "Revisarlo como posible anomalía según las reglas del negocio",
+        "Sustituirlo siempre por 30 sin registrar nada",
+        "Usarlo para definir los grupos automáticamente"
+      ],
+      "answer": 1,
+      "explanation": "Un valor sospechoso debe validarse e investigarse; no se debe inventar una corrección."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-2-23",
+      "unit": "UD2",
+      "topic": "Integración y calidad",
+      "ra": "",
+      "q": "¿Qué dimensión de calidad mide si faltan datos obligatorios?",
+      "options": [
+        "Completitud",
+        "Actualidad",
+        "Estética",
+        "Latencia"
+      ],
+      "answer": 0,
+      "explanation": "La completitud evalúa la presencia de valores o registros necesarios."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-2-24",
+      "unit": "UD2",
+      "topic": "Integración y calidad",
+      "ra": "",
+      "q": "¿Qué dimensión de calidad busca evitar registros repetidos para la misma entidad?",
+      "options": [
+        "Actualidad",
+        "Unicidad",
+        "Legibilidad",
+        "Frecuencia"
+      ],
+      "answer": 1,
+      "explanation": "La unicidad verifica que las entidades o transacciones no aparezcan duplicadas indebidamente."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-2-25",
+      "unit": "UD2",
+      "topic": "Integración y calidad",
+      "ra": "",
+      "q": "¿Qué significa validar un esquema de datos?",
+      "options": [
+        "Comprobar campos, tipos, formatos y reglas esperadas",
+        "Diseñar un logotipo para la base de datos",
+        "Ordenar un dashboard por colores",
+        "Hacer más grande el archivo CSV"
+      ],
+      "answer": 0,
+      "explanation": "La validación de esquema impide que datos con estructura o valores inesperados pasen inadvertidos."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-2-26",
+      "unit": "UD2",
+      "topic": "Integración y calidad",
+      "ra": "",
+      "q": "¿Por qué es útil la trazabilidad (data lineage)?",
+      "options": [
+        "Porque hace que todos los registros sean correctos",
+        "Porque registra orígenes y transformaciones de los datos",
+        "Porque elimina la necesidad de seguridad",
+        "Porque reemplaza las copias de respaldo"
+      ],
+      "answer": 1,
+      "explanation": "La trazabilidad permite conocer de qué fuente procede cada dato y qué transformaciones ha sufrido."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-2-27",
+      "unit": "UD2",
+      "topic": "Pipelines y herramientas",
+      "ra": "",
+      "q": "¿Qué orden corresponde a ETL?",
+      "options": [
+        "Extraer → Transformar → Cargar",
+        "Extraer → Cargar → Transformar",
+        "Entrenar → Testear → Lanzar",
+        "Exportar → Transferir → Leer"
+      ],
+      "answer": 0,
+      "explanation": "ETL significa Extract, Transform, Load: transformar antes de cargar en el destino."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-2-28",
+      "unit": "UD2",
+      "topic": "Pipelines y herramientas",
+      "ra": "",
+      "q": "¿Qué orden corresponde a ELT?",
+      "options": [
+        "Extraer → Transformar → Cargar",
+        "Extraer → Cargar → Transformar",
+        "Evaluar → Limpiar → Testear",
+        "Ejecutar → Listar → Transferir"
+      ],
+      "answer": 1,
+      "explanation": "En ELT se carga el dato y después se transforma dentro de la plataforma de destino."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-2-29",
+      "unit": "UD2",
+      "topic": "Pipelines y herramientas",
+      "ra": "",
+      "q": "En una arquitectura Bronze–Silver–Gold, ¿qué suele contener Bronze?",
+      "options": [
+        "Solo indicadores ejecutivos",
+        "Datos brutos u originales conservados",
+        "Modelos ya desplegados",
+        "Solo dashboards publicados"
+      ],
+      "answer": 1,
+      "explanation": "Bronze preserva la información de entrada, frecuentemente con pocos cambios."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-2-30",
+      "unit": "UD2",
+      "topic": "Pipelines y herramientas",
+      "ra": "",
+      "q": "¿Qué suele hacer la capa Silver?",
+      "options": [
+        "Almacenar únicamente imágenes",
+        "Limpiar, tipificar y validar datos",
+        "Descartar todas las fuentes externas",
+        "Elegir colores para la web"
+      ],
+      "answer": 1,
+      "explanation": "Silver suele contener datos depurados y consistentes para facilitar su uso posterior."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-2-31",
+      "unit": "UD2",
+      "topic": "Pipelines y herramientas",
+      "ra": "",
+      "q": "¿Para qué se utiliza normalmente la capa Gold?",
+      "options": [
+        "Para conservar errores sin revisar",
+        "Para crear datos listos para análisis e informes",
+        "Para guardar contraseñas en texto plano",
+        "Para reemplazar la ingesta"
+      ],
+      "answer": 1,
+      "explanation": "Gold organiza conjuntos de datos útiles para indicadores, cuadros de mando y decisiones."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-2-32",
+      "unit": "UD2",
+      "topic": "Pipelines y herramientas",
+      "ra": "",
+      "q": "¿Qué es un pipeline de datos?",
+      "options": [
+        "Un esquema de cableado de un centro",
+        "Una secuencia conectada de operaciones que mueve o transforma datos",
+        "Una única hoja CSV sin procesos",
+        "Un tipo específico de clustering"
+      ],
+      "answer": 1,
+      "explanation": "Un pipeline encadena pasos como lectura, transformación, validación, almacenamiento y salida."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-2-33",
+      "unit": "UD2",
+      "topic": "Pipelines y herramientas",
+      "ra": "",
+      "q": "¿Cuál es el enfoque de KNIME en la práctica propuesta?",
+      "options": [
+        "Construir flujos mediante nodos visuales",
+        "Diseñar únicamente gráficos vectoriales",
+        "Administrar contraseñas de Internet",
+        "Sustituir por completo cualquier base de datos"
+      ],
+      "answer": 0,
+      "explanation": "KNIME permite conectar nodos para leer, limpiar, unir, agrupar y exportar datos."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-2-34",
+      "unit": "UD2",
+      "topic": "Pipelines y herramientas",
+      "ra": "",
+      "q": "En la UD se presentan Flume y Sqoop. ¿Cuál es una descripción correcta?",
+      "options": [
+        "Ambos son navegadores web",
+        "Flume se asoció a eventos/logs y Sqoop al intercambio SQL–Hadoop",
+        "Flume entrena KMeans y Sqoop hace dashboards",
+        "Ambos son métodos HTTP"
+      ],
+      "answer": 1,
+      "explanation": "Flume y Sqoop son tecnologías históricas del ecosistema Hadoop asociadas a ingesta de eventos y transferencia con bases relacionales."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-2-35",
+      "unit": "UD2",
+      "topic": "Seguridad y casos reales",
+      "ra": "",
+      "q": "Para analizar el tiempo de juego, ¿qué dato NO suele ser necesario?",
+      "options": [
+        "Minutos jugados por partida",
+        "Fecha de inicio de sesión",
+        "Identificador de jugador seudónimo",
+        "Nombre y apellidos completos del jugador"
+      ],
+      "answer": 3,
+      "explanation": "La minimización obliga a recoger solo la información necesaria para la finalidad legítima."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-2-36",
+      "unit": "UD2",
+      "topic": "Seguridad y casos reales",
+      "ra": "",
+      "q": "¿Qué afirmación sobre seudonimización es correcta?",
+      "options": [
+        "Convierte automáticamente los datos en anónimos",
+        "La persona puede seguir siendo identificable mediante información adicional",
+        "Obliga a compartir las claves públicamente",
+        "Elimina cualquier obligación de protección"
+      ],
+      "answer": 1,
+      "explanation": "Un identificador reemplazado puede seguir vinculándose a una persona; la seudonimización no equivale a anonimización."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-2-37",
+      "unit": "UD2",
+      "topic": "Seguridad y casos reales",
+      "ra": "",
+      "q": "¿Dónde debería guardarse una clave secreta de acceso a una API?",
+      "options": [
+        "En un repositorio público",
+        "Dentro de una captura subida a redes",
+        "En un sistema de secretos o variables de entorno bien gestionadas",
+        "En el título del archivo CSV"
+      ],
+      "answer": 2,
+      "explanation": "Las credenciales deben protegerse y no publicarse en código o documentos compartidos."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-2-38",
+      "unit": "UD2",
+      "topic": "Seguridad y casos reales",
+      "ra": "",
+      "q": "Un pipeline empieza a perder registros. ¿Qué indicador es especialmente útil?",
+      "options": [
+        "El color del dashboard",
+        "El porcentaje de registros perdidos y la tasa de errores",
+        "El número de iconos instalados",
+        "El nombre del director del proyecto"
+      ],
+      "answer": 1,
+      "explanation": "La monitorización de pérdidas, errores, retrasos y caudal ayuda a descubrir fallos operativos."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-2-39",
+      "unit": "UD2",
+      "topic": "Seguridad y casos reales",
+      "ra": "",
+      "q": "En EcoGame, una semana sin jugar significa necesariamente abandono definitivo?",
+      "options": [
+        "Sí, siempre",
+        "No: se necesita una definición operacional y contexto",
+        "Solo si el jugador usa Windows",
+        "Sí, pero solo en juegos gratuitos"
+      ],
+      "answer": 1,
+      "explanation": "La ausencia temporal no implica por sí misma abandono: hay que definir ventanas, comportamiento histórico y criterios medibles."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-2-40",
+      "unit": "UD2",
+      "topic": "Seguridad y casos reales",
+      "ra": "",
+      "q": "Si dos métricas aumentan a la vez, ¿qué conclusión es válida?",
+      "options": [
+        "Una causa necesariamente a la otra",
+        "La correlación demuestra el mecanismo causal",
+        "Existe una asociación, pero no se demuestra causalidad",
+        "Siempre hay un error en los datos"
+      ],
+      "answer": 2,
+      "explanation": "Correlación y causalidad no son equivalentes; pueden intervenir otras variables."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-2-41",
+      "unit": "UD2",
+      "topic": "Clustering, API y Docker",
+      "ra": "",
+      "q": "¿Por qué los clústeres 0, 1 y 2 NO son niveles de calidad?",
+      "options": [
+        "Porque son etiquetas arbitrarias de grupos similares",
+        "Porque 0 siempre es el grupo mejor",
+        "Porque KMeans solo clasifica por ingresos",
+        "Porque el algoritmo ordena a las personas por mérito"
+      ],
+      "answer": 0,
+      "explanation": "KMeans asigna identificadores a grupos encontrados; el número no expresa valor, calidad ni jerarquía."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-2-42",
+      "unit": "UD2",
+      "topic": "Clustering, API y Docker",
+      "ra": "",
+      "q": "¿Para qué se usa StandardScaler antes de KMeans?",
+      "options": [
+        "Para convertir los datos a PDF",
+        "Para evitar que una característica domine por tener una escala numérica mayor",
+        "Para crear automáticamente cinco grupos",
+        "Para eliminar todos los valores ausentes"
+      ],
+      "answer": 1,
+      "explanation": "El escalado hace comparables las magnitudes de las características en un método basado en distancias."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-2-43",
+      "unit": "UD2",
+      "topic": "Clustering, API y Docker",
+      "ra": "",
+      "q": "¿Qué sucede al cambiar n_clusters de 3 a 2?",
+      "options": [
+        "KMeans intentará formar dos grupos en lugar de tres",
+        "La API deja de usar HTTP",
+        "El algoritmo se convierte en aprendizaje supervisado",
+        "Siempre mejora la calidad estadística"
+      ],
+      "answer": 0,
+      "explanation": "K indica cuántos grupos debe formar KMeans; reducirlo modifica la partición y no garantiza mejoras."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-2-44",
+      "unit": "UD2",
+      "topic": "Clustering, API y Docker",
+      "ra": "",
+      "q": "En EcoGame, ¿qué debería devolver POST /segmento para un jugador válido?",
+      "options": [
+        "El código fuente completo de KMeans",
+        "El identificador del clúster predicho",
+        "La contraseña de Docker",
+        "El conjunto de entrenamiento sin transformar"
+      ],
+      "answer": 1,
+      "explanation": "La API recibe características del jugador, llama al modelo ya entrenado y responde con la asignación de grupo."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-2-45",
+      "unit": "UD2",
+      "topic": "Clustering, API y Docker",
+      "ra": "",
+      "q": "¿Qué diferencia hay entre una imagen Docker y un contenedor?",
+      "options": [
+        "La imagen es una plantilla; el contenedor es su ejecución",
+        "La imagen es el proceso en memoria; el contenedor un fichero CSV",
+        "No se pueden relacionar",
+        "Una imagen es una API y un contenedor un hiperparámetro"
+      ],
+      "answer": 0,
+      "explanation": "Una imagen empaqueta software y configuración; el contenedor es una instancia ejecutándose a partir de ella."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-2-46",
+      "unit": "UD2",
+      "topic": "Optimización con GridSearchCV",
+      "ra": "",
+      "q": "¿Qué hace GridSearchCV?",
+      "options": [
+        "Inventa los hiperparámetros sin que se indiquen",
+        "Prueba combinaciones indicadas y las evalúa con validación cruzada",
+        "Agrupa usuarios sin etiquetas",
+        "Construye automáticamente imágenes Docker"
+      ],
+      "answer": 1,
+      "explanation": "GridSearchCV busca exhaustivamente en una parrilla definida y compara los resultados de validación."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-2-47",
+      "unit": "UD2",
+      "topic": "Optimización con GridSearchCV",
+      "ra": "",
+      "q": "Si probamos 3 valores de C, 3 de gamma y cv=3, ¿cuántos ajustes de validación se realizan?",
+      "options": [
+        "6",
+        "9",
+        "27",
+        "81"
+      ],
+      "answer": 2,
+      "explanation": "Son 3 × 3 = 9 configuraciones y 9 × 3 = 27 ajustes de validación; con refit hay además un ajuste final."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-2-48",
+      "unit": "UD2",
+      "topic": "Optimización con GridSearchCV",
+      "ra": "",
+      "q": "¿Por qué NO debemos escoger parámetros mirando continuamente la nota del test final?",
+      "options": [
+        "Porque el test final debe permanecer independiente y evitar sesgos de selección",
+        "Porque no se puede calcular ninguna métrica",
+        "Porque GridSearchCV trabaja siempre con datos sin etiquetas",
+        "Porque los hiperparámetros son aleatorios por definición"
+      ],
+      "answer": 0,
+      "explanation": "Consultar repetidamente el test para elegir configuraciones introduce fuga de información y produce estimaciones optimistas."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-2-49",
+      "unit": "UD2",
+      "topic": "Optimización con GridSearchCV",
+      "ra": "",
+      "q": "¿Qué representa best_score_ de GridSearchCV?",
+      "options": [
+        "La calificación final sobre el test reservado",
+        "La puntuación media de validación cruzada de la mejor configuración",
+        "El número de errores HTTP",
+        "El porcentaje de clústeres encontrados"
+      ],
+      "answer": 1,
+      "explanation": "best_score_ es el promedio de la métrica evaluada en los pliegues de validación cruzada para la configuración elegida."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-2-50",
+      "unit": "UD2",
+      "topic": "Optimización con GridSearchCV",
+      "ra": "",
+      "q": "Si dos modelos logran F1 casi idéntica pero uno tarda diez veces más, ¿qué conclusión es razonable?",
+      "options": [
+        "Siempre elegir el más lento",
+        "Comparar también coste, tiempo, robustez y necesidades del proyecto",
+        "Descartar el más rápido sin probarlo",
+        "Aumentar necesariamente a 100.000 combinaciones"
+      ],
+      "answer": 1,
+      "explanation": "La elección de modelo exige valorar utilidad y coste; una pequeña diferencia de F1 puede no compensar recursos adicionales."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-3-1",
+      "unit": "UD3",
+      "topic": "Tipos de datos",
+      "ra": "RA1",
+      "q": "¿Cuál de estos ejemplos contiene datos estructurados?",
+      "options": [
+        "Una tabla de ventas con columnas definidas",
+        "Un vídeo de una partida",
+        "Una fotografía de un producto",
+        "Una grabación de audio"
+      ],
+      "answer": 0,
+      "explanation": "Los datos estructurados siguen un esquema definido, como las filas y columnas de una tabla."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-3-2",
+      "unit": "UD3",
+      "topic": "Tipos de datos",
+      "ra": "RA1",
+      "q": "¿Cuál de los siguientes formatos suele utilizarse para intercambiar datos semiestructurados?",
+      "options": [
+        "MP4",
+        "JPG",
+        "JSON",
+        "MP3"
+      ],
+      "answer": 2,
+      "explanation": "JSON organiza la información mediante claves, valores y estructuras flexibles."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-3-3",
+      "unit": "UD3",
+      "topic": "Compresión",
+      "ra": "RA1",
+      "q": "¿Qué conseguimos normalmente al comprimir un conjunto de archivos?",
+      "options": [
+        "Que ocupen menos espacio",
+        "Que todos se conviertan en imágenes",
+        "Que desaparezcan los metadatos",
+        "Que ya no se puedan compartir"
+      ],
+      "answer": 0,
+      "explanation": "La compresión reduce el espacio ocupado y puede facilitar la transferencia."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-3-4",
+      "unit": "UD3",
+      "topic": "Formatos",
+      "ra": "RA1",
+      "q": "¿Qué característica es propia del formato Parquet?",
+      "options": [
+        "Guarda siempre solo texto plano",
+        "Organiza los datos por columnas",
+        "Solo admite fotografías",
+        "No permite consultas analíticas"
+      ],
+      "answer": 1,
+      "explanation": "Parquet es un formato columnar muy útil para leer únicamente las columnas necesarias."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-3-5",
+      "unit": "UD3",
+      "topic": "Particionado",
+      "ra": "RA1",
+      "q": "Una empresa separa sus datos en carpetas por año y mes. ¿Qué técnica está usando?",
+      "options": [
+        "Cifrado",
+        "Particionado",
+        "Replicación",
+        "Visualización"
+      ],
+      "answer": 1,
+      "explanation": "El particionado divide los datos según un criterio, como fecha, región o categoría."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-3-6",
+      "unit": "UD3",
+      "topic": "Metadatos",
+      "ra": "RA1",
+      "q": "¿Cuál de estos datos es un metadato de un archivo?",
+      "options": [
+        "Su fecha de creación",
+        "El precio de todos los productos",
+        "El resultado de una predicción",
+        "El número de clientes nuevos"
+      ],
+      "answer": 0,
+      "explanation": "Los metadatos describen otros datos: fecha, formato, origen, tamaño, etc."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-3-7",
+      "unit": "UD3",
+      "topic": "Procesamiento",
+      "ra": "RA1",
+      "q": "¿Qué significa procesar datos en paralelo?",
+      "options": [
+        "Trabajar solo con una fila cada vez",
+        "Hacer varias tareas al mismo tiempo",
+        "Esperar a que llegue el siguiente mes",
+        "Eliminar siempre los datos duplicados"
+      ],
+      "answer": 1,
+      "explanation": "El paralelismo distribuye tareas para aprovechar varios recursos a la vez."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-3-8",
+      "unit": "UD3",
+      "topic": "Rendimiento",
+      "ra": "RA1",
+      "q": "¿Qué mide la latencia de un sistema?",
+      "options": [
+        "El espacio ocupado en disco",
+        "El número de copias de seguridad",
+        "El tiempo que tarda en responder",
+        "El precio por gigabyte"
+      ],
+      "answer": 2,
+      "explanation": "La latencia es el tiempo transcurrido hasta obtener respuesta a una solicitud."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-3-9",
+      "unit": "UD3",
+      "topic": "Rendimiento",
+      "ra": "RA1",
+      "q": "¿Qué indica el throughput (rendimiento de procesamiento)?",
+      "options": [
+        "La cantidad de datos procesados por unidad de tiempo",
+        "Cuántas personas conocen la contraseña",
+        "La edad de los archivos",
+        "El número de nombres de tablas"
+      ],
+      "answer": 0,
+      "explanation": "Throughput significa volumen de trabajo procesado por unidad de tiempo."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-3-10",
+      "unit": "UD3",
+      "topic": "Formatos",
+      "ra": "RA1",
+      "q": "¿Por qué puede ser útil almacenar datos en formato columnar para analizarlos?",
+      "options": [
+        "Porque obliga a leer siempre todas las columnas",
+        "Porque solo almacena números enteros",
+        "Porque permite consultar columnas concretas de forma eficiente",
+        "Porque elimina la necesidad de hacer copias"
+      ],
+      "answer": 2,
+      "explanation": "En muchos análisis solo se necesitan unas pocas columnas; el formato columnar optimiza ese acceso."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-3-11",
+      "unit": "UD3",
+      "topic": "Procesamiento",
+      "ra": "RA1",
+      "q": "¿Qué es una consulta analítica?",
+      "options": [
+        "Una operación para cambiar una contraseña",
+        "Una consulta para obtener patrones, resúmenes o tendencias de datos",
+        "Un procedimiento para apagar un servidor",
+        "Una copia exacta de un vídeo"
+      ],
+      "answer": 1,
+      "explanation": "Una consulta analítica resume o estudia información para ayudar a tomar decisiones."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-3-12",
+      "unit": "UD3",
+      "topic": "Datos",
+      "ra": "RA1",
+      "q": "¿Qué problema puede aparecer si los datos contienen duplicados?",
+      "options": [
+        "Los recuentos pueden resultar incorrectos",
+        "Los discos aumentan físicamente de tamaño",
+        "El formato cambia automáticamente a XML",
+        "Los servidores dejan de tener conexión"
+      ],
+      "answer": 0,
+      "explanation": "Los duplicados pueden inflar totales, recuentos y conclusiones de un análisis."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-3-13",
+      "unit": "UD3",
+      "topic": "Ingesta",
+      "ra": "RA1",
+      "q": "¿Qué significa ingerir datos en una arquitectura Big Data?",
+      "options": [
+        "Borrar todos los archivos del sistema",
+        "Recoger e introducir datos desde distintas fuentes",
+        "Dibujar un gráfico final",
+        "Convertir todos los datos en contraseñas"
+      ],
+      "answer": 1,
+      "explanation": "La ingesta es el proceso de incorporar datos al sistema desde fuentes como aplicaciones, sensores o bases de datos."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-3-14",
+      "unit": "UD3",
+      "topic": "Integración",
+      "ra": "RA1",
+      "q": "¿Por qué conviene usar un formato común al integrar datos de varias fuentes?",
+      "options": [
+        "Para facilitar su combinación y análisis",
+        "Para impedir que crezca el volumen",
+        "Para evitar utilizar permisos",
+        "Para que todos los datos sean imágenes"
+      ],
+      "answer": 0,
+      "explanation": "Normalizar formatos y estructuras hace más fácil combinar conjuntos de datos."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-3-15",
+      "unit": "UD3",
+      "topic": "Costes",
+      "ra": "RA1",
+      "q": "¿Qué decisión ayuda a reducir costes sin perder datos necesarios?",
+      "options": [
+        "Guardar todas las copias en el ordenador personal",
+        "Utilizar siempre la opción de almacenamiento más cara",
+        "Comprimir y archivar los datos que apenas se consultan",
+        "Desactivar todos los controles de seguridad"
+      ],
+      "answer": 2,
+      "explanation": "La compresión y el almacenamiento por niveles permiten adecuar el coste a la frecuencia de acceso."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-3-16",
+      "unit": "UD3",
+      "topic": "Distribuido",
+      "ra": "RA3",
+      "q": "En almacenamiento distribuido, ¿qué es un nodo?",
+      "options": [
+        "Un equipo que forma parte del sistema",
+        "Una contraseña del administrador",
+        "Un tipo de gráfico",
+        "Una columna de Excel"
+      ],
+      "answer": 0,
+      "explanation": "Un nodo es una máquina o instancia que participa en el almacenamiento o procesamiento distribuido."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-3-17",
+      "unit": "UD3",
+      "topic": "HDFS",
+      "ra": "RA3",
+      "q": "¿Para qué se utiliza principalmente HDFS?",
+      "options": [
+        "Para diseñar diapositivas",
+        "Para guardar archivos de gran tamaño entre varios nodos",
+        "Para enviar correos electrónicos",
+        "Para editar fotografías"
+      ],
+      "answer": 1,
+      "explanation": "HDFS es un sistema de archivos distribuido pensado para grandes volúmenes de datos."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-3-18",
+      "unit": "UD3",
+      "topic": "HDFS",
+      "ra": "RA3",
+      "q": "En HDFS, ¿qué componente almacena físicamente los bloques de datos?",
+      "options": [
+        "NameNode",
+        "DataNode",
+        "Dashboard",
+        "Cliente SQL"
+      ],
+      "answer": 1,
+      "explanation": "Los DataNodes guardan los bloques de datos; el NameNode administra los metadatos del sistema de archivos."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-3-19",
+      "unit": "UD3",
+      "topic": "HDFS",
+      "ra": "RA3",
+      "q": "¿Qué función desempeña el NameNode en HDFS?",
+      "options": [
+        "Gestiona los metadatos y sabe dónde están los bloques",
+        "Almacena siempre todas las copias de los vídeos",
+        "Genera gráficos de ventas automáticamente",
+        "Sustituye a todas las conexiones de red"
+      ],
+      "answer": 0,
+      "explanation": "El NameNode gestiona el espacio de nombres y la localización de los bloques, no guarda el contenido habitual de cada bloque."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-3-20",
+      "unit": "UD3",
+      "topic": "Replicación",
+      "ra": "RA3",
+      "q": "¿Para qué sirve replicar bloques en distintos nodos?",
+      "options": [
+        "Para mejorar la disponibilidad si falla un nodo",
+        "Para convertir imágenes en tablas",
+        "Para borrar la información antigua",
+        "Para evitar cualquier coste de almacenamiento"
+      ],
+      "answer": 0,
+      "explanation": "Las réplicas permiten seguir accediendo a datos aunque uno de los nodos deje de funcionar."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-3-21",
+      "unit": "UD3",
+      "topic": "Backup",
+      "ra": "RA3",
+      "q": "¿Cuál es la afirmación correcta?",
+      "options": [
+        "Replicar sustituye siempre a las copias de seguridad",
+        "Un backup puede ayudar a recuperar datos borrados por error",
+        "Una réplica impide cualquier ataque informático",
+        "No se necesitan copias de seguridad en la nube"
+      ],
+      "answer": 1,
+      "explanation": "La replicación mejora disponibilidad, pero no sustituye un backup para recuperar borrados o alteraciones accidentales."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-3-22",
+      "unit": "UD3",
+      "topic": "Data Lake",
+      "ra": "RA3",
+      "q": "¿Qué caracteriza a un Data Lake?",
+      "options": [
+        "Solo permite tablas relacionales",
+        "Almacena datos de distintos formatos, incluso en bruto",
+        "Solo almacena archivos de audio",
+        "Se usa exclusivamente para hacer presentaciones"
+      ],
+      "answer": 1,
+      "explanation": "Un Data Lake puede conservar datos estructurados, semiestructurados y no estructurados."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-3-23",
+      "unit": "UD3",
+      "topic": "Warehouse",
+      "ra": "RA3",
+      "q": "¿Cuál es el objetivo habitual de un Data Warehouse?",
+      "options": [
+        "Organizar datos para consultas e informes analíticos",
+        "Sustituir el sistema operativo",
+        "Compartir contraseñas entre trabajadores",
+        "Alojar únicamente vídeos sin clasificar"
+      ],
+      "answer": 0,
+      "explanation": "El Data Warehouse facilita análisis e informes mediante datos organizados y preparados."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-3-24",
+      "unit": "UD3",
+      "topic": "Lakehouse",
+      "ra": "RA3",
+      "q": "¿Qué busca combinar un Data Lakehouse?",
+      "options": [
+        "Las características de un Data Lake y un Data Warehouse",
+        "Un antivirus y una impresora",
+        "Dos redes wifi domésticas",
+        "Un navegador y una hoja de cálculo"
+      ],
+      "answer": 0,
+      "explanation": "Lakehouse combina flexibilidad de almacenamiento de un lago de datos con capacidades de gestión y consulta analítica."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-3-25",
+      "unit": "UD3",
+      "topic": "NoSQL",
+      "ra": "RA3",
+      "q": "¿Qué base de datos utiliza un modelo de grafos?",
+      "options": [
+        "Neo4j",
+        "Excel",
+        "PowerPoint",
+        "Bloc de notas"
+      ],
+      "answer": 0,
+      "explanation": "Neo4j representa información mediante nodos y relaciones."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-3-26",
+      "unit": "UD3",
+      "topic": "NoSQL",
+      "ra": "RA3",
+      "q": "¿Qué modelo de base de datos almacena documentos JSON flexibles?",
+      "options": [
+        "Base documental, como MongoDB",
+        "Base de datos de grafos exclusivamente",
+        "Hoja de cálculo impresa",
+        "Sistema de archivos de audio"
+      ],
+      "answer": 0,
+      "explanation": "Las bases documentales como MongoDB guardan documentos con estructuras flexibles."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-3-27",
+      "unit": "UD3",
+      "topic": "Cloud",
+      "ra": "RA3",
+      "q": "¿Cuál de estas herramientas es un servicio de almacenamiento de objetos en AWS?",
+      "options": [
+        "Amazon S3",
+        "Apache Flume",
+        "Apache Sqoop",
+        "Neo4j Desktop"
+      ],
+      "answer": 0,
+      "explanation": "Amazon S3 es el servicio administrado de almacenamiento de objetos de AWS."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-3-28",
+      "unit": "UD3",
+      "topic": "Cloud",
+      "ra": "RA3",
+      "q": "¿Cuál de estas opciones se relaciona con el almacenamiento de datos para analítica en Microsoft Azure?",
+      "options": [
+        "Azure Data Lake Storage",
+        "Apache Spark únicamente",
+        "Google Slides",
+        "Redis Desktop"
+      ],
+      "answer": 0,
+      "explanation": "Azure Data Lake Storage permite organizar y almacenar datos para cargas de trabajo analíticas."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-3-29",
+      "unit": "UD3",
+      "topic": "Seguridad",
+      "ra": "RA3",
+      "q": "¿Qué significa aplicar el principio de mínimo privilegio?",
+      "options": [
+        "Conceder a cada usuario solo los permisos necesarios",
+        "Dar acceso de administrador a todo el mundo",
+        "Desactivar el cifrado",
+        "Guardar una sola contraseña compartida"
+      ],
+      "answer": 0,
+      "explanation": "Mínimo privilegio limita el acceso a lo imprescindible para cada función."
+    },
+    {
+      "id": "sistemas-big-data-t1-q-3-30",
+      "unit": "UD3",
+      "topic": "Ciclo de vida",
+      "ra": "RA3",
+      "q": "¿Qué es una política de retención de datos?",
+      "options": [
+        "Una norma que establece cuánto tiempo conservar los datos",
+        "Un botón para duplicar gráficos",
+        "Un método para aumentar la RAM",
+        "Un tipo especial de archivo de vídeo"
+      ],
+      "answer": 0,
+      "explanation": "Una política de retención define plazos y criterios de conservación o eliminación de datos."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "sistemas-big-data-t1-fc-1",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "RA1",
+      "q": "¿Qué es Big Data?",
+      "a": "Es el tratamiento de grandes cantidades de datos que requieren técnicas y herramientas específicas para almacenarlos, procesarlos y analizarlos."
+    },
+    {
+      "id": "sistemas-big-data-t1-fc-2",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "RA1",
+      "q": "¿Qué significa la V de Volumen en Big Data?",
+      "a": "Se refiere a la gran cantidad de datos que se generan y que deben almacenarse y procesarse."
+    },
+    {
+      "id": "sistemas-big-data-t1-fc-3",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "RA1",
+      "q": "¿Qué diferencia hay entre procesamiento batch y streaming?",
+      "a": "Batch procesa datos por lotes; streaming procesa los datos de forma continua conforme van llegando."
+    },
+    {
+      "id": "sistemas-big-data-t1-fc-4",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "RA1",
+      "q": "¿Qué significa limpiar datos?",
+      "a": "Consiste en corregir errores, eliminar duplicados y tratar valores faltantes para mejorar la calidad de los datos."
+    },
+    {
+      "id": "sistemas-big-data-t1-fc-5",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "RA1",
+      "q": "¿Qué significa transformar datos?",
+      "a": "Consiste en modificar su formato o estructura para que sean más fáciles de analizar."
+    },
+    {
+      "id": "sistemas-big-data-t1-fc-6",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "RA1",
+      "q": "¿Para qué sirve combinar datos de varias fuentes?",
+      "a": "Permite obtener una visión más completa del problema y realizar análisis con más información."
+    },
+    {
+      "id": "sistemas-big-data-t1-fc-7",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "RA3",
+      "q": "¿Qué es un dataset?",
+      "a": "Es un conjunto organizado de datos formado por registros y variables que puede utilizarse para realizar un análisis."
+    },
+    {
+      "id": "sistemas-big-data-t1-fc-8",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "RA3",
+      "q": "¿Qué es un clúster en Big Data?",
+      "a": "Es un conjunto de ordenadores o nodos que trabajan juntos para almacenar y procesar grandes volúmenes de datos."
+    },
+    {
+      "id": "sistemas-big-data-t1-fc-9",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "RA3",
+      "q": "¿Qué es el almacenamiento distribuido?",
+      "a": "Consiste en repartir los datos entre varios equipos en lugar de guardarlos todos en una sola máquina."
+    },
+    {
+      "id": "sistemas-big-data-t1-fc-10",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "RA3",
+      "q": "¿Qué significa que un sistema sea escalable?",
+      "a": "Significa que puede aumentar su capacidad para trabajar con más datos o usuarios cuando sea necesario."
+    },
+    {
+      "id": "sistemas-big-data-t1-fc-11",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "RA3",
+      "q": "¿Para qué sirve Hadoop?",
+      "a": "Es un ecosistema que permite almacenar y procesar grandes volúmenes de datos de forma distribuida."
+    },
+    {
+      "id": "sistemas-big-data-t1-fc-12",
+      "unit": "UD1",
+      "topic": "",
+      "ra": "RA3",
+      "q": "¿Para qué sirve Apache Spark?",
+      "a": "Permite procesar grandes cantidades de datos de forma rápida y distribuida utilizando varias máquinas."
+    },
+    {
+      "id": "sistemas-big-data-t1-fc-13",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "RA1",
+      "q": "¿Qué significa integrar datos?",
+      "a": "Consiste en combinar datos de diferentes fuentes para obtener información más completa y útil."
+    },
+    {
+      "id": "sistemas-big-data-t1-fc-14",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "RA1",
+      "q": "¿Para qué sirve un JOIN?",
+      "a": "Para unir información de dos tablas utilizando una columna común, como el identificador de un cliente."
+    },
+    {
+      "id": "sistemas-big-data-t1-fc-15",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "RA1",
+      "q": "¿Qué significan las siglas ETL?",
+      "a": "Extraer, Transformar y Cargar. Es un proceso utilizado para preparar e integrar datos."
+    },
+    {
+      "id": "sistemas-big-data-t1-fc-16",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "RA1",
+      "q": "¿Qué es un dato duplicado?",
+      "a": "Es un dato que aparece repetido y que puede provocar errores en los resultados del análisis."
+    },
+    {
+      "id": "sistemas-big-data-t1-fc-17",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "RA1",
+      "q": "¿Para qué sirve limpiar los datos antes de analizarlos?",
+      "a": "Para corregir errores, eliminar duplicados y conseguir resultados más fiables."
+    },
+    {
+      "id": "sistemas-big-data-t1-fc-18",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "RA1",
+      "q": "¿Qué hace el algoritmo KMeans?",
+      "a": "Agrupa automáticamente datos con características similares, sin conocer previamente sus categorías."
+    },
+    {
+      "id": "sistemas-big-data-t1-fc-19",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "RA3",
+      "q": "¿Qué es una fuente de datos?",
+      "a": "Es el lugar de donde obtenemos información, como una base de datos, un archivo CSV o una API."
+    },
+    {
+      "id": "sistemas-big-data-t1-fc-20",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "RA3",
+      "q": "¿Qué es la ingesta de datos?",
+      "a": "Es el proceso de recoger datos de diferentes fuentes e introducirlos en un sistema."
+    },
+    {
+      "id": "sistemas-big-data-t1-fc-21",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "RA3",
+      "q": "¿Qué diferencia hay entre procesamiento batch y streaming?",
+      "a": "Batch procesa datos por lotes, mientras que streaming procesa datos continuamente conforme llegan."
+    },
+    {
+      "id": "sistemas-big-data-t1-fc-22",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "RA3",
+      "q": "¿Qué es una API?",
+      "a": "Es una interfaz que permite que dos aplicaciones se comuniquen e intercambien información."
+    },
+    {
+      "id": "sistemas-big-data-t1-fc-23",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "RA3",
+      "q": "¿Para qué sirve almacenar datos en una base de datos?",
+      "a": "Para guardar información de forma organizada y poder consultarla, modificarla o utilizarla posteriormente."
+    },
+    {
+      "id": "sistemas-big-data-t1-fc-24",
+      "unit": "UD2",
+      "topic": "",
+      "ra": "RA3",
+      "q": "¿Para qué sirve Docker en un proyecto de Big Data?",
+      "a": "Para empaquetar aplicaciones con sus dependencias y ejecutarlas en contenedores de forma reproducible."
+    },
+    {
+      "id": "sistemas-big-data-t1-fc-25",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "RA1",
+      "q": "¿Qué diferencia hay entre los datos estructurados y los no estructurados?",
+      "a": "Los estructurados están organizados, como una tabla; los no estructurados son, por ejemplo, imágenes, vídeos o audios."
+    },
+    {
+      "id": "sistemas-big-data-t1-fc-26",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "RA1",
+      "q": "¿Para qué sirve comprimir los datos?",
+      "a": "Para reducir el espacio que ocupan y disminuir los costes de almacenamiento y transferencia."
+    },
+    {
+      "id": "sistemas-big-data-t1-fc-27",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "RA1",
+      "q": "¿Qué ventaja tiene el formato Parquet frente a CSV para analizar grandes cantidades de datos?",
+      "a": "Parquet organiza los datos por columnas, permitiendo leer solo las necesarias y mejorar la eficiencia de muchas consultas."
+    },
+    {
+      "id": "sistemas-big-data-t1-fc-28",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "RA1",
+      "q": "¿Qué es el particionado de datos?",
+      "a": "Consiste en dividir un conjunto de datos en partes más pequeñas, por ejemplo, según la fecha o la categoría."
+    },
+    {
+      "id": "sistemas-big-data-t1-fc-29",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "RA1",
+      "q": "¿Para qué sirven los metadatos?",
+      "a": "Para describir otros datos, indicando información como su origen, formato o fecha de creación."
+    },
+    {
+      "id": "sistemas-big-data-t1-fc-30",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "RA1",
+      "q": "¿Qué significa analizar datos en paralelo?",
+      "a": "Significa realizar varias tareas de análisis al mismo tiempo para aprovechar mejor los recursos y reducir el tiempo de procesamiento."
+    },
+    {
+      "id": "sistemas-big-data-t1-fc-31",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "RA3",
+      "q": "¿Qué es HDFS?",
+      "a": "Es el sistema de archivos distribuido de Hadoop, que permite almacenar grandes cantidades de datos en varios nodos."
+    },
+    {
+      "id": "sistemas-big-data-t1-fc-32",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "RA3",
+      "q": "¿Qué diferencia hay entre un Data Lake y un Data Warehouse?",
+      "a": "Un Data Lake guarda datos de distintos formatos, incluso sin procesar; un Data Warehouse contiene datos organizados para su análisis."
+    },
+    {
+      "id": "sistemas-big-data-t1-fc-33",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "RA3",
+      "q": "¿Qué significa replicar datos en un sistema distribuido?",
+      "a": "Consiste en guardar varias copias de los datos en distintos nodos para mantener su disponibilidad ante fallos."
+    },
+    {
+      "id": "sistemas-big-data-t1-fc-34",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "RA3",
+      "q": "¿Qué es una base de datos NoSQL?",
+      "a": "Es una base de datos que utiliza modelos distintos al relacional, como documentos, clave-valor o grafos."
+    },
+    {
+      "id": "sistemas-big-data-t1-fc-35",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "RA3",
+      "q": "¿Para qué sirve Neo4j?",
+      "a": "Para almacenar y consultar relaciones entre elementos mediante grafos formados por nodos y relaciones."
+    },
+    {
+      "id": "sistemas-big-data-t1-fc-36",
+      "unit": "UD3",
+      "topic": "",
+      "ra": "RA3",
+      "q": "¿Qué es el almacenamiento en la nube?",
+      "a": "Consiste en guardar datos en servidores accesibles a través de Internet, sin necesidad de mantener servidores propios."
+    }
+  ]
 }
